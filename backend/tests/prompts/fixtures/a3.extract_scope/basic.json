@@ -1,0 +1,45 @@
+{
+  "version": "1.0",
+  "variables": {
+    "known_codes": [
+      "freight",
+      "testing_commissioning",
+      "fat",
+      "spares"
+    ]
+  },
+  "sources": [
+    {
+      "id": "P1",
+      "text": "Section 26 13 00 - Medium-voltage switchgear (synthetic)\n1.1 Rated voltage: minimum 15 kV\n1.2 Short-circuit rating: minimum 31.5 kA for 3 s\n1.3 Enclosure: IP4X or better\n1.4 Type tests: IEC 62271-200 or approved equal, certificate required\n2.1 Freight to site in vendor scope\n2.2 Factory acceptance test, witnessed by purchaser\n2.3 Spares for two years of operation",
+      "file": "spec.pdf",
+      "page": 1
+    }
+  ],
+  "response": {
+    "lines": [
+      {
+        "code": "freight",
+        "description": "Freight to site in vendor scope",
+        "spec_ref": "2.1",
+        "page": 1
+      },
+      {
+        "code": "fat",
+        "description": "Factory acceptance test, witnessed by purchaser",
+        "spec_ref": "2.2",
+        "page": 1
+      },
+      {
+        "code": "spares",
+        "description": "Spares for two years of operation",
+        "spec_ref": "2.3",
+        "page": 1
+      }
+    ]
+  },
+  "expect": {
+    "lines[0].code": "freight",
+    "lines[2].spec_ref": "2.3"
+  }
+}

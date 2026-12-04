@@ -1,0 +1,4 @@
+{"version": "1.0", "variables": {"claim": "Vendor B includes freight in its price."},
+ "sources": [{"id": "S1", "text": "Transportation to site will be charged separately at Rs 18,00,000.", "file": "bid_vendor_B.pdf", "page": 2, "lines": "5-5"}],
+ "response": {"verdict": "NO", "reason": "The source says freight is charged separately."},
+ "expect": {"verdict": "no"}}

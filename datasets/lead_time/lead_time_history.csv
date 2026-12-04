@@ -1,0 +1,1501 @@
+order_id,category,rating_class,manufacturer_region,customization,quantity,order_quarter,market_tightness_index,tariff_exposure,expedite_requested,vendor_on_time_rate,vendor_quoted_weeks,benchmark_anchor,actual_lead_time_weeks,is_synthetic,split
+LT-00001,MV switchgear,38kV,Europe,custom,1,2025Q4,1.13,1,0,0.784,140.4,BM-05,156.2,1,train
+LT-00002,Chiller,500TR,North America,custom,2,2025Q1,1.08,0,0,0.696,48.5,assumption,43.6,1,train
+LT-00003,HV circuit breaker,145kV,East Asia,standard,2,2026Q2,1.13,1,0,0.85,132.5,BM-07,121.0,1,train
+LT-00004,HV circuit breaker,145kV,India,standard,2,2025Q3,1.13,0,0,0.931,112.6,BM-07,107.1,1,train
+LT-00005,Busway,4000A,India,configured,3,2024Q2,1.005,0,1,0.94,12.5,assumption,13.0,1,train
+LT-00006,MV switchgear,38kV,India,standard,4,2024Q3,1.03,0,0,0.659,76.8,BM-05,93.8,1,train
+LT-00007,GSU transformer,200MVA,India,configured,8,2024Q3,1.03,0,1,0.718,138.2,BM-02,143.8,1,train
+LT-00008,Busway,4000A,Europe,custom,1,2024Q1,0.98,1,1,0.743,19.8,assumption,21.7,1,val
+LT-00009,HV circuit breaker,145kV,India,standard,4,2024Q3,1.03,0,1,0.578,115.2,BM-07,108.1,1,train
+LT-00010,Diesel generator,2MW,East Asia,configured,2,2025Q4,1.12,1,1,0.945,48.1,assumption,54.4,1,train
+LT-00011,HV circuit breaker,145kV,East Asia,configured,3,2026Q1,1.13,0,0,0.728,147.2,BM-07,173.7,1,train
+LT-00012,HV circuit breaker,145kV,India,standard,3,2023Q3,0.93,0,0,0.646,90.8,BM-07,89.3,1,train
+LT-00013,HV circuit breaker,145kV,India,configured,4,2025Q4,1.13,0,0,0.704,130.9,BM-07,132.2,1,test
+LT-00014,HV circuit breaker,145kV,East Asia,custom,1,2025Q1,1.08,0,1,0.69,152.5,BM-07,154.1,1,val
+LT-00015,Diesel generator,2MW,India,standard,1,2026Q2,1.1,0,0,0.713,44.3,assumption,46.8,1,test
+LT-00016,LV switchboard,4000A,East Asia,standard,1,2024Q4,1.055,0,0,0.764,29.6,assumption,29.5,1,val
+LT-00017,MV switchgear,15kV,North America,configured,6,2025Q4,1.13,0,0,0.4,88.5,BM-04,99.3,1,test
+LT-00018,MV switchgear,38kV,Europe,custom,1,2023Q1,0.88,1,0,0.765,103.9,BM-05,130.4,1,train
+LT-00019,MV switchgear,15kV,India,configured,8,2025Q3,1.13,0,0,0.912,64.1,BM-04,65.2,1,train
+LT-00020,Chiller,500TR,Europe,configured,8,2024Q1,0.98,1,0,0.73,35.4,assumption,37.7,1,train
+LT-00021,MV switchgear,15kV,Europe,custom,4,2026Q3,1.13,0,0,0.879,88.9,BM-04,73.4,1,test
+LT-00022,UPS,500kVA,North America,custom,3,2025Q4,1.12,0,0,0.97,31.2,assumption,46.6,1,train
+LT-00023,MV cable,15kV 500kcmil,East Asia,standard,6,2025Q4,1.12,0,1,0.888,26.1,assumption,29.9,1,val
+LT-00024,MV switchgear,15kV,India,standard,1,2025Q1,1.08,1,0,0.571,61.3,BM-04,69.5,1,train
+LT-00025,Chiller,500TR,East Asia,standard,2,2026Q2,1.1,1,0,0.923,26.5,assumption,31.3,1,train
+LT-00026,Pad-mount transformer,2500kVA,East Asia,standard,8,2024Q3,1.03,1,0,0.858,48.5,BM-06,52.8,1,train
+LT-00027,Chiller,500TR,Europe,configured,8,2023Q3,0.93,0,0,0.832,34.9,assumption,33.5,1,train
+LT-00028,Busway,4000A,India,configured,1,2025Q4,1.12,0,0,0.659,16.9,assumption,20.3,1,train
+LT-00029,MV cable,15kV 500kcmil,North America,custom,2,2026Q1,1.11,0,0,0.743,49.1,assumption,48.3,1,train
+LT-00030,LV switchboard,4000A,India,configured,1,2025Q1,1.08,0,1,0.425,26.5,assumption,29.3,1,train
+LT-00031,MV switchgear,38kV,Europe,standard,2,2023Q4,0.955,1,0,0.776,99.0,BM-05,97.5,1,train
+LT-00032,Diesel generator,2MW,Europe,custom,1,2026Q1,1.11,1,1,0.864,66.9,assumption,78.9,1,train
+LT-00033,UPS,500kVA,India,configured,2,2025Q4,1.12,0,1,0.848,20.8,assumption,21.5,1,train
+LT-00034,Power transformer,100MVA,East Asia,configured,2,2023Q3,0.93,0,0,0.536,135.9,BM-01,102.9,1,train
+LT-00035,MV switchgear,15kV,India,configured,4,2025Q3,1.13,0,0,0.62,57.4,BM-04,63.2,1,train
+LT-00036,UPS,500kVA,East Asia,standard,6,2025Q4,1.12,1,0,0.597,24.8,assumption,30.4,1,train
+LT-00037,HV circuit breaker,145kV,East Asia,standard,1,2023Q3,0.93,0,1,0.966,71.9,BM-07,75.8,1,train
+LT-00038,Busway,4000A,India,custom,8,2026Q3,1.09,0,0,0.917,20.8,assumption,19.4,1,train
+LT-00039,LV switchboard,4000A,East Asia,standard,6,2025Q2,1.105,1,0,0.946,31.0,assumption,27.6,1,test
+LT-00040,Chiller,500TR,East Asia,configured,1,2024Q3,1.03,1,0,0.604,32.7,assumption,35.9,1,train
+LT-00041,Pad-mount transformer,2500kVA,India,configured,2,2026Q3,1.09,0,0,0.754,51.7,BM-06,70.6,1,train
+LT-00042,Chiller,500TR,India,standard,2,2025Q2,1.105,0,0,0.95,24.9,assumption,23.6,1,train
+LT-00043,Power transformer,100MVA,Europe,standard,1,2024Q3,1.03,0,0,0.659,115.5,BM-01,155.4,1,train
+LT-00044,LV switchboard,4000A,North America,configured,2,2026Q3,1.09,0,0,0.831,34.0,assumption,40.7,1,train
+LT-00045,GSU transformer,200MVA,India,standard,6,2024Q4,1.055,1,0,0.681,117.8,BM-02,142.9,1,train
+LT-00046,Busway,4000A,East Asia,configured,1,2025Q3,1.13,0,1,0.929,14.8,assumption,13.2,1,val
+LT-00047,MV cable,15kV 500kcmil,India,standard,4,2025Q2,1.105,0,0,0.92,26.1,assumption,32.7,1,train
+LT-00048,LV switchboard,4000A,Europe,configured,1,2024Q1,0.98,0,0,0.934,25.9,assumption,32.5,1,train
+LT-00049,Pad-mount transformer,2500kVA,Europe,configured,4,2024Q1,0.98,1,0,0.73,60.0,BM-06,62.1,1,train
+LT-00050,HV circuit breaker,145kV,India,configured,2,2026Q2,1.13,0,0,0.804,116.7,BM-07,123.1,1,train
+LT-00051,GSU transformer,200MVA,Europe,configured,2,2024Q2,1.005,0,0,0.65,149.9,BM-02,167.5,1,train
+LT-00052,MV switchgear,38kV,Europe,standard,3,2023Q3,0.93,1,0,0.903,81.4,BM-05,101.5,1,train
+LT-00053,Diesel generator,2MW,North America,custom,3,2026Q2,1.1,0,1,0.937,60.1,assumption,84.4,1,val
+LT-00054,UPS,500kVA,India,configured,4,2026Q3,1.09,0,1,0.743,19.6,assumption,24.9,1,train
+LT-00055,Pad-mount transformer,2500kVA,East Asia,standard,1,2024Q3,1.03,0,0,0.962,43.8,BM-06,39.7,1,train
+LT-00056,LV switchboard,4000A,North America,configured,6,2023Q1,0.88,0,0,0.591,32.8,assumption,35.0,1,train
+LT-00057,Power transformer,100MVA,India,configured,4,2025Q3,1.13,0,0,0.35,142.2,BM-01,129.1,1,val
+LT-00058,Busway,4000A,India,custom,1,2026Q1,1.11,0,0,0.35,20.0,assumption,21.8,1,train
+LT-00059,MV switchgear,38kV,East Asia,configured,4,2025Q1,1.08,0,0,0.698,98.6,BM-05,111.0,1,val
+LT-00060,Diesel generator,2MW,Europe,configured,2,2026Q2,1.1,0,0,0.817,50.8,assumption,50.0,1,train
+LT-00061,Busway,4000A,Europe,configured,1,2026Q2,1.1,0,0,0.587,19.7,assumption,21.7,1,train
+LT-00062,Diesel generator,2MW,East Asia,configured,2,2025Q2,1.105,0,0,0.804,55.7,assumption,52.5,1,test
+LT-00063,Power transformer,100MVA,North America,custom,6,2023Q2,0.905,0,1,0.682,140.7,BM-01,145.3,1,test
+LT-00064,LV switchboard,4000A,Europe,standard,1,2023Q1,0.88,1,0,0.92,26.6,assumption,25.8,1,train
+LT-00065,MV switchgear,38kV,India,custom,1,2023Q1,0.88,0,0,0.683,92.5,BM-05,90.0,1,test
+LT-00066,MV switchgear,15kV,India,configured,4,2026Q1,1.13,0,0,0.928,67.1,BM-04,67.9,1,train
+LT-00067,Power transformer,100MVA,East Asia,standard,8,2023Q3,0.93,1,1,0.35,115.4,BM-01,102.3,1,train
+LT-00068,Pad-mount transformer,2500kVA,East Asia,configured,1,2024Q3,1.03,0,0,0.895,53.2,BM-06,63.4,1,train
+LT-00069,Chiller,500TR,India,configured,1,2026Q1,1.11,0,0,0.78,28.2,assumption,31.7,1,train
+LT-00070,Diesel generator,2MW,North America,configured,4,2024Q1,0.98,0,0,0.831,56.0,assumption,62.0,1,train
+LT-00071,MV switchgear,38kV,India,standard,2,2026Q3,1.13,0,1,0.816,71.8,BM-05,79.4,1,train
+LT-00072,MV cable,15kV 500kcmil,Europe,standard,3,2024Q2,1.005,0,1,0.713,25.2,assumption,26.7,1,val
+LT-00073,LV switchboard,4000A,North America,configured,4,2024Q2,1.005,0,0,0.777,33.4,assumption,38.2,1,train
+LT-00074,LV switchboard,4000A,India,custom,2,2025Q2,1.105,0,1,0.439,32.2,assumption,40.6,1,test
+LT-00075,GSU transformer,200MVA,North America,custom,3,2024Q4,1.055,0,0,0.35,210.9,BM-02,239.1,1,train
+LT-00076,GSU transformer,200MVA,East Asia,standard,1,2023Q1,0.88,0,1,0.693,103.9,BM-02,110.3,1,test
+LT-00077,GSU transformer,200MVA,Europe,configured,1,2025Q2,1.105,0,0,0.798,170.1,BM-02,182.2,1,train
+LT-00078,Diesel generator,2MW,India,custom,1,2025Q3,1.13,0,0,0.663,57.8,assumption,62.2,1,train
+LT-00079,HV circuit breaker,145kV,India,configured,1,2023Q4,0.955,0,0,0.608,111.7,BM-07,118.7,1,val
+LT-00080,MV cable,15kV 500kcmil,East Asia,custom,8,2024Q2,1.005,1,1,0.919,33.7,assumption,33.6,1,train
+LT-00081,HV circuit breaker,145kV,East Asia,configured,2,2023Q3,0.93,1,0,0.818,137.0,BM-07,114.5,1,train
+LT-00082,Chiller,500TR,East Asia,standard,1,2024Q2,1.005,0,0,0.871,27.8,assumption,30.0,1,train
+LT-00083,LV switchboard,4000A,India,standard,1,2024Q4,1.055,0,0,0.447,26.6,assumption,31.4,1,train
+LT-00084,MV switchgear,38kV,India,standard,8,2023Q3,0.93,0,0,0.918,73.3,BM-05,80.5,1,val
+LT-00085,MV switchgear,38kV,India,configured,1,2026Q2,1.13,0,0,0.746,94.0,BM-05,78.8,1,train
+LT-00086,HV circuit breaker,145kV,East Asia,standard,1,2025Q1,1.08,1,0,0.851,108.9,BM-07,126.9,1,train
+LT-00087,Power transformer,100MVA,India,custom,1,2025Q2,1.105,1,0,0.789,144.1,BM-01,179.0,1,train
+LT-00088,Power transformer,100MVA,North America,configured,3,2024Q1,0.98,0,0,0.776,150.8,BM-01,159.9,1,val
+LT-00089,MV cable,15kV 500kcmil,East Asia,configured,1,2024Q3,1.03,0,0,0.605,30.8,assumption,32.1,1,train
+LT-00090,MV cable,15kV 500kcmil,North America,configured,8,2025Q3,1.13,0,0,0.61,43.6,assumption,46.8,1,train
+LT-00091,MV switchgear,38kV,North America,standard,6,2025Q2,1.105,0,0,0.794,101.1,BM-05,107.0,1,train
+LT-00092,Power transformer,100MVA,India,configured,8,2026Q2,1.13,0,0,0.934,142.2,BM-01,137.1,1,train
+LT-00093,Chiller,500TR,India,configured,2,2026Q3,1.09,0,0,0.74,32.2,assumption,28.4,1,train
+LT-00094,MV switchgear,15kV,Europe,configured,2,2026Q1,1.13,1,0,0.754,82.4,BM-04,85.2,1,val
+LT-00095,MV switchgear,38kV,Europe,standard,3,2024Q4,1.055,1,0,0.61,95.8,BM-05,125.5,1,train
+LT-00096,Diesel generator,2MW,India,standard,6,2024Q3,1.03,0,1,0.79,40.8,assumption,38.2,1,train
+LT-00097,MV switchgear,15kV,North America,custom,1,2024Q3,1.03,1,1,0.788,74.7,BM-04,76.2,1,train
+LT-00098,MV cable,15kV 500kcmil,India,configured,2,2024Q4,1.055,0,0,0.616,32.0,assumption,34.1,1,train
+LT-00099,Power transformer,100MVA,Europe,configured,1,2024Q1,0.98,0,0,0.9,142.4,BM-01,147.2,1,train
+LT-00100,MV switchgear,15kV,East Asia,configured,8,2023Q4,0.955,1,0,0.803,63.8,BM-04,71.6,1,train
+LT-00101,MV switchgear,38kV,East Asia,standard,2,2024Q3,1.03,0,0,0.871,86.7,BM-05,75.5,1,train
+LT-00102,Diesel generator,2MW,India,configured,1,2025Q1,1.08,0,0,0.981,45.5,assumption,44.4,1,val
+LT-00103,MV cable,15kV 500kcmil,India,standard,1,2023Q2,0.905,0,0,0.888,21.0,assumption,22.5,1,train
+LT-00104,Pad-mount transformer,2500kVA,East Asia,custom,1,2024Q3,1.03,1,0,0.88,70.4,BM-06,86.3,1,train
+LT-00105,HV circuit breaker,145kV,India,configured,2,2023Q1,0.88,0,0,0.864,100.6,BM-07,107.4,1,train
+LT-00106,HV circuit breaker,145kV,India,configured,4,2025Q2,1.105,1,1,0.577,148.3,BM-07,140.5,1,train
+LT-00107,UPS,500kVA,East Asia,standard,2,2024Q4,1.055,0,0,0.854,22.0,assumption,21.3,1,train
+LT-00108,Pad-mount transformer,2500kVA,India,custom,1,2023Q3,0.93,0,1,0.808,44.0,BM-06,48.4,1,val
+LT-00109,Chiller,500TR,India,standard,2,2023Q2,0.905,0,0,0.711,23.4,assumption,21.6,1,train
+LT-00110,Diesel generator,2MW,India,custom,3,2023Q2,0.905,0,0,0.656,50.3,assumption,49.3,1,val
+LT-00111,Diesel generator,2MW,India,standard,6,2024Q1,0.98,0,0,0.719,41.1,assumption,36.0,1,test
+LT-00112,Busway,4000A,India,configured,3,2026Q3,1.09,0,0,0.588,16.0,assumption,22.3,1,train
+LT-00113,LV switchboard,4000A,India,standard,6,2025Q3,1.13,0,0,0.595,33.3,assumption,38.7,1,train
+LT-00114,LV switchboard,4000A,India,custom,3,2026Q2,1.1,1,1,0.882,29.1,assumption,27.8,1,train
+LT-00115,Pad-mount transformer,2500kVA,India,configured,8,2024Q3,1.03,0,0,0.871,50.2,BM-06,40.2,1,val
+LT-00116,Power transformer,100MVA,East Asia,custom,6,2025Q4,1.13,1,0,0.671,168.2,BM-01,145.9,1,train
+LT-00117,Busway,4000A,India,configured,1,2024Q3,1.03,0,0,0.556,13.6,assumption,17.5,1,train
+LT-00118,MV switchgear,38kV,North America,standard,4,2025Q2,1.105,0,0,0.75,110.1,BM-05,109.3,1,train
+LT-00119,HV circuit breaker,145kV,India,custom,1,2024Q2,1.005,0,0,0.456,145.4,BM-07,141.0,1,train
+LT-00120,GSU transformer,200MVA,India,configured,8,2024Q2,1.005,0,1,0.728,115.4,BM-02,146.7,1,train
+LT-00121,Busway,4000A,India,custom,8,2023Q2,0.905,0,0,0.795,17.1,assumption,13.8,1,test
+LT-00122,MV switchgear,38kV,India,standard,8,2023Q3,0.93,0,0,0.735,71.4,BM-05,63.2,1,train
+LT-00123,MV cable,15kV 500kcmil,Europe,configured,8,2025Q4,1.12,0,0,0.454,43.9,assumption,44.4,1,train
+LT-00124,Busway,4000A,India,configured,2,2025Q3,1.13,0,0,0.635,15.1,assumption,19.6,1,test
+LT-00125,MV switchgear,15kV,India,standard,8,2023Q4,0.955,0,0,0.792,61.6,BM-04,52.2,1,train
+LT-00126,MV switchgear,15kV,East Asia,custom,2,2023Q2,0.905,1,0,0.831,70.3,BM-04,70.4,1,test
+LT-00127,Diesel generator,2MW,North America,configured,1,2024Q1,0.98,0,0,0.912,53.4,assumption,45.3,1,train
+LT-00128,HV circuit breaker,145kV,Europe,configured,8,2024Q1,0.98,0,0,0.906,134.1,BM-07,135.4,1,train
+LT-00129,Diesel generator,2MW,Europe,custom,1,2026Q3,1.09,1,0,0.554,74.9,assumption,107.1,1,train
+LT-00130,HV circuit breaker,145kV,India,configured,4,2025Q4,1.13,0,0,0.799,115.5,BM-07,117.0,1,train
+LT-00131,Diesel generator,2MW,India,standard,2,2025Q4,1.12,0,0,0.929,45.5,assumption,56.5,1,val
+LT-00132,Diesel generator,2MW,Europe,custom,4,2025Q3,1.13,0,0,0.79,71.8,assumption,71.1,1,train
+LT-00133,Chiller,500TR,North America,standard,2,2025Q1,1.08,0,0,0.879,33.0,assumption,39.7,1,test
+LT-00134,HV circuit breaker,145kV,Europe,configured,1,2025Q3,1.13,0,0,0.707,130.3,BM-07,126.0,1,val
+LT-00135,LV switchboard,4000A,East Asia,configured,3,2025Q4,1.12,0,0,0.6,28.4,assumption,35.9,1,train
+LT-00136,Diesel generator,2MW,Europe,configured,3,2024Q3,1.03,0,0,0.808,61.9,assumption,52.1,1,test
+LT-00137,MV switchgear,38kV,India,configured,4,2026Q2,1.13,0,0,0.491,94.1,BM-05,90.9,1,test
+LT-00138,Power transformer,100MVA,East Asia,configured,6,2023Q1,0.88,0,0,0.838,102.2,BM-01,117.6,1,test
+LT-00139,MV cable,15kV 500kcmil,India,standard,2,2026Q1,1.11,0,0,0.656,24.8,assumption,30.0,1,val
+LT-00140,MV cable,15kV 500kcmil,India,standard,3,2025Q1,1.08,0,1,0.784,21.7,assumption,26.0,1,val
+LT-00141,MV switchgear,38kV,India,standard,3,2024Q2,1.005,0,0,0.705,77.1,BM-05,84.5,1,train
+LT-00142,GSU transformer,200MVA,India,configured,4,2023Q2,0.905,0,0,0.415,127.5,BM-02,147.3,1,test
+LT-00143,LV switchboard,4000A,India,standard,1,2026Q1,1.11,0,0,0.964,26.5,assumption,24.2,1,train
+LT-00144,Power transformer,100MVA,North America,configured,1,2023Q3,0.93,0,0,0.439,132.5,BM-01,135.3,1,train
+LT-00145,LV switchboard,4000A,India,configured,1,2025Q4,1.12,0,0,0.935,30.1,assumption,22.5,1,test
+LT-00146,MV cable,15kV 500kcmil,India,configured,2,2025Q3,1.13,0,0,0.516,31.8,assumption,33.9,1,test
+LT-00147,UPS,500kVA,East Asia,custom,1,2023Q3,0.93,0,0,0.789,25.1,assumption,26.1,1,test
+LT-00148,Chiller,500TR,East Asia,configured,8,2025Q2,1.105,0,0,0.609,33.4,assumption,33.9,1,train
+LT-00149,HV circuit breaker,145kV,North America,configured,3,2023Q4,0.955,1,0,0.75,128.3,BM-07,145.9,1,train
+LT-00150,HV circuit breaker,145kV,East Asia,configured,6,2025Q4,1.13,1,0,0.943,135.8,BM-07,129.3,1,train
+LT-00151,MV switchgear,38kV,North America,configured,1,2025Q2,1.105,0,0,0.892,106.0,BM-05,121.7,1,train
+LT-00152,HV circuit breaker,145kV,East Asia,custom,8,2025Q3,1.13,1,0,0.875,187.1,BM-07,227.3,1,train
+LT-00153,MV switchgear,15kV,East Asia,configured,1,2023Q2,0.905,0,0,0.931,46.6,BM-04,60.9,1,val
+LT-00154,UPS,500kVA,India,configured,1,2025Q4,1.12,0,0,0.721,24.7,assumption,24.1,1,train
+LT-00155,Pad-mount transformer,2500kVA,India,configured,3,2024Q1,0.98,0,0,0.636,48.4,BM-06,46.0,1,train
+LT-00156,Busway,4000A,North America,configured,4,2025Q1,1.08,1,0,0.639,21.0,assumption,33.0,1,train
+LT-00157,MV switchgear,15kV,Europe,configured,1,2025Q4,1.13,0,0,0.587,64.5,BM-04,86.3,1,train
+LT-00158,Diesel generator,2MW,East Asia,configured,2,2025Q1,1.08,0,0,0.954,48.1,assumption,53.3,1,val
+LT-00159,LV switchboard,4000A,India,configured,8,2025Q4,1.12,0,0,0.81,26.9,assumption,33.7,1,train
+LT-00160,MV switchgear,38kV,East Asia,configured,4,2023Q3,0.93,0,0,0.564,89.9,BM-05,88.0,1,test
+LT-00161,MV switchgear,15kV,Europe,configured,4,2026Q3,1.13,0,0,0.731,73.7,BM-04,102.2,1,test
+LT-00162,Busway,4000A,East Asia,configured,1,2026Q3,1.09,1,0,0.784,16.0,assumption,21.9,1,train
+LT-00163,HV circuit breaker,145kV,India,standard,2,2024Q1,0.98,0,0,0.825,100.3,BM-07,96.7,1,train
+LT-00164,Busway,4000A,India,standard,1,2023Q1,0.88,0,1,0.951,11.2,assumption,9.2,1,train
+LT-00165,HV circuit breaker,145kV,East Asia,standard,2,2026Q1,1.13,0,0,0.857,109.1,BM-07,108.8,1,test
+LT-00166,Pad-mount transformer,2500kVA,Europe,standard,2,2026Q2,1.1,0,0,0.869,54.5,BM-06,44.3,1,val
+LT-00167,Pad-mount transformer,2500kVA,East Asia,custom,1,2025Q2,1.105,1,0,0.715,70.5,BM-06,60.6,1,train
+LT-00168,Chiller,500TR,India,custom,8,2025Q1,1.08,0,0,0.904,33.6,assumption,37.3,1,train
+LT-00169,Pad-mount transformer,2500kVA,East Asia,configured,6,2026Q2,1.1,0,0,0.35,56.3,BM-06,57.6,1,train
+LT-00170,MV switchgear,15kV,North America,custom,2,2024Q4,1.055,0,0,0.59,90.8,BM-04,83.0,1,train
+LT-00171,Diesel generator,2MW,North America,standard,8,2026Q3,1.09,0,0,0.893,47.1,assumption,50.9,1,train
+LT-00172,Busway,4000A,India,standard,4,2025Q3,1.13,0,1,0.856,13.9,assumption,13.4,1,train
+LT-00173,Power transformer,100MVA,Europe,custom,1,2026Q1,1.13,1,0,0.756,192.5,BM-01,213.9,1,val
+LT-00174,Diesel generator,2MW,India,configured,2,2025Q3,1.13,0,0,0.927,50.1,assumption,41.1,1,train
+LT-00175,HV circuit breaker,145kV,Europe,configured,4,2023Q4,0.955,0,0,0.674,118.6,BM-07,129.4,1,train
+LT-00176,UPS,500kVA,East Asia,custom,1,2024Q1,0.98,0,0,0.811,24.8,assumption,35.6,1,test
+LT-00177,GSU transformer,200MVA,Europe,standard,6,2024Q3,1.03,0,1,0.566,150.1,BM-02,192.2,1,train
+LT-00178,GSU transformer,200MVA,India,standard,8,2025Q3,1.13,0,0,0.642,143.4,BM-02,139.7,1,train
+LT-00179,Busway,4000A,East Asia,configured,1,2024Q4,1.055,0,0,0.806,15.8,assumption,15.9,1,train
+LT-00180,Power transformer,100MVA,India,configured,1,2024Q3,1.03,0,0,0.594,112.2,BM-01,112.0,1,train
+LT-00181,MV switchgear,15kV,India,custom,2,2025Q1,1.08,1,0,0.803,67.1,BM-04,77.8,1,train
+LT-00182,GSU transformer,200MVA,North America,configured,8,2025Q3,1.13,0,0,0.82,197.4,BM-02,200.1,1,test
+LT-00183,Diesel generator,2MW,India,standard,4,2023Q4,0.955,0,1,0.731,34.6,assumption,30.8,1,train
+LT-00184,Pad-mount transformer,2500kVA,India,standard,1,2023Q4,0.955,0,0,0.872,39.3,BM-06,43.2,1,train
+LT-00185,Chiller,500TR,East Asia,configured,1,2026Q1,1.11,0,0,0.465,31.4,assumption,29.8,1,train
+LT-00186,UPS,500kVA,India,configured,6,2025Q4,1.12,0,0,0.641,26.3,assumption,31.2,1,train
+LT-00187,MV cable,15kV 500kcmil,Europe,custom,1,2024Q2,1.005,0,0,0.896,36.5,assumption,37.7,1,test
+LT-00188,Power transformer,100MVA,India,configured,2,2025Q1,1.08,0,0,0.862,124.8,BM-01,123.9,1,train
+LT-00189,LV switchboard,4000A,East Asia,configured,1,2023Q3,0.93,0,1,0.878,22.9,assumption,27.9,1,train
+LT-00190,Power transformer,100MVA,Europe,standard,3,2023Q2,0.905,1,0,0.744,112.6,BM-01,138.7,1,train
+LT-00191,HV circuit breaker,145kV,India,custom,4,2023Q3,0.93,0,0,0.891,112.8,BM-07,117.0,1,train
+LT-00192,HV circuit breaker,145kV,Europe,standard,8,2025Q1,1.08,1,0,0.85,120.3,BM-07,152.0,1,train
+LT-00193,UPS,500kVA,North America,custom,2,2026Q3,1.09,0,0,0.906,34.2,assumption,35.7,1,train
+LT-00194,MV switchgear,38kV,India,standard,3,2024Q1,0.98,0,0,0.715,71.9,BM-05,89.9,1,train
+LT-00195,MV switchgear,38kV,East Asia,standard,4,2026Q2,1.13,0,0,0.923,85.1,BM-05,90.2,1,train
+LT-00196,HV circuit breaker,145kV,North America,custom,3,2025Q1,1.08,0,0,0.667,222.3,BM-07,215.9,1,train
+LT-00197,UPS,500kVA,Europe,standard,8,2025Q2,1.105,0,0,0.694,29.6,assumption,27.8,1,train
+LT-00198,GSU transformer,200MVA,North America,configured,1,2023Q4,0.955,0,1,0.626,145.3,BM-02,140.1,1,test
+LT-00199,Pad-mount transformer,2500kVA,Europe,configured,1,2024Q4,1.055,0,0,0.989,53.2,BM-06,57.3,1,train
+LT-00200,Power transformer,100MVA,India,standard,1,2024Q1,0.98,0,0,0.883,98.4,BM-01,114.5,1,train
+LT-00201,GSU transformer,200MVA,India,standard,1,2026Q3,1.13,0,0,0.735,138.3,BM-02,146.4,1,train
+LT-00202,LV switchboard,4000A,India,configured,1,2025Q2,1.105,0,1,0.711,26.1,assumption,40.5,1,val
+LT-00203,MV switchgear,15kV,India,standard,2,2023Q2,0.905,0,0,0.54,50.7,BM-04,63.4,1,val
+LT-00204,Busway,4000A,East Asia,standard,2,2024Q1,0.98,0,0,0.746,14.0,assumption,14.0,1,train
+LT-00205,HV circuit breaker,145kV,India,standard,6,2024Q1,0.98,0,0,0.75,105.6,BM-07,91.8,1,train
+LT-00206,GSU transformer,200MVA,India,standard,4,2024Q1,0.98,0,1,0.66,110.1,BM-02,94.3,1,val
+LT-00207,Power transformer,100MVA,East Asia,standard,2,2025Q1,1.08,1,0,0.82,104.4,BM-01,114.5,1,test
+LT-00208,Pad-mount transformer,2500kVA,Europe,standard,1,2026Q2,1.1,0,0,0.604,60.8,BM-06,72.1,1,train
+LT-00209,MV cable,15kV 500kcmil,India,custom,4,2024Q4,1.055,0,0,0.99,32.8,assumption,31.3,1,train
+LT-00210,MV switchgear,38kV,East Asia,custom,4,2026Q2,1.13,0,0,0.957,111.1,BM-05,133.5,1,train
+LT-00211,GSU transformer,200MVA,India,standard,4,2026Q3,1.13,0,0,0.829,144.2,BM-02,134.0,1,val
+LT-00212,LV switchboard,4000A,North America,configured,3,2025Q4,1.12,0,0,0.674,36.6,assumption,39.7,1,train
+LT-00213,GSU transformer,200MVA,India,configured,8,2025Q1,1.08,0,0,0.976,157.5,BM-02,140.5,1,test
+LT-00214,UPS,500kVA,India,standard,1,2024Q2,1.005,0,0,0.938,18.6,assumption,17.1,1,train
+LT-00215,Busway,4000A,East Asia,standard,8,2025Q4,1.12,0,0,0.827,16.8,assumption,14.9,1,train
+LT-00216,Diesel generator,2MW,East Asia,configured,1,2023Q3,0.93,0,0,0.868,41.1,assumption,40.6,1,train
+LT-00217,UPS,500kVA,Europe,configured,6,2025Q2,1.105,1,0,0.847,29.2,assumption,29.2,1,train
+LT-00218,MV switchgear,38kV,Europe,configured,3,2025Q4,1.13,0,0,0.897,107.8,BM-05,87.5,1,test
+LT-00219,LV switchboard,4000A,India,custom,8,2025Q3,1.13,0,0,0.75,37.8,assumption,47.7,1,train
+LT-00220,Diesel generator,2MW,East Asia,standard,1,2025Q2,1.105,1,0,0.989,48.7,assumption,56.4,1,train
+LT-00221,Pad-mount transformer,2500kVA,Europe,standard,6,2023Q4,0.955,0,0,0.835,49.1,BM-06,62.8,1,train
+LT-00222,Diesel generator,2MW,East Asia,standard,3,2025Q2,1.105,0,0,0.835,40.9,assumption,48.8,1,train
+LT-00223,GSU transformer,200MVA,India,standard,3,2023Q2,0.905,0,0,0.816,115.5,BM-02,110.5,1,test
+LT-00224,HV circuit breaker,145kV,East Asia,standard,2,2024Q2,1.005,0,0,0.697,106.9,BM-07,111.2,1,train
+LT-00225,HV circuit breaker,145kV,India,configured,1,2025Q2,1.105,0,0,0.622,141.9,BM-07,151.8,1,train
+LT-00226,GSU transformer,200MVA,East Asia,custom,6,2024Q2,1.005,0,0,0.82,172.5,BM-02,142.0,1,train
+LT-00227,Chiller,500TR,India,configured,6,2023Q4,0.955,0,0,0.503,30.6,assumption,27.7,1,test
+LT-00228,Busway,4000A,East Asia,configured,6,2024Q1,0.98,1,0,0.789,16.9,assumption,22.5,1,train
+LT-00229,Pad-mount transformer,2500kVA,North America,configured,8,2026Q1,1.11,0,0,0.668,76.4,BM-06,76.9,1,train
+LT-00230,MV cable,15kV 500kcmil,Europe,custom,8,2024Q2,1.005,1,0,0.718,40.0,assumption,36.2,1,val
+LT-00231,Pad-mount transformer,2500kVA,Europe,custom,4,2024Q4,1.055,1,0,0.906,80.9,BM-06,89.0,1,train
+LT-00232,Chiller,500TR,North America,standard,2,2024Q4,1.055,0,0,0.602,35.3,assumption,35.4,1,train
+LT-00233,Busway,4000A,Europe,configured,4,2025Q3,1.13,0,0,0.83,17.7,assumption,27.3,1,val
+LT-00234,UPS,500kVA,India,standard,6,2023Q1,0.88,0,0,0.86,16.0,assumption,19.4,1,train
+LT-00235,Chiller,500TR,India,configured,6,2024Q3,1.03,0,0,0.841,27.3,assumption,35.7,1,train
+LT-00236,UPS,500kVA,Europe,standard,2,2023Q1,0.88,0,0,0.387,20.7,assumption,27.4,1,train
+LT-00237,Pad-mount transformer,2500kVA,India,configured,8,2023Q4,0.955,0,0,0.664,51.7,BM-06,61.1,1,train
+LT-00238,MV switchgear,15kV,North America,configured,3,2024Q3,1.03,0,1,0.479,77.1,BM-04,80.6,1,train
+LT-00239,UPS,500kVA,India,configured,1,2026Q3,1.09,1,0,0.657,27.4,assumption,27.8,1,train
+LT-00240,Busway,4000A,India,configured,2,2023Q4,0.955,0,0,0.854,12.2,assumption,17.9,1,train
+LT-00241,HV circuit breaker,145kV,East Asia,custom,1,2025Q4,1.13,0,0,0.35,179.1,BM-07,171.5,1,test
+LT-00242,LV switchboard,4000A,India,standard,1,2025Q2,1.105,0,0,0.62,24.0,assumption,28.3,1,test
+LT-00243,LV switchboard,4000A,Europe,configured,1,2024Q1,0.98,1,0,0.96,29.6,assumption,36.0,1,test
+LT-00244,MV cable,15kV 500kcmil,East Asia,configured,1,2023Q2,0.905,0,0,0.858,30.7,assumption,24.9,1,val
+LT-00245,Diesel generator,2MW,East Asia,configured,2,2023Q1,0.88,1,0,0.758,44.4,assumption,47.7,1,test
+LT-00246,HV circuit breaker,145kV,Europe,custom,1,2024Q3,1.03,0,0,0.626,170.9,BM-07,171.5,1,train
+LT-00247,LV switchboard,4000A,Europe,standard,6,2023Q2,0.905,0,0,0.965,24.3,assumption,22.6,1,train
+LT-00248,GSU transformer,200MVA,India,configured,2,2024Q1,0.98,1,0,0.501,146.9,BM-02,131.0,1,train
+LT-00249,HV circuit breaker,145kV,India,standard,1,2026Q3,1.13,0,0,0.535,117.6,BM-07,137.8,1,train
+LT-00250,MV switchgear,38kV,East Asia,standard,8,2024Q3,1.03,0,0,0.756,79.4,BM-05,78.3,1,test
+LT-00251,LV switchboard,4000A,North America,configured,1,2025Q1,1.08,0,0,0.575,36.5,assumption,41.5,1,train
+LT-00252,MV switchgear,38kV,India,configured,4,2023Q4,0.955,0,0,0.588,86.5,BM-05,90.6,1,train
+LT-00253,UPS,500kVA,India,standard,8,2024Q4,1.055,1,0,0.792,24.3,assumption,25.0,1,test
+LT-00254,Pad-mount transformer,2500kVA,East Asia,custom,6,2025Q2,1.105,1,0,0.825,69.3,BM-06,77.9,1,train
+LT-00255,Power transformer,100MVA,East Asia,configured,3,2023Q4,0.955,1,0,0.665,139.0,BM-01,116.7,1,train
+LT-00256,MV cable,15kV 500kcmil,Europe,configured,1,2023Q4,0.955,0,0,0.745,25.1,assumption,32.1,1,train
+LT-00257,UPS,500kVA,India,configured,1,2024Q1,0.98,0,1,0.891,20.2,assumption,18.3,1,test
+LT-00258,MV switchgear,15kV,Europe,configured,2,2023Q1,0.88,0,0,0.7,52.8,BM-04,47.0,1,train
+LT-00259,MV switchgear,15kV,East Asia,configured,2,2023Q2,0.905,1,0,0.716,62.8,BM-04,66.9,1,train
+LT-00260,MV switchgear,38kV,East Asia,standard,1,2025Q1,1.08,1,0,0.698,89.4,BM-05,96.0,1,train
+LT-00261,Busway,4000A,North America,configured,2,2026Q1,1.11,1,0,0.74,23.3,assumption,22.9,1,train
+LT-00262,UPS,500kVA,North America,configured,8,2023Q4,0.955,0,0,0.8,30.3,assumption,28.2,1,val
+LT-00263,UPS,500kVA,East Asia,configured,6,2025Q2,1.105,0,0,0.713,26.3,assumption,34.5,1,train
+LT-00264,HV circuit breaker,145kV,India,configured,2,2026Q2,1.13,0,0,0.671,115.5,BM-07,178.5,1,train
+LT-00265,MV switchgear,15kV,India,configured,1,2026Q2,1.13,0,0,0.919,59.1,BM-04,73.1,1,train
+LT-00266,Diesel generator,2MW,Europe,configured,8,2025Q4,1.12,0,0,0.921,63.3,assumption,62.8,1,val
+LT-00267,Pad-mount transformer,2500kVA,East Asia,configured,1,2023Q3,0.93,0,0,0.734,42.6,BM-06,48.3,1,train
+LT-00268,Diesel generator,2MW,North America,configured,3,2024Q4,1.055,0,0,0.722,68.4,assumption,72.8,1,train
+LT-00269,MV switchgear,15kV,India,configured,1,2023Q3,0.93,0,0,0.833,52.8,BM-04,63.5,1,val
+LT-00270,MV switchgear,38kV,East Asia,standard,4,2023Q2,0.905,0,0,0.895,61.0,BM-05,74.7,1,test
+LT-00271,MV switchgear,15kV,East Asia,standard,2,2025Q3,1.13,0,0,0.934,57.4,BM-04,58.8,1,val
+LT-00272,MV switchgear,15kV,India,custom,8,2023Q2,0.905,0,0,0.741,59.2,BM-04,86.3,1,train
+LT-00273,Power transformer,100MVA,North America,configured,3,2026Q3,1.13,0,1,0.831,153.3,BM-01,176.2,1,train
+LT-00274,MV cable,15kV 500kcmil,Europe,standard,1,2023Q1,0.88,1,0,0.732,24.7,assumption,27.8,1,train
+LT-00275,HV circuit breaker,145kV,North America,configured,1,2025Q3,1.13,0,0,0.759,165.5,BM-07,175.2,1,train
+LT-00276,LV switchboard,4000A,Europe,standard,1,2023Q4,0.955,1,1,0.79,33.5,assumption,27.4,1,train
+LT-00277,Diesel generator,2MW,India,standard,6,2023Q1,0.88,0,0,0.844,35.9,assumption,40.5,1,val
+LT-00278,Power transformer,100MVA,Europe,configured,1,2023Q4,0.955,0,1,0.627,116.0,BM-01,143.6,1,train
+LT-00279,Diesel generator,2MW,Europe,custom,6,2026Q2,1.1,1,0,0.813,80.0,assumption,64.2,1,val
+LT-00280,Power transformer,100MVA,India,configured,1,2025Q3,1.13,0,1,0.603,116.8,BM-01,119.5,1,test
+LT-00281,MV switchgear,15kV,India,standard,2,2024Q4,1.055,0,0,0.917,51.3,BM-04,63.0,1,train
+LT-00282,Pad-mount transformer,2500kVA,East Asia,configured,2,2024Q3,1.03,1,1,0.698,51.4,BM-06,51.6,1,train
+LT-00283,MV switchgear,15kV,Europe,standard,1,2025Q2,1.105,0,0,0.732,58.5,BM-04,72.3,1,test
+LT-00284,HV circuit breaker,145kV,Europe,standard,8,2023Q3,0.93,1,0,0.863,128.5,BM-07,111.3,1,test
+LT-00285,UPS,500kVA,Europe,configured,2,2026Q3,1.09,1,0,0.812,30.0,assumption,32.8,1,test
+LT-00286,Power transformer,100MVA,East Asia,configured,6,2023Q4,0.955,0,0,0.631,117.9,BM-01,140.2,1,train
+LT-00287,HV circuit breaker,145kV,India,configured,3,2024Q2,1.005,0,0,0.824,110.7,BM-07,119.9,1,train
+LT-00288,Busway,4000A,East Asia,configured,4,2026Q2,1.1,0,1,0.406,16.7,assumption,17.4,1,train
+LT-00289,MV cable,15kV 500kcmil,North America,configured,6,2024Q4,1.055,0,0,0.716,38.2,assumption,39.1,1,test
+LT-00290,Power transformer,100MVA,Europe,custom,1,2024Q4,1.055,0,0,0.747,179.7,BM-01,228.3,1,test
+LT-00291,MV switchgear,15kV,East Asia,custom,3,2024Q1,0.98,1,0,0.638,85.1,BM-04,85.8,1,train
+LT-00292,LV switchboard,4000A,East Asia,standard,4,2023Q4,0.955,0,1,0.583,24.9,assumption,29.6,1,train
+LT-00293,HV circuit breaker,145kV,East Asia,custom,2,2026Q2,1.13,1,0,0.565,183.4,BM-07,186.8,1,train
+LT-00294,LV switchboard,4000A,India,configured,6,2023Q1,0.88,1,0,0.848,26.8,assumption,27.7,1,test
+LT-00295,Chiller,500TR,East Asia,custom,2,2023Q2,0.905,0,0,0.35,33.8,assumption,33.0,1,train
+LT-00296,UPS,500kVA,India,configured,1,2024Q1,0.98,0,1,0.702,19.3,assumption,21.5,1,train
+LT-00297,MV cable,15kV 500kcmil,North America,configured,3,2026Q1,1.11,1,0,0.79,46.7,assumption,44.5,1,val
+LT-00298,MV switchgear,15kV,East Asia,standard,1,2024Q2,1.005,0,0,0.812,49.2,BM-04,51.7,1,test
+LT-00299,UPS,500kVA,Europe,configured,4,2025Q1,1.08,0,0,0.881,24.8,assumption,24.0,1,train
+LT-00300,HV circuit breaker,145kV,North America,configured,4,2023Q4,0.955,0,0,0.968,120.0,BM-07,131.3,1,train
+LT-00301,Chiller,500TR,India,custom,8,2025Q4,1.12,0,1,0.886,34.8,assumption,37.2,1,train
+LT-00302,GSU transformer,200MVA,India,custom,4,2025Q2,1.105,0,0,0.907,169.0,BM-02,163.1,1,train
+LT-00303,LV switchboard,4000A,East Asia,standard,3,2024Q4,1.055,0,0,0.881,26.7,assumption,26.5,1,train
+LT-00304,GSU transformer,200MVA,Europe,standard,4,2025Q2,1.105,0,0,0.843,153.7,BM-02,177.2,1,train
+LT-00305,HV circuit breaker,145kV,India,configured,2,2023Q4,0.955,0,1,0.413,118.3,BM-07,115.9,1,train
+LT-00306,HV circuit breaker,145kV,East Asia,configured,8,2025Q1,1.08,0,0,0.889,144.6,BM-07,154.2,1,train
+LT-00307,UPS,500kVA,Europe,custom,1,2026Q1,1.11,0,1,0.709,30.7,assumption,39.4,1,train
+LT-00308,Power transformer,100MVA,North America,standard,4,2023Q1,0.88,0,0,0.945,110.5,BM-01,143.1,1,train
+LT-00309,GSU transformer,200MVA,East Asia,standard,1,2024Q1,0.98,1,1,0.851,118.9,BM-02,117.0,1,train
+LT-00310,UPS,500kVA,India,configured,1,2026Q3,1.09,0,1,0.87,18.9,assumption,23.3,1,train
+LT-00311,LV switchboard,4000A,East Asia,configured,3,2025Q2,1.105,0,0,0.682,30.6,assumption,39.0,1,val
+LT-00312,Chiller,500TR,North America,configured,6,2025Q4,1.12,0,0,0.555,38.8,assumption,48.1,1,train
+LT-00313,Power transformer,100MVA,East Asia,standard,1,2023Q1,0.88,0,0,0.892,83.2,BM-01,98.2,1,train
+LT-00314,UPS,500kVA,India,standard,6,2024Q3,1.03,0,0,0.713,20.9,assumption,23.6,1,train
+LT-00315,LV switchboard,4000A,India,custom,2,2023Q1,0.88,0,0,0.806,32.9,assumption,30.8,1,train
+LT-00316,Busway,4000A,North America,standard,2,2023Q1,0.88,0,0,0.804,13.7,assumption,20.4,1,val
+LT-00317,MV cable,15kV 500kcmil,Europe,standard,4,2024Q3,1.03,1,0,0.771,34.0,assumption,40.6,1,train
+LT-00318,MV switchgear,38kV,East Asia,configured,1,2024Q1,0.98,1,1,0.382,86.3,BM-05,102.3,1,train
+LT-00319,Pad-mount transformer,2500kVA,Europe,configured,4,2025Q3,1.13,0,0,0.603,72.7,BM-06,78.4,1,train
+LT-00320,Busway,4000A,Europe,configured,2,2025Q1,1.08,0,0,0.953,17.4,assumption,22.4,1,train
+LT-00321,LV switchboard,4000A,East Asia,configured,3,2026Q3,1.09,1,0,0.741,35.4,assumption,39.3,1,train
+LT-00322,LV switchboard,4000A,East Asia,configured,1,2023Q1,0.88,0,0,0.83,21.4,assumption,25.3,1,train
+LT-00323,MV switchgear,38kV,Europe,standard,2,2025Q4,1.13,1,0,0.94,103.8,BM-05,91.4,1,train
+LT-00324,Power transformer,100MVA,East Asia,configured,2,2023Q4,0.955,0,0,0.696,146.3,BM-01,134.3,1,test
+LT-00325,HV circuit breaker,145kV,India,configured,1,2025Q3,1.13,0,0,0.732,125.8,BM-07,116.8,1,train
+LT-00326,MV cable,15kV 500kcmil,India,configured,1,2023Q1,0.88,0,1,0.779,22.9,assumption,24.5,1,train
+LT-00327,MV switchgear,15kV,India,standard,1,2024Q1,0.98,0,1,0.798,49.7,BM-04,55.0,1,test
+LT-00328,Power transformer,100MVA,India,configured,1,2023Q4,0.955,0,0,0.696,110.8,BM-01,113.3,1,train
+LT-00329,MV switchgear,38kV,India,configured,2,2025Q1,1.08,0,0,0.607,79.8,BM-05,94.8,1,train
+LT-00330,LV switchboard,4000A,India,configured,4,2025Q3,1.13,1,0,0.791,29.8,assumption,34.3,1,val
+LT-00331,Diesel generator,2MW,India,standard,2,2025Q3,1.13,0,0,0.635,50.4,assumption,57.4,1,train
+LT-00332,HV circuit breaker,145kV,India,configured,1,2026Q1,1.13,0,0,0.614,133.6,BM-07,112.2,1,train
+LT-00333,MV switchgear,38kV,India,standard,6,2024Q2,1.005,0,0,0.839,72.6,BM-05,95.4,1,train
+LT-00334,MV switchgear,38kV,North America,configured,8,2024Q1,0.98,1,0,0.686,110.2,BM-05,110.4,1,train
+LT-00335,Chiller,500TR,East Asia,configured,4,2024Q4,1.055,0,1,0.837,30.9,assumption,29.0,1,train
+LT-00336,Power transformer,100MVA,East Asia,custom,2,2024Q4,1.055,0,0,0.839,146.5,BM-01,152.3,1,train
+LT-00337,MV cable,15kV 500kcmil,North America,configured,2,2025Q1,1.08,0,0,0.551,38.0,assumption,45.0,1,train
+LT-00338,Pad-mount transformer,2500kVA,East Asia,configured,3,2025Q4,1.12,0,1,0.99,53.0,BM-06,71.7,1,test
+LT-00339,GSU transformer,200MVA,India,standard,1,2023Q2,0.905,0,0,0.575,98.5,BM-02,124.0,1,train
+LT-00340,Diesel generator,2MW,East Asia,configured,1,2023Q2,0.905,0,0,0.761,39.0,assumption,45.4,1,train
+LT-00341,MV cable,15kV 500kcmil,India,standard,2,2024Q1,0.98,0,0,0.757,24.6,assumption,30.4,1,val
+LT-00342,HV circuit breaker,145kV,India,standard,1,2025Q2,1.105,0,0,0.904,98.0,BM-07,84.7,1,train
+LT-00343,HV circuit breaker,145kV,Europe,custom,2,2023Q4,0.955,0,0,0.952,174.0,BM-07,123.3,1,test
+LT-00344,MV cable,15kV 500kcmil,India,standard,4,2025Q2,1.105,0,0,0.966,25.6,assumption,26.6,1,train
+LT-00345,Pad-mount transformer,2500kVA,India,standard,1,2025Q2,1.105,1,0,0.705,44.0,BM-06,44.7,1,train
+LT-00346,MV cable,15kV 500kcmil,India,standard,8,2024Q3,1.03,0,0,0.64,30.4,assumption,29.4,1,train
+LT-00347,UPS,500kVA,Europe,standard,1,2025Q2,1.105,1,0,0.966,23.7,assumption,26.1,1,train
+LT-00348,GSU transformer,200MVA,Europe,standard,1,2025Q2,1.105,1,0,0.391,190.0,BM-02,172.3,1,val
+LT-00349,Power transformer,100MVA,India,custom,1,2026Q1,1.13,0,0,0.843,151.4,BM-01,161.6,1,train
+LT-00350,GSU transformer,200MVA,North America,custom,1,2026Q2,1.13,0,0,0.782,190.1,BM-02,216.6,1,train
+LT-00351,MV switchgear,15kV,Europe,configured,2,2023Q3,0.93,0,0,0.83,59.0,BM-04,71.0,1,train
+LT-00352,Power transformer,100MVA,India,configured,6,2025Q1,1.08,0,0,0.552,132.0,BM-01,142.6,1,train
+LT-00353,Diesel generator,2MW,Europe,standard,1,2025Q2,1.105,1,0,0.877,52.1,assumption,63.3,1,test
+LT-00354,Busway,4000A,Europe,configured,1,2024Q1,0.98,0,0,0.798,16.5,assumption,16.9,1,train
+LT-00355,HV circuit breaker,145kV,India,configured,6,2026Q3,1.13,0,0,0.932,125.3,BM-07,134.5,1,val
+LT-00356,HV circuit breaker,145kV,Europe,custom,4,2025Q4,1.13,0,0,0.717,188.8,BM-07,193.9,1,test
+LT-00357,MV switchgear,38kV,Europe,configured,8,2025Q3,1.13,0,0,0.83,105.2,BM-05,133.5,1,train
+LT-00358,Pad-mount transformer,2500kVA,India,configured,1,2025Q2,1.105,0,0,0.796,56.7,BM-06,52.8,1,train
+LT-00359,Busway,4000A,North America,custom,1,2026Q3,1.09,0,0,0.832,22.4,assumption,26.9,1,train
+LT-00360,Power transformer,100MVA,North America,configured,8,2024Q4,1.055,0,1,0.913,149.2,BM-01,121.4,1,train
+LT-00361,Diesel generator,2MW,India,configured,8,2026Q1,1.11,0,0,0.797,58.4,assumption,64.4,1,train
+LT-00362,MV switchgear,38kV,East Asia,standard,1,2025Q3,1.13,0,0,0.524,85.1,BM-05,90.9,1,train
+LT-00363,MV switchgear,15kV,India,custom,1,2025Q3,1.13,0,1,0.857,64.8,BM-04,82.3,1,train
+LT-00364,Chiller,500TR,Europe,standard,8,2025Q4,1.12,1,0,0.746,36.4,assumption,57.7,1,train
+LT-00365,Diesel generator,2MW,East Asia,configured,2,2025Q4,1.12,0,0,0.362,55.1,assumption,58.7,1,train
+LT-00366,LV switchboard,4000A,India,configured,6,2023Q1,0.88,1,1,0.554,26.1,assumption,27.1,1,train
+LT-00367,LV switchboard,4000A,North America,configured,1,2026Q1,1.11,0,0,0.884,34.4,assumption,33.3,1,train
+LT-00368,HV circuit breaker,145kV,India,configured,6,2026Q3,1.13,0,0,0.458,145.6,BM-07,163.1,1,val
+LT-00369,Busway,4000A,India,custom,8,2026Q2,1.1,0,1,0.818,15.3,assumption,15.7,1,val
+LT-00370,Diesel generator,2MW,Europe,configured,2,2026Q1,1.11,0,0,0.852,56.2,assumption,70.0,1,train
+LT-00371,MV switchgear,15kV,Europe,configured,1,2025Q2,1.105,0,1,0.803,77.3,BM-04,68.9,1,train
+LT-00372,Power transformer,100MVA,Europe,configured,1,2025Q3,1.13,1,0,0.876,164.5,BM-01,188.6,1,test
+LT-00373,Power transformer,100MVA,Europe,custom,4,2023Q2,0.905,1,1,0.763,136.7,BM-01,136.6,1,val
+LT-00374,MV switchgear,15kV,North America,custom,4,2026Q3,1.13,0,0,0.614,106.0,BM-04,105.1,1,train
+LT-00375,Pad-mount transformer,2500kVA,East Asia,standard,4,2025Q3,1.13,0,0,0.575,57.6,BM-06,52.6,1,val
+LT-00376,HV circuit breaker,145kV,Europe,standard,2,2025Q3,1.13,1,1,0.894,133.3,BM-07,169.7,1,train
+LT-00377,Chiller,500TR,India,configured,4,2026Q2,1.1,0,0,0.484,32.1,assumption,32.9,1,train
+LT-00378,Power transformer,100MVA,Europe,configured,2,2023Q1,0.88,0,0,0.812,116.7,BM-01,153.9,1,train
+LT-00379,Diesel generator,2MW,Europe,configured,2,2024Q1,0.98,0,0,0.747,52.5,assumption,58.2,1,val
+LT-00380,MV cable,15kV 500kcmil,East Asia,configured,1,2026Q3,1.09,1,0,0.91,31.6,assumption,30.2,1,train
+LT-00381,LV switchboard,4000A,India,standard,1,2023Q3,0.93,0,0,0.572,25.2,assumption,30.5,1,train
+LT-00382,MV switchgear,15kV,India,standard,1,2024Q3,1.03,0,0,0.588,52.4,BM-04,56.2,1,test
+LT-00383,Chiller,500TR,East Asia,custom,3,2023Q1,0.88,0,0,0.893,31.2,assumption,28.1,1,val
+LT-00384,Diesel generator,2MW,Europe,standard,8,2023Q4,0.955,1,0,0.972,47.2,assumption,52.8,1,val
+LT-00385,MV switchgear,15kV,India,configured,1,2025Q2,1.105,0,0,0.955,53.9,BM-04,59.2,1,val
+LT-00386,Diesel generator,2MW,East Asia,standard,4,2024Q1,0.98,1,0,0.65,47.4,assumption,61.2,1,train
+LT-00387,MV switchgear,15kV,Europe,configured,1,2024Q2,1.005,0,1,0.901,57.1,BM-04,60.0,1,test
+LT-00388,Busway,4000A,India,configured,1,2023Q2,0.905,0,0,0.564,12.6,assumption,16.0,1,train
+LT-00389,Diesel generator,2MW,India,standard,2,2025Q4,1.12,0,0,0.955,46.2,assumption,40.4,1,test
+LT-00390,GSU transformer,200MVA,East Asia,standard,3,2025Q2,1.105,0,0,0.538,140.6,BM-02,176.2,1,train
+LT-00391,GSU transformer,200MVA,Europe,configured,2,2026Q3,1.13,0,0,0.851,189.6,BM-02,179.8,1,train
+LT-00392,Power transformer,100MVA,India,configured,4,2026Q1,1.13,0,1,0.879,123.0,BM-01,119.1,1,train
+LT-00393,LV switchboard,4000A,East Asia,standard,3,2025Q2,1.105,0,0,0.44,29.1,assumption,35.4,1,train
+LT-00394,LV switchboard,4000A,India,configured,1,2025Q1,1.08,0,0,0.671,30.4,assumption,31.5,1,train
+LT-00395,MV switchgear,15kV,East Asia,standard,6,2025Q2,1.105,0,0,0.868,62.8,BM-04,57.5,1,val
+LT-00396,HV circuit breaker,145kV,North America,custom,8,2025Q2,1.105,0,0,0.853,213.7,BM-07,182.9,1,train
+LT-00397,HV circuit breaker,145kV,North America,configured,6,2024Q1,0.98,0,1,0.838,129.2,BM-07,152.8,1,test
+LT-00398,Power transformer,100MVA,East Asia,standard,3,2025Q2,1.105,0,0,0.785,120.1,BM-01,113.1,1,train
+LT-00399,Chiller,500TR,India,standard,1,2025Q2,1.105,0,0,0.561,25.3,assumption,31.3,1,train
+LT-00400,Chiller,500TR,East Asia,standard,1,2025Q4,1.12,0,0,0.794,26.6,assumption,33.7,1,train
+LT-00401,Power transformer,100MVA,East Asia,configured,1,2025Q3,1.13,0,0,0.746,133.4,BM-01,151.1,1,val
+LT-00402,MV switchgear,15kV,North America,standard,1,2023Q1,0.88,0,1,0.936,54.5,BM-04,55.4,1,train
+LT-00403,UPS,500kVA,Europe,standard,2,2025Q3,1.13,0,0,0.664,27.6,assumption,30.3,1,train
+LT-00404,Chiller,500TR,Europe,standard,2,2026Q2,1.1,1,0,0.886,34.5,assumption,35.8,1,train
+LT-00405,Power transformer,100MVA,East Asia,configured,1,2025Q2,1.105,1,0,0.698,130.8,BM-01,156.7,1,train
+LT-00406,Pad-mount transformer,2500kVA,India,standard,6,2025Q3,1.13,0,0,0.818,45.1,BM-06,37.0,1,val
+LT-00407,GSU transformer,200MVA,North America,standard,2,2025Q4,1.13,0,0,0.914,147.2,BM-02,154.6,1,val
+LT-00408,MV switchgear,38kV,North America,custom,1,2026Q2,1.13,0,0,0.834,147.8,BM-05,129.1,1,train
+LT-00409,GSU transformer,200MVA,East Asia,configured,6,2023Q1,0.88,0,0,0.745,129.8,BM-02,151.3,1,train
+LT-00410,LV switchboard,4000A,North America,configured,1,2025Q2,1.105,0,1,0.93,31.1,assumption,36.9,1,train
+LT-00411,Diesel generator,2MW,East Asia,configured,2,2026Q3,1.09,0,0,0.375,62.8,assumption,65.1,1,train
+LT-00412,MV cable,15kV 500kcmil,India,standard,1,2026Q3,1.09,0,0,0.857,23.1,assumption,24.8,1,val
+LT-00413,MV cable,15kV 500kcmil,Europe,configured,2,2025Q3,1.13,0,0,0.652,40.3,assumption,39.5,1,train
+LT-00414,HV circuit breaker,145kV,Europe,configured,2,2026Q2,1.13,0,0,0.769,156.8,BM-07,145.4,1,train
+LT-00415,Busway,4000A,East Asia,configured,1,2025Q4,1.12,0,0,0.795,15.5,assumption,12.7,1,train
+LT-00416,Power transformer,100MVA,East Asia,configured,1,2025Q2,1.105,0,0,0.732,159.5,BM-01,137.9,1,val
+LT-00417,GSU transformer,200MVA,East Asia,standard,6,2025Q3,1.13,0,0,0.784,141.6,BM-02,151.7,1,train
+LT-00418,MV switchgear,38kV,East Asia,configured,1,2026Q2,1.13,1,0,0.768,96.0,BM-05,133.2,1,train
+LT-00419,Chiller,500TR,Europe,standard,3,2024Q4,1.055,0,0,0.631,34.4,assumption,30.4,1,train
+LT-00420,Chiller,500TR,India,configured,2,2026Q1,1.11,0,0,0.78,27.1,assumption,28.9,1,train
+LT-00421,MV cable,15kV 500kcmil,East Asia,configured,4,2024Q4,1.055,1,0,0.924,32.9,assumption,41.9,1,train
+LT-00422,HV circuit breaker,145kV,India,standard,2,2023Q4,0.955,0,0,0.559,102.0,BM-07,105.6,1,train
+LT-00423,Chiller,500TR,East Asia,configured,1,2024Q1,0.98,1,0,0.733,29.3,assumption,30.0,1,val
+LT-00424,GSU transformer,200MVA,North America,standard,2,2025Q4,1.13,0,0,0.864,154.5,BM-02,204.1,1,train
+LT-00425,LV switchboard,4000A,Europe,configured,6,2026Q1,1.11,0,0,0.832,33.9,assumption,31.4,1,train
+LT-00426,Diesel generator,2MW,India,configured,4,2025Q3,1.13,0,0,0.86,54.9,assumption,59.9,1,train
+LT-00427,LV switchboard,4000A,North America,configured,6,2023Q1,0.88,0,0,0.391,32.0,assumption,34.4,1,val
+LT-00428,MV switchgear,15kV,East Asia,standard,1,2025Q2,1.105,1,0,0.836,62.5,BM-04,85.2,1,train
+LT-00429,GSU transformer,200MVA,North America,configured,3,2026Q1,1.13,0,0,0.771,190.2,BM-02,186.2,1,train
+LT-00430,Diesel generator,2MW,India,standard,2,2025Q2,1.105,0,0,0.737,41.5,assumption,40.7,1,train
+LT-00431,UPS,500kVA,India,configured,6,2023Q3,0.93,0,0,0.726,24.9,assumption,23.1,1,val
+LT-00432,HV circuit breaker,145kV,Europe,standard,3,2025Q3,1.13,1,1,0.649,139.5,BM-07,172.8,1,val
+LT-00433,UPS,500kVA,East Asia,configured,1,2023Q3,0.93,1,0,0.935,21.8,assumption,25.7,1,train
+LT-00434,Pad-mount transformer,2500kVA,East Asia,standard,2,2026Q2,1.1,0,1,0.882,47.0,BM-06,38.4,1,train
+LT-00435,LV switchboard,4000A,India,standard,2,2023Q3,0.93,0,0,0.841,24.4,assumption,26.2,1,train
+LT-00436,MV switchgear,38kV,Europe,configured,8,2025Q1,1.08,1,0,0.694,121.8,BM-05,115.1,1,train
+LT-00437,GSU transformer,200MVA,East Asia,configured,2,2023Q1,0.88,0,0,0.772,97.0,BM-02,145.1,1,train
+LT-00438,UPS,500kVA,Europe,configured,3,2026Q2,1.1,0,0,0.681,25.8,assumption,39.2,1,train
+LT-00439,Busway,4000A,India,configured,4,2023Q3,0.93,0,0,0.855,13.1,assumption,16.2,1,train
+LT-00440,Busway,4000A,India,configured,3,2025Q3,1.13,0,0,0.677,17.5,assumption,14.9,1,train
+LT-00441,LV switchboard,4000A,India,standard,3,2026Q3,1.09,0,0,0.827,24.2,assumption,26.5,1,train
+LT-00442,Pad-mount transformer,2500kVA,Europe,standard,8,2025Q4,1.12,1,0,0.757,53.0,BM-06,72.7,1,train
+LT-00443,MV cable,15kV 500kcmil,India,standard,2,2024Q4,1.055,0,0,0.818,22.0,assumption,28.3,1,train
+LT-00444,MV switchgear,15kV,India,configured,1,2023Q4,0.955,0,0,0.714,51.8,BM-04,67.2,1,train
+LT-00445,Diesel generator,2MW,Europe,configured,2,2023Q1,0.88,0,1,0.835,44.0,assumption,43.8,1,train
+LT-00446,Diesel generator,2MW,Europe,configured,4,2023Q4,0.955,1,0,0.806,56.2,assumption,58.1,1,train
+LT-00447,MV cable,15kV 500kcmil,India,standard,1,2023Q4,0.955,0,1,0.564,19.8,assumption,22.2,1,train
+LT-00448,HV circuit breaker,145kV,East Asia,custom,2,2024Q1,0.98,0,0,0.667,130.0,BM-07,135.9,1,train
+LT-00449,HV circuit breaker,145kV,Europe,configured,8,2023Q2,0.905,1,0,0.856,127.4,BM-07,134.2,1,train
+LT-00450,MV switchgear,38kV,North America,standard,1,2024Q2,1.005,0,0,0.662,90.0,BM-05,84.1,1,train
+LT-00451,MV switchgear,15kV,India,standard,4,2024Q4,1.055,0,1,0.777,49.9,BM-04,47.1,1,train
+LT-00452,UPS,500kVA,Europe,standard,3,2026Q3,1.09,0,0,0.825,25.2,assumption,21.7,1,val
+LT-00453,MV switchgear,38kV,East Asia,custom,3,2024Q4,1.055,0,0,0.684,114.7,BM-05,109.9,1,train
+LT-00454,UPS,500kVA,India,custom,2,2023Q3,0.93,0,1,0.869,23.5,assumption,20.0,1,test
+LT-00455,LV switchboard,4000A,North America,configured,8,2026Q1,1.11,0,0,0.555,38.9,assumption,41.4,1,train
+LT-00456,Diesel generator,2MW,India,configured,8,2023Q1,0.88,0,0,0.789,41.6,assumption,38.7,1,train
+LT-00457,LV switchboard,4000A,East Asia,configured,4,2023Q1,0.88,1,0,0.703,25.7,assumption,28.1,1,train
+LT-00458,Power transformer,100MVA,Europe,standard,4,2025Q1,1.08,0,0,0.684,132.8,BM-01,138.6,1,train
+LT-00459,Pad-mount transformer,2500kVA,India,standard,3,2024Q1,0.98,0,0,0.666,44.3,BM-06,52.4,1,train
+LT-00460,Busway,4000A,East Asia,configured,3,2025Q2,1.105,0,0,0.35,17.4,assumption,20.2,1,train
+LT-00461,Busway,4000A,East Asia,custom,2,2023Q3,0.93,0,0,0.809,18.1,assumption,17.2,1,test
+LT-00462,MV cable,15kV 500kcmil,North America,configured,1,2024Q1,0.98,0,0,0.951,27.7,assumption,28.1,1,train
+LT-00463,MV switchgear,15kV,India,standard,2,2025Q4,1.13,0,0,0.967,60.1,BM-04,53.6,1,train
+LT-00464,HV circuit breaker,145kV,India,configured,1,2023Q2,0.905,0,0,0.837,101.7,BM-07,87.1,1,train
+LT-00465,UPS,500kVA,East Asia,standard,1,2023Q4,0.955,1,0,0.775,24.8,assumption,22.7,1,train
+LT-00466,UPS,500kVA,India,configured,6,2025Q4,1.12,1,0,0.89,29.2,assumption,31.4,1,val
+LT-00467,MV switchgear,15kV,North America,configured,2,2024Q3,1.03,0,0,0.71,80.3,BM-04,92.3,1,train
+LT-00468,Chiller,500TR,North America,custom,1,2024Q4,1.055,0,0,0.715,39.3,assumption,57.3,1,train
+LT-00469,MV cable,15kV 500kcmil,Europe,standard,1,2026Q2,1.1,1,1,0.749,33.5,assumption,34.0,1,val
+LT-00470,Diesel generator,2MW,East Asia,standard,2,2026Q3,1.09,1,0,0.496,50.3,assumption,57.7,1,train
+LT-00471,MV switchgear,38kV,Europe,custom,4,2024Q3,1.03,1,0,0.652,130.5,BM-05,131.3,1,val
+LT-00472,MV switchgear,15kV,North America,standard,3,2026Q2,1.13,0,0,0.683,75.6,BM-04,84.9,1,train
+LT-00473,Busway,4000A,Europe,standard,2,2023Q3,0.93,0,0,0.599,14.0,assumption,14.8,1,train
+LT-00474,Diesel generator,2MW,Europe,standard,1,2024Q2,1.005,0,0,0.442,47.2,assumption,46.0,1,train
+LT-00475,MV switchgear,15kV,East Asia,standard,1,2024Q1,0.98,0,0,0.651,54.2,BM-04,50.0,1,train
+LT-00476,Pad-mount transformer,2500kVA,India,configured,2,2024Q4,1.055,1,0,0.638,60.4,BM-06,65.6,1,train
+LT-00477,Chiller,500TR,North America,configured,6,2025Q2,1.105,1,0,0.669,39.7,assumption,42.0,1,train
+LT-00478,Power transformer,100MVA,India,custom,2,2023Q4,0.955,0,0,0.827,128.0,BM-01,127.3,1,train
+LT-00479,MV switchgear,15kV,India,configured,2,2023Q3,0.93,0,1,0.964,48.4,BM-04,58.3,1,val
+LT-00480,Busway,4000A,India,configured,4,2025Q4,1.12,0,0,0.646,17.8,assumption,20.5,1,test
+LT-00481,LV switchboard,4000A,Europe,configured,4,2023Q1,0.88,0,0,0.759,29.8,assumption,28.9,1,val
+LT-00482,Busway,4000A,Europe,standard,3,2024Q4,1.055,0,0,0.749,18.4,assumption,17.6,1,train
+LT-00483,MV switchgear,38kV,East Asia,configured,8,2024Q3,1.03,0,0,0.782,94.4,BM-05,107.4,1,train
+LT-00484,MV switchgear,15kV,India,standard,2,2023Q4,0.955,0,0,0.677,48.8,BM-04,48.9,1,test
+LT-00485,Pad-mount transformer,2500kVA,India,configured,3,2025Q1,1.08,0,0,0.905,50.1,BM-06,49.9,1,val
+LT-00486,UPS,500kVA,Europe,configured,2,2023Q3,0.93,1,0,0.729,25.8,assumption,28.7,1,train
+LT-00487,Power transformer,100MVA,India,standard,8,2024Q4,1.055,0,0,0.896,100.7,BM-01,125.1,1,train
+LT-00488,Chiller,500TR,Europe,custom,1,2025Q1,1.08,0,0,0.764,42.2,assumption,37.7,1,train
+LT-00489,UPS,500kVA,India,standard,8,2023Q1,0.88,0,0,0.937,21.0,assumption,18.9,1,val
+LT-00490,UPS,500kVA,East Asia,custom,1,2025Q1,1.08,0,1,0.627,24.2,assumption,28.5,1,train
+LT-00491,UPS,500kVA,North America,configured,8,2023Q1,0.88,0,0,0.781,23.7,assumption,23.3,1,train
+LT-00492,LV switchboard,4000A,East Asia,standard,1,2024Q1,0.98,0,0,0.646,26.1,assumption,29.1,1,train
+LT-00493,Diesel generator,2MW,North America,custom,4,2026Q2,1.1,0,0,0.825,74.5,assumption,76.4,1,train
+LT-00494,MV switchgear,38kV,East Asia,configured,1,2024Q4,1.055,1,0,0.891,91.6,BM-05,95.1,1,test
+LT-00495,Pad-mount transformer,2500kVA,North America,standard,4,2023Q2,0.905,0,1,0.772,51.3,BM-06,38.1,1,val
+LT-00496,HV circuit breaker,145kV,North America,custom,6,2023Q3,0.93,0,0,0.777,168.9,BM-07,136.3,1,train
+LT-00497,GSU transformer,200MVA,East Asia,configured,1,2026Q3,1.13,1,0,0.932,148.2,BM-02,174.6,1,train
+LT-00498,Busway,4000A,India,standard,4,2026Q2,1.1,0,0,0.831,14.3,assumption,17.2,1,val
+LT-00499,Chiller,500TR,Europe,configured,6,2025Q1,1.08,0,1,0.818,33.7,assumption,28.5,1,val
+LT-00500,Chiller,500TR,East Asia,standard,1,2024Q3,1.03,0,0,0.932,26.2,assumption,30.9,1,train
+LT-00501,HV circuit breaker,145kV,India,configured,2,2025Q3,1.13,0,0,0.913,120.7,BM-07,103.9,1,train
+LT-00502,UPS,500kVA,Europe,standard,2,2024Q1,0.98,1,0,0.817,18.3,assumption,27.8,1,train
+LT-00503,MV cable,15kV 500kcmil,East Asia,custom,1,2025Q4,1.12,1,1,0.82,46.5,assumption,38.4,1,test
+LT-00504,MV switchgear,15kV,India,configured,4,2025Q3,1.13,0,0,0.641,66.9,BM-04,74.8,1,val
+LT-00505,LV switchboard,4000A,India,standard,1,2023Q2,0.905,0,0,0.768,18.7,assumption,25.7,1,train
+LT-00506,HV circuit breaker,145kV,Europe,standard,1,2024Q2,1.005,1,0,0.919,118.4,BM-07,114.1,1,train
+LT-00507,Chiller,500TR,India,custom,2,2025Q4,1.12,1,0,0.814,38.1,assumption,39.5,1,train
+LT-00508,LV switchboard,4000A,North America,standard,1,2025Q4,1.12,0,1,0.773,30.4,assumption,30.9,1,test
+LT-00509,UPS,500kVA,India,configured,4,2026Q2,1.1,0,0,0.476,25.1,assumption,28.7,1,val
+LT-00510,MV switchgear,15kV,East Asia,standard,1,2026Q1,1.13,1,0,0.732,68.8,BM-04,58.9,1,train
+LT-00511,Diesel generator,2MW,India,custom,8,2025Q1,1.08,0,1,0.605,61.6,assumption,69.9,1,train
+LT-00512,MV switchgear,15kV,India,configured,3,2023Q4,0.955,0,1,0.721,54.8,BM-04,45.0,1,test
+LT-00513,MV cable,15kV 500kcmil,India,configured,1,2025Q3,1.13,0,0,0.809,28.0,assumption,35.4,1,train
+LT-00514,Power transformer,100MVA,East Asia,standard,1,2026Q1,1.13,0,0,0.711,129.0,BM-01,157.5,1,train
+LT-00515,GSU transformer,200MVA,East Asia,configured,3,2024Q2,1.005,0,0,0.754,154.3,BM-02,175.5,1,val
+LT-00516,MV switchgear,38kV,East Asia,configured,1,2023Q2,0.905,0,0,0.766,89.5,BM-05,85.9,1,train
+LT-00517,GSU transformer,200MVA,North America,standard,1,2025Q4,1.13,0,1,0.537,154.3,BM-02,199.1,1,train
+LT-00518,Diesel generator,2MW,India,custom,6,2023Q2,0.905,0,0,0.895,56.8,assumption,62.5,1,train
+LT-00519,Busway,4000A,East Asia,custom,1,2026Q3,1.09,1,0,0.842,19.8,assumption,19.9,1,train
+LT-00520,Power transformer,100MVA,India,standard,1,2024Q1,0.98,0,0,0.613,102.4,BM-01,120.5,1,test
+LT-00521,Diesel generator,2MW,East Asia,custom,4,2025Q1,1.08,0,0,0.384,62.3,assumption,64.4,1,train
+LT-00522,Diesel generator,2MW,India,custom,1,2023Q2,0.905,1,0,0.718,46.4,assumption,47.4,1,train
+LT-00523,MV switchgear,15kV,India,configured,3,2023Q3,0.93,0,0,0.839,58.3,BM-04,51.0,1,test
+LT-00524,MV switchgear,15kV,North America,configured,8,2023Q3,0.93,0,1,0.786,57.8,BM-04,75.9,1,train
+LT-00525,Power transformer,100MVA,Europe,custom,1,2026Q1,1.13,1,0,0.854,191.0,BM-01,234.4,1,train
+LT-00526,MV cable,15kV 500kcmil,East Asia,configured,1,2025Q3,1.13,0,1,0.82,32.8,assumption,28.2,1,train
+LT-00527,LV switchboard,4000A,India,configured,1,2023Q4,0.955,0,0,0.806,25.7,assumption,29.9,1,test
+LT-00528,MV switchgear,38kV,India,configured,1,2025Q3,1.13,0,1,0.757,88.2,BM-05,99.6,1,train
+LT-00529,UPS,500kVA,East Asia,configured,1,2025Q3,1.13,1,0,0.475,26.5,assumption,28.4,1,train
+LT-00530,GSU transformer,200MVA,Europe,standard,3,2023Q3,0.93,0,0,0.837,132.7,BM-02,115.1,1,train
+LT-00531,LV switchboard,4000A,Europe,configured,1,2024Q2,1.005,0,0,0.883,31.9,assumption,31.0,1,train
+LT-00532,MV cable,15kV 500kcmil,India,configured,4,2023Q1,0.88,0,0,0.656,26.7,assumption,25.3,1,train
+LT-00533,MV switchgear,38kV,East Asia,standard,8,2024Q3,1.03,0,0,0.919,76.6,BM-05,95.7,1,test
+LT-00534,HV circuit breaker,145kV,East Asia,standard,4,2024Q4,1.055,0,0,0.8,106.2,BM-07,106.3,1,train
+LT-00535,GSU transformer,200MVA,India,configured,1,2024Q3,1.03,0,1,0.67,104.8,BM-02,122.4,1,test
+LT-00536,MV switchgear,38kV,East Asia,standard,2,2024Q3,1.03,1,0,0.89,79.8,BM-05,74.0,1,test
+LT-00537,Pad-mount transformer,2500kVA,India,standard,1,2025Q4,1.12,0,0,0.86,46.6,BM-06,59.2,1,test
+LT-00538,MV cable,15kV 500kcmil,East Asia,configured,1,2026Q1,1.11,0,0,0.73,35.3,assumption,35.5,1,train
+LT-00539,Pad-mount transformer,2500kVA,East Asia,standard,1,2023Q2,0.905,0,0,0.861,40.3,BM-06,44.9,1,test
+LT-00540,MV switchgear,15kV,North America,standard,4,2024Q2,1.005,0,0,0.742,56.9,BM-04,63.4,1,train
+LT-00541,GSU transformer,200MVA,North America,custom,6,2026Q2,1.13,0,1,0.884,224.8,BM-02,167.0,1,train
+LT-00542,Busway,4000A,Europe,configured,1,2025Q2,1.105,0,1,0.46,16.8,assumption,19.3,1,train
+LT-00543,MV switchgear,15kV,India,configured,1,2026Q3,1.13,0,0,0.99,67.5,BM-04,81.2,1,val
+LT-00544,LV switchboard,4000A,Europe,standard,6,2026Q1,1.11,0,0,0.701,32.4,assumption,28.4,1,train
+LT-00545,Diesel generator,2MW,East Asia,custom,1,2025Q3,1.13,0,0,0.917,59.0,assumption,67.3,1,val
+LT-00546,Busway,4000A,East Asia,configured,2,2024Q2,1.005,1,0,0.662,16.9,assumption,16.3,1,train
+LT-00547,MV cable,15kV 500kcmil,India,custom,8,2024Q4,1.055,0,0,0.74,38.3,assumption,43.8,1,test
+LT-00548,GSU transformer,200MVA,India,standard,1,2024Q2,1.005,0,0,0.647,126.1,BM-02,128.6,1,val
+LT-00549,Pad-mount transformer,2500kVA,India,standard,8,2026Q2,1.1,0,1,0.787,44.0,BM-06,46.9,1,train
+LT-00550,MV cable,15kV 500kcmil,India,configured,6,2025Q1,1.08,0,0,0.595,29.4,assumption,39.8,1,train
+LT-00551,HV circuit breaker,145kV,India,standard,2,2025Q2,1.105,0,0,0.582,107.3,BM-07,127.9,1,train
+LT-00552,UPS,500kVA,India,configured,4,2025Q3,1.13,0,1,0.717,23.2,assumption,25.1,1,val
+LT-00553,Diesel generator,2MW,India,custom,2,2024Q3,1.03,0,0,0.7,68.6,assumption,64.3,1,val
+LT-00554,Diesel generator,2MW,East Asia,standard,1,2023Q1,0.88,0,0,0.824,36.8,assumption,46.3,1,train
+LT-00555,Power transformer,100MVA,North America,configured,1,2025Q3,1.13,0,0,0.831,170.9,BM-01,147.1,1,train
+LT-00556,Chiller,500TR,India,configured,8,2025Q2,1.105,0,0,0.786,32.5,assumption,33.4,1,train
+LT-00557,HV circuit breaker,145kV,India,configured,1,2023Q4,0.955,0,0,0.624,134.2,BM-07,122.6,1,train
+LT-00558,HV circuit breaker,145kV,India,configured,6,2024Q1,0.98,0,0,0.959,112.6,BM-07,91.7,1,train
+LT-00559,MV switchgear,15kV,Europe,custom,8,2024Q1,0.98,1,0,0.516,96.5,BM-04,97.8,1,train
+LT-00560,UPS,500kVA,East Asia,standard,2,2023Q1,0.88,0,0,0.777,16.9,assumption,22.2,1,val
+LT-00561,MV switchgear,38kV,East Asia,standard,1,2024Q2,1.005,0,1,0.878,72.4,BM-05,88.2,1,train
+LT-00562,MV switchgear,15kV,India,configured,2,2023Q1,0.88,0,0,0.532,50.0,BM-04,56.1,1,test
+LT-00563,MV switchgear,15kV,North America,standard,1,2025Q1,1.08,0,0,0.74,69.3,BM-04,77.8,1,train
+LT-00564,Busway,4000A,India,configured,2,2024Q4,1.055,0,0,0.914,14.5,assumption,13.1,1,train
+LT-00565,Power transformer,100MVA,Europe,configured,1,2025Q3,1.13,0,0,0.923,133.7,BM-01,125.7,1,test
+LT-00566,Diesel generator,2MW,North America,standard,2,2024Q2,1.005,0,1,0.79,51.1,assumption,60.2,1,train
+LT-00567,Power transformer,100MVA,East Asia,standard,6,2026Q1,1.13,1,1,0.575,141.8,BM-01,147.4,1,train
+LT-00568,Pad-mount transformer,2500kVA,India,custom,1,2023Q2,0.905,0,1,0.843,44.9,BM-06,57.9,1,train
+LT-00569,Power transformer,100MVA,East Asia,standard,1,2024Q3,1.03,0,0,0.753,119.6,BM-01,113.8,1,train
+LT-00570,Power transformer,100MVA,India,configured,4,2025Q2,1.105,1,0,0.632,151.1,BM-01,184.2,1,train
+LT-00571,MV switchgear,15kV,India,custom,3,2024Q2,1.005,0,0,0.592,70.3,BM-04,72.6,1,train
+LT-00572,Pad-mount transformer,2500kVA,East Asia,configured,2,2024Q4,1.055,0,0,0.547,54.8,BM-06,52.7,1,train
+LT-00573,Power transformer,100MVA,East Asia,standard,4,2023Q3,0.93,0,0,0.519,119.1,BM-01,123.2,1,train
+LT-00574,Chiller,500TR,North America,standard,2,2024Q2,1.005,0,1,0.737,26.2,assumption,25.9,1,train
+LT-00575,Power transformer,100MVA,East Asia,custom,2,2024Q2,1.005,0,0,0.672,163.9,BM-01,167.0,1,train
+LT-00576,LV switchboard,4000A,India,configured,3,2025Q1,1.08,0,0,0.835,28.5,assumption,30.1,1,train
+LT-00577,Diesel generator,2MW,India,standard,3,2025Q2,1.105,0,0,0.77,45.1,assumption,47.1,1,train
+LT-00578,Busway,4000A,Europe,standard,2,2024Q1,0.98,0,1,0.95,14.8,assumption,13.2,1,train
+LT-00579,Pad-mount transformer,2500kVA,India,custom,1,2025Q4,1.12,0,0,0.941,61.2,BM-06,60.7,1,train
+LT-00580,MV switchgear,15kV,India,configured,2,2023Q2,0.905,0,0,0.803,53.2,BM-04,61.2,1,val
+LT-00581,GSU transformer,200MVA,East Asia,configured,8,2025Q4,1.13,1,0,0.758,190.0,BM-02,162.5,1,train
+LT-00582,Pad-mount transformer,2500kVA,East Asia,configured,2,2023Q1,0.88,0,0,0.656,36.7,BM-06,44.9,1,train
+LT-00583,LV switchboard,4000A,India,configured,3,2025Q3,1.13,1,0,0.846,36.2,assumption,30.0,1,train
+LT-00584,Diesel generator,2MW,North America,configured,3,2023Q3,0.93,0,0,0.677,48.8,assumption,55.5,1,train
+LT-00585,Busway,4000A,East Asia,configured,4,2024Q2,1.005,0,0,0.872,15.3,assumption,15.0,1,train
+LT-00586,LV switchboard,4000A,India,configured,1,2025Q1,1.08,0,0,0.882,27.1,assumption,34.8,1,test
+LT-00587,Chiller,500TR,East Asia,configured,1,2023Q1,0.88,0,0,0.801,24.3,assumption,28.7,1,train
+LT-00588,Chiller,500TR,East Asia,custom,4,2025Q3,1.13,0,0,0.888,43.6,assumption,42.6,1,test
+LT-00589,GSU transformer,200MVA,India,configured,2,2026Q3,1.13,0,0,0.639,157.0,BM-02,159.3,1,train
+LT-00590,GSU transformer,200MVA,India,standard,2,2024Q3,1.03,0,0,0.59,113.1,BM-02,168.4,1,train
+LT-00591,MV switchgear,38kV,India,configured,8,2024Q2,1.005,0,0,0.893,76.3,BM-05,79.3,1,test
+LT-00592,MV switchgear,15kV,East Asia,configured,1,2025Q3,1.13,0,0,0.908,54.3,BM-04,72.6,1,train
+LT-00593,UPS,500kVA,India,configured,2,2026Q2,1.1,0,0,0.657,26.6,assumption,32.8,1,train
+LT-00594,MV cable,15kV 500kcmil,East Asia,configured,4,2024Q3,1.03,0,0,0.869,28.7,assumption,32.3,1,train
+LT-00595,Chiller,500TR,East Asia,configured,3,2025Q1,1.08,0,0,0.752,36.1,assumption,29.0,1,train
+LT-00596,HV circuit breaker,145kV,North America,configured,4,2024Q1,0.98,0,0,0.472,134.8,BM-07,205.4,1,val
+LT-00597,LV switchboard,4000A,Europe,configured,4,2025Q1,1.08,0,0,0.884,34.1,assumption,41.4,1,test
+LT-00598,UPS,500kVA,North America,configured,1,2023Q4,0.955,0,0,0.812,25.9,assumption,25.5,1,train
+LT-00599,MV cable,15kV 500kcmil,Europe,standard,2,2025Q1,1.08,0,0,0.706,33.0,assumption,33.3,1,val
+LT-00600,Diesel generator,2MW,India,configured,4,2023Q1,0.88,0,0,0.808,41.1,assumption,37.6,1,test
+LT-00601,MV switchgear,15kV,India,standard,1,2023Q1,0.88,0,0,0.511,40.6,BM-04,60.0,1,test
+LT-00602,Power transformer,100MVA,North America,custom,3,2024Q4,1.055,0,0,0.785,174.3,BM-01,201.9,1,train
+LT-00603,MV cable,15kV 500kcmil,India,configured,4,2026Q3,1.09,0,0,0.79,33.3,assumption,22.2,1,train
+LT-00604,Pad-mount transformer,2500kVA,Europe,standard,2,2023Q4,0.955,0,0,0.649,58.3,BM-06,64.3,1,train
+LT-00605,LV switchboard,4000A,North America,standard,6,2023Q3,0.93,0,0,0.787,28.9,assumption,35.4,1,train
+LT-00606,Chiller,500TR,India,configured,1,2024Q4,1.055,0,0,0.696,28.0,assumption,25.0,1,train
+LT-00607,MV cable,15kV 500kcmil,Europe,standard,6,2025Q1,1.08,1,1,0.896,33.0,assumption,27.3,1,val
+LT-00608,MV switchgear,15kV,North America,standard,1,2025Q2,1.105,0,0,0.848,71.8,BM-04,67.1,1,val
+LT-00609,Power transformer,100MVA,East Asia,standard,8,2026Q1,1.13,0,0,0.729,121.9,BM-01,115.0,1,val
+LT-00610,Diesel generator,2MW,East Asia,configured,1,2023Q1,0.88,0,0,0.46,39.5,assumption,43.1,1,train
+LT-00611,UPS,500kVA,India,configured,8,2024Q1,0.98,0,1,0.841,19.9,assumption,20.1,1,train
+LT-00612,LV switchboard,4000A,India,configured,1,2026Q2,1.1,0,0,0.514,32.9,assumption,40.1,1,val
+LT-00613,UPS,500kVA,East Asia,standard,8,2024Q3,1.03,0,1,0.845,23.2,assumption,16.1,1,test
+LT-00614,HV circuit breaker,145kV,India,configured,4,2024Q2,1.005,0,1,0.477,104.6,BM-07,150.2,1,val
+LT-00615,Pad-mount transformer,2500kVA,North America,custom,6,2025Q1,1.08,0,0,0.719,71.7,BM-06,72.5,1,test
+LT-00616,LV switchboard,4000A,Europe,configured,8,2023Q1,0.88,0,0,0.771,31.8,assumption,33.8,1,train
+LT-00617,Pad-mount transformer,2500kVA,India,standard,2,2025Q2,1.105,0,0,0.827,40.7,BM-06,40.4,1,val
+LT-00618,MV switchgear,38kV,Europe,standard,1,2025Q2,1.105,1,0,0.834,91.1,BM-05,109.2,1,val
+LT-00619,Diesel generator,2MW,East Asia,configured,6,2023Q2,0.905,0,0,0.593,48.3,assumption,48.8,1,val
+LT-00620,Chiller,500TR,India,configured,2,2025Q1,1.08,0,0,0.799,29.4,assumption,26.5,1,test
+LT-00621,Pad-mount transformer,2500kVA,India,standard,1,2023Q3,0.93,0,0,0.696,40.9,BM-06,52.1,1,train
+LT-00622,LV switchboard,4000A,India,standard,2,2025Q2,1.105,0,0,0.744,26.6,assumption,31.3,1,val
+LT-00623,HV circuit breaker,145kV,East Asia,configured,4,2025Q3,1.13,0,0,0.834,112.8,BM-07,165.4,1,val
+LT-00624,MV cable,15kV 500kcmil,Europe,standard,2,2024Q1,0.98,0,0,0.735,26.8,assumption,30.0,1,train
+LT-00625,MV switchgear,38kV,India,configured,2,2023Q1,0.88,0,0,0.538,74.4,BM-05,82.1,1,train
+LT-00626,Busway,4000A,North America,configured,4,2024Q4,1.055,0,1,0.698,19.3,assumption,21.2,1,val
+LT-00627,Power transformer,100MVA,India,configured,1,2025Q1,1.08,0,1,0.832,113.8,BM-01,128.0,1,train
+LT-00628,Power transformer,100MVA,Europe,configured,6,2023Q2,0.905,0,0,0.788,124.5,BM-01,137.1,1,test
+LT-00629,LV switchboard,4000A,Europe,configured,1,2024Q1,0.98,1,0,0.691,32.5,assumption,39.6,1,test
+LT-00630,Power transformer,100MVA,East Asia,configured,2,2025Q1,1.08,0,0,0.554,148.0,BM-01,187.5,1,train
+LT-00631,LV switchboard,4000A,East Asia,configured,8,2024Q2,1.005,1,0,0.736,32.4,assumption,37.1,1,train
+LT-00632,HV circuit breaker,145kV,India,configured,1,2025Q1,1.08,0,1,0.523,123.4,BM-07,127.1,1,val
+LT-00633,Power transformer,100MVA,India,configured,3,2023Q3,0.93,0,0,0.723,105.6,BM-01,110.3,1,train
+LT-00634,HV circuit breaker,145kV,East Asia,standard,6,2023Q1,0.88,0,0,0.868,101.0,BM-07,111.3,1,test
+LT-00635,LV switchboard,4000A,India,custom,1,2024Q2,1.005,0,0,0.761,30.6,assumption,34.5,1,train
+LT-00636,MV switchgear,15kV,India,configured,6,2026Q2,1.13,0,0,0.79,63.1,BM-04,70.0,1,train
+LT-00637,UPS,500kVA,East Asia,configured,8,2023Q1,0.88,1,0,0.902,24.6,assumption,26.1,1,train
+LT-00638,Diesel generator,2MW,East Asia,configured,1,2023Q4,0.955,1,0,0.918,47.2,assumption,40.9,1,train
+LT-00639,Power transformer,100MVA,East Asia,custom,3,2025Q1,1.08,0,1,0.547,141.5,BM-01,198.7,1,val
+LT-00640,Diesel generator,2MW,East Asia,custom,4,2026Q1,1.11,1,1,0.722,66.5,assumption,72.1,1,val
+LT-00641,MV switchgear,38kV,East Asia,configured,2,2025Q2,1.105,0,1,0.583,101.6,BM-05,94.9,1,train
+LT-00642,Chiller,500TR,India,standard,1,2023Q1,0.88,0,0,0.456,23.2,assumption,24.3,1,train
+LT-00643,MV switchgear,15kV,India,configured,2,2024Q4,1.055,0,0,0.811,60.3,BM-04,63.4,1,train
+LT-00644,Busway,4000A,India,standard,8,2023Q3,0.93,0,0,0.839,12.6,assumption,13.2,1,train
+LT-00645,HV circuit breaker,145kV,Europe,configured,3,2023Q1,0.88,0,0,0.712,115.5,BM-07,139.5,1,train
+LT-00646,Pad-mount transformer,2500kVA,North America,configured,2,2025Q4,1.12,0,0,0.744,63.7,BM-06,62.7,1,train
+LT-00647,Power transformer,100MVA,India,configured,4,2023Q3,0.93,0,0,0.646,126.1,BM-01,131.6,1,train
+LT-00648,UPS,500kVA,Europe,custom,1,2023Q2,0.905,1,0,0.928,26.3,assumption,26.7,1,train
+LT-00649,Power transformer,100MVA,India,standard,1,2023Q1,0.88,0,0,0.778,83.6,BM-01,81.0,1,train
+LT-00650,Busway,4000A,East Asia,custom,1,2023Q2,0.905,1,0,0.858,18.1,assumption,16.6,1,train
+LT-00651,MV switchgear,38kV,East Asia,standard,1,2025Q2,1.105,1,0,0.71,94.1,BM-05,96.7,1,train
+LT-00652,GSU transformer,200MVA,East Asia,configured,2,2026Q3,1.13,1,0,0.927,161.4,BM-02,119.2,1,train
+LT-00653,Diesel generator,2MW,North America,configured,2,2024Q1,0.98,0,0,0.796,54.4,assumption,60.1,1,val
+LT-00654,Diesel generator,2MW,India,custom,4,2024Q3,1.03,0,0,0.59,65.5,assumption,74.7,1,test
+LT-00655,MV cable,15kV 500kcmil,India,configured,2,2026Q1,1.11,0,0,0.884,29.1,assumption,27.0,1,test
+LT-00656,MV switchgear,38kV,North America,custom,3,2025Q2,1.105,0,1,0.857,116.8,BM-05,154.3,1,train
+LT-00657,Chiller,500TR,India,standard,2,2025Q3,1.13,0,0,0.832,29.0,assumption,29.4,1,train
+LT-00658,GSU transformer,200MVA,East Asia,standard,2,2024Q3,1.03,0,0,0.793,136.8,BM-02,125.8,1,train
+LT-00659,HV circuit breaker,145kV,Europe,custom,1,2025Q2,1.105,0,0,0.85,150.4,BM-07,171.8,1,train
+LT-00660,Pad-mount transformer,2500kVA,East Asia,configured,2,2025Q1,1.08,0,1,0.587,51.7,BM-06,52.8,1,train
+LT-00661,LV switchboard,4000A,India,standard,1,2024Q3,1.03,0,0,0.799,24.2,assumption,29.2,1,train
+LT-00662,Diesel generator,2MW,Europe,configured,1,2023Q3,0.93,0,0,0.737,47.0,assumption,62.4,1,train
+LT-00663,UPS,500kVA,Europe,custom,4,2023Q1,0.88,0,0,0.815,24.1,assumption,29.5,1,train
+LT-00664,UPS,500kVA,India,configured,1,2024Q2,1.005,0,0,0.587,23.1,assumption,26.5,1,train
+LT-00665,Power transformer,100MVA,Europe,configured,6,2023Q2,0.905,0,0,0.821,119.5,BM-01,139.9,1,train
+LT-00666,HV circuit breaker,145kV,East Asia,standard,8,2023Q3,0.93,0,0,0.718,100.5,BM-07,121.8,1,train
+LT-00667,Chiller,500TR,India,standard,2,2026Q3,1.09,1,0,0.637,31.8,assumption,25.4,1,val
+LT-00668,Diesel generator,2MW,East Asia,configured,2,2026Q2,1.1,1,0,0.669,51.3,assumption,61.1,1,train
+LT-00669,Power transformer,100MVA,East Asia,configured,8,2024Q2,1.005,0,0,0.882,113.2,BM-01,128.5,1,test
+LT-00670,Busway,4000A,India,custom,2,2023Q1,0.88,0,0,0.828,14.5,assumption,17.4,1,train
+LT-00671,Chiller,500TR,East Asia,standard,6,2024Q2,1.005,0,0,0.95,27.8,assumption,25.8,1,train
+LT-00672,MV switchgear,38kV,Europe,configured,3,2025Q2,1.105,1,0,0.903,117.5,BM-05,110.6,1,train
+LT-00673,MV switchgear,38kV,North America,standard,2,2026Q3,1.13,0,0,0.765,99.2,BM-05,119.4,1,train
+LT-00674,Chiller,500TR,India,standard,2,2023Q2,0.905,0,0,0.912,21.1,assumption,25.5,1,train
+LT-00675,UPS,500kVA,India,standard,4,2025Q4,1.12,0,0,0.897,21.0,assumption,21.2,1,test
+LT-00676,Busway,4000A,North America,standard,1,2026Q3,1.09,0,1,0.67,15.5,assumption,18.4,1,train
+LT-00677,MV switchgear,38kV,India,standard,4,2024Q1,0.98,1,0,0.797,75.8,BM-05,77.3,1,train
+LT-00678,Chiller,500TR,India,standard,2,2026Q2,1.1,0,0,0.816,29.9,assumption,31.9,1,train
+LT-00679,GSU transformer,200MVA,East Asia,standard,2,2025Q2,1.105,0,0,0.609,138.0,BM-02,120.0,1,train
+LT-00680,Diesel generator,2MW,East Asia,custom,1,2025Q1,1.08,0,0,0.875,53.7,assumption,73.4,1,train
+LT-00681,Power transformer,100MVA,Europe,standard,1,2023Q3,0.93,1,0,0.963,118.4,BM-01,130.5,1,val
+LT-00682,Chiller,500TR,India,configured,1,2026Q3,1.09,0,0,0.788,30.1,assumption,29.7,1,train
+LT-00683,HV circuit breaker,145kV,North America,configured,1,2026Q2,1.13,1,0,0.81,167.6,BM-07,146.8,1,train
+LT-00684,Busway,4000A,India,configured,4,2026Q2,1.1,0,0,0.417,18.0,assumption,19.3,1,val
+LT-00685,HV circuit breaker,145kV,India,configured,4,2024Q4,1.055,0,0,0.802,106.7,BM-07,121.6,1,train
+LT-00686,Busway,4000A,East Asia,standard,8,2026Q1,1.11,0,0,0.83,15.5,assumption,18.6,1,train
+LT-00687,HV circuit breaker,145kV,India,custom,8,2024Q4,1.055,0,0,0.901,135.0,BM-07,162.8,1,test
+LT-00688,LV switchboard,4000A,Europe,custom,4,2025Q1,1.08,0,0,0.753,41.6,assumption,39.1,1,train
+LT-00689,Diesel generator,2MW,India,custom,1,2023Q3,0.93,0,0,0.631,55.5,assumption,46.4,1,train
+LT-00690,GSU transformer,200MVA,Europe,standard,1,2024Q3,1.03,0,0,0.551,129.3,BM-02,167.0,1,train
+LT-00691,Busway,4000A,East Asia,standard,4,2024Q3,1.03,0,0,0.708,13.4,assumption,17.8,1,train
+LT-00692,Chiller,500TR,Europe,configured,1,2024Q2,1.005,0,0,0.633,31.9,assumption,39.8,1,test
+LT-00693,MV switchgear,15kV,Europe,standard,1,2023Q2,0.905,0,0,0.794,60.9,BM-04,57.8,1,train
+LT-00694,MV cable,15kV 500kcmil,East Asia,custom,1,2025Q2,1.105,0,1,0.867,37.9,assumption,32.7,1,train
+LT-00695,Pad-mount transformer,2500kVA,India,standard,1,2023Q2,0.905,0,1,0.88,35.6,BM-06,39.2,1,train
+LT-00696,Power transformer,100MVA,India,configured,4,2023Q1,0.88,0,1,0.896,94.7,BM-01,91.1,1,train
+LT-00697,Busway,4000A,North America,standard,4,2026Q3,1.09,0,0,0.743,20.9,assumption,15.4,1,val
+LT-00698,MV cable,15kV 500kcmil,East Asia,configured,2,2024Q3,1.03,0,0,0.655,30.0,assumption,35.8,1,train
+LT-00699,MV switchgear,15kV,Europe,standard,2,2024Q3,1.03,1,0,0.595,69.3,BM-04,92.0,1,val
+LT-00700,UPS,500kVA,India,custom,1,2026Q2,1.1,0,0,0.555,26.9,assumption,37.5,1,train
+LT-00701,Chiller,500TR,Europe,standard,1,2024Q2,1.005,0,0,0.521,28.4,assumption,40.2,1,train
+LT-00702,Pad-mount transformer,2500kVA,Europe,configured,1,2023Q3,0.93,0,0,0.675,51.0,BM-06,55.0,1,test
+LT-00703,Pad-mount transformer,2500kVA,India,custom,8,2023Q1,0.88,0,0,0.425,55.8,BM-06,63.8,1,train
+LT-00704,GSU transformer,200MVA,Europe,configured,1,2025Q4,1.13,0,0,0.774,147.8,BM-02,176.4,1,train
+LT-00705,Chiller,500TR,India,configured,1,2024Q2,1.005,0,0,0.61,24.6,assumption,36.0,1,train
+LT-00706,MV cable,15kV 500kcmil,Europe,custom,1,2026Q3,1.09,0,0,0.815,41.5,assumption,43.7,1,train
+LT-00707,HV circuit breaker,145kV,India,standard,3,2025Q2,1.105,0,0,0.852,107.0,BM-07,92.1,1,train
+LT-00708,MV cable,15kV 500kcmil,East Asia,custom,2,2024Q1,0.98,0,0,0.771,33.4,assumption,34.0,1,train
+LT-00709,UPS,500kVA,East Asia,configured,4,2025Q3,1.13,0,0,0.61,26.0,assumption,30.9,1,val
+LT-00710,Pad-mount transformer,2500kVA,North America,custom,8,2025Q2,1.105,0,0,0.796,78.9,BM-06,76.1,1,train
+LT-00711,Diesel generator,2MW,Europe,configured,4,2024Q2,1.005,1,0,0.674,61.2,assumption,68.5,1,train
+LT-00712,MV cable,15kV 500kcmil,East Asia,standard,1,2025Q4,1.12,0,0,0.939,26.0,assumption,27.7,1,train
+LT-00713,MV cable,15kV 500kcmil,India,configured,1,2023Q1,0.88,0,0,0.667,22.4,assumption,19.3,1,test
+LT-00714,GSU transformer,200MVA,East Asia,standard,1,2024Q1,0.98,1,0,0.884,124.9,BM-02,141.3,1,train
+LT-00715,MV switchgear,15kV,India,custom,2,2025Q1,1.08,0,0,0.91,64.3,BM-04,73.1,1,test
+LT-00716,Busway,4000A,Europe,standard,4,2024Q1,0.98,0,1,0.731,15.5,assumption,16.3,1,val
+LT-00717,LV switchboard,4000A,Europe,configured,4,2026Q1,1.11,1,1,0.882,31.9,assumption,38.1,1,train
+LT-00718,MV switchgear,38kV,North America,standard,8,2024Q3,1.03,0,0,0.885,104.1,BM-05,130.9,1,train
+LT-00719,Power transformer,100MVA,India,standard,1,2025Q4,1.13,0,0,0.675,116.4,BM-01,117.1,1,val
+LT-00720,HV circuit breaker,145kV,Europe,configured,3,2023Q2,0.905,1,0,0.929,130.7,BM-07,114.4,1,train
+LT-00721,MV switchgear,15kV,Europe,configured,1,2025Q3,1.13,1,0,0.897,79.6,BM-04,81.9,1,train
+LT-00722,Chiller,500TR,Europe,custom,8,2025Q3,1.13,0,0,0.821,43.2,assumption,46.4,1,train
+LT-00723,Diesel generator,2MW,India,custom,3,2024Q1,0.98,0,0,0.939,58.5,assumption,47.8,1,train
+LT-00724,MV cable,15kV 500kcmil,Europe,configured,1,2025Q1,1.08,0,0,0.793,33.1,assumption,36.0,1,test
+LT-00725,Power transformer,100MVA,East Asia,custom,1,2024Q3,1.03,0,0,0.452,158.5,BM-01,163.7,1,test
+LT-00726,Pad-mount transformer,2500kVA,India,configured,8,2026Q3,1.09,0,0,0.797,53.7,BM-06,55.1,1,train
+LT-00727,Chiller,500TR,East Asia,configured,2,2025Q1,1.08,0,0,0.764,28.2,assumption,38.8,1,train
+LT-00728,Diesel generator,2MW,East Asia,configured,1,2025Q4,1.12,1,0,0.848,57.6,assumption,55.5,1,train
+LT-00729,LV switchboard,4000A,Europe,configured,4,2026Q1,1.11,0,1,0.735,33.3,assumption,38.3,1,val
+LT-00730,Busway,4000A,North America,configured,1,2023Q1,0.88,0,0,0.835,14.6,assumption,18.6,1,train
+LT-00731,GSU transformer,200MVA,Europe,standard,1,2024Q1,0.98,0,0,0.902,120.0,BM-02,150.5,1,train
+LT-00732,MV cable,15kV 500kcmil,India,configured,1,2023Q1,0.88,0,0,0.825,22.1,assumption,26.6,1,train
+LT-00733,MV cable,15kV 500kcmil,India,configured,2,2025Q4,1.12,0,0,0.456,32.3,assumption,41.3,1,val
+LT-00734,MV switchgear,15kV,India,custom,2,2026Q1,1.13,0,0,0.577,75.3,BM-04,90.9,1,train
+LT-00735,LV switchboard,4000A,East Asia,standard,2,2025Q3,1.13,0,0,0.35,29.7,assumption,35.9,1,val
+LT-00736,Chiller,500TR,East Asia,configured,4,2026Q1,1.11,0,0,0.68,31.9,assumption,37.6,1,val
+LT-00737,Diesel generator,2MW,North America,standard,2,2023Q4,0.955,0,0,0.966,43.5,assumption,57.6,1,test
+LT-00738,Diesel generator,2MW,North America,configured,1,2025Q1,1.08,0,0,0.915,60.0,assumption,52.8,1,train
+LT-00739,Busway,4000A,India,standard,2,2025Q1,1.08,0,0,0.827,14.7,assumption,15.0,1,test
+LT-00740,MV cable,15kV 500kcmil,North America,standard,1,2025Q2,1.105,0,0,0.91,34.4,assumption,32.4,1,train
+LT-00741,Diesel generator,2MW,India,standard,6,2025Q3,1.13,0,0,0.786,54.3,assumption,51.2,1,train
+LT-00742,Power transformer,100MVA,Europe,standard,2,2025Q4,1.13,0,1,0.694,129.9,BM-01,158.2,1,train
+LT-00743,Diesel generator,2MW,India,configured,1,2025Q3,1.13,0,0,0.953,45.9,assumption,56.9,1,val
+LT-00744,Diesel generator,2MW,Europe,configured,1,2024Q1,0.98,1,0,0.666,49.7,assumption,60.8,1,test
+LT-00745,Pad-mount transformer,2500kVA,India,standard,3,2026Q2,1.1,0,1,0.867,43.5,BM-06,54.2,1,train
+LT-00746,MV cable,15kV 500kcmil,North America,configured,6,2024Q1,0.98,0,1,0.727,35.7,assumption,34.9,1,test
+LT-00747,Pad-mount transformer,2500kVA,India,configured,3,2023Q1,0.88,0,0,0.852,48.2,BM-06,48.9,1,train
+LT-00748,HV circuit breaker,145kV,Europe,configured,1,2025Q1,1.08,1,1,0.624,142.6,BM-07,130.0,1,train
+LT-00749,Chiller,500TR,India,standard,1,2023Q1,0.88,1,0,0.572,22.3,assumption,26.7,1,test
+LT-00750,LV switchboard,4000A,India,standard,2,2026Q3,1.09,0,0,0.795,28.1,assumption,30.4,1,train
+LT-00751,MV switchgear,15kV,North America,standard,4,2025Q4,1.13,0,0,0.749,81.4,BM-04,78.2,1,train
+LT-00752,Diesel generator,2MW,North America,configured,6,2026Q1,1.11,0,1,0.848,65.9,assumption,70.1,1,train
+LT-00753,MV switchgear,15kV,India,configured,6,2023Q2,0.905,0,0,0.817,54.0,BM-04,51.0,1,train
+LT-00754,GSU transformer,200MVA,East Asia,configured,1,2023Q1,0.88,0,0,0.902,115.0,BM-02,97.2,1,train
+LT-00755,HV circuit breaker,145kV,India,configured,1,2025Q3,1.13,0,0,0.678,106.8,BM-07,149.9,1,train
+LT-00756,Diesel generator,2MW,Europe,configured,1,2024Q1,0.98,0,0,0.681,53.7,assumption,54.2,1,train
+LT-00757,MV switchgear,15kV,East Asia,custom,8,2025Q4,1.13,0,0,0.809,80.6,BM-04,84.0,1,train
+LT-00758,UPS,500kVA,East Asia,configured,2,2023Q2,0.905,0,0,0.631,22.8,assumption,22.6,1,train
+LT-00759,MV switchgear,15kV,Europe,standard,3,2023Q1,0.88,0,1,0.875,50.3,BM-04,48.2,1,val
+LT-00760,LV switchboard,4000A,India,configured,6,2024Q1,0.98,0,0,0.978,25.8,assumption,26.2,1,val
+LT-00761,Chiller,500TR,Europe,standard,1,2025Q1,1.08,0,0,0.634,32.9,assumption,28.1,1,train
+LT-00762,Busway,4000A,Europe,standard,2,2026Q1,1.11,0,0,0.824,16.2,assumption,18.9,1,train
+LT-00763,MV cable,15kV 500kcmil,North America,standard,2,2026Q2,1.1,0,0,0.99,32.4,assumption,28.2,1,train
+LT-00764,HV circuit breaker,145kV,India,configured,4,2023Q2,0.905,0,0,0.857,94.8,BM-07,116.1,1,val
+LT-00765,MV switchgear,38kV,East Asia,configured,4,2023Q3,0.93,0,0,0.916,78.7,BM-05,71.4,1,train
+LT-00766,GSU transformer,200MVA,North America,configured,2,2025Q4,1.13,0,0,0.909,179.2,BM-02,215.5,1,train
+LT-00767,MV switchgear,15kV,Europe,configured,1,2024Q2,1.005,0,0,0.558,74.2,BM-04,85.9,1,train
+LT-00768,Chiller,500TR,East Asia,standard,1,2026Q1,1.11,0,0,0.791,29.7,assumption,26.7,1,train
+LT-00769,Busway,4000A,Europe,standard,1,2025Q3,1.13,0,0,0.954,16.1,assumption,17.7,1,val
+LT-00770,Power transformer,100MVA,North America,standard,2,2026Q3,1.13,0,0,0.821,137.6,BM-01,148.1,1,train
+LT-00771,HV circuit breaker,145kV,India,custom,6,2026Q1,1.13,0,1,0.861,152.9,BM-07,142.0,1,train
+LT-00772,MV switchgear,15kV,North America,custom,3,2024Q4,1.055,0,0,0.644,95.0,BM-04,107.0,1,train
+LT-00773,UPS,500kVA,Europe,custom,1,2024Q2,1.005,0,0,0.52,31.7,assumption,35.8,1,train
+LT-00774,Busway,4000A,North America,standard,2,2026Q2,1.1,0,1,0.843,18.7,assumption,19.9,1,val
+LT-00775,Pad-mount transformer,2500kVA,India,configured,6,2025Q2,1.105,0,0,0.568,50.8,BM-06,60.6,1,train
+LT-00776,UPS,500kVA,India,standard,2,2024Q2,1.005,0,0,0.902,16.5,assumption,21.8,1,val
+LT-00777,Power transformer,100MVA,India,standard,4,2023Q1,0.88,0,0,0.684,81.4,BM-01,109.5,1,train
+LT-00778,GSU transformer,200MVA,Europe,custom,6,2024Q4,1.055,0,0,0.705,207.0,BM-02,248.6,1,train
+LT-00779,HV circuit breaker,145kV,East Asia,standard,2,2024Q4,1.055,0,0,0.51,109.3,BM-07,125.6,1,train
+LT-00780,Diesel generator,2MW,North America,standard,6,2024Q2,1.005,0,1,0.51,51.5,assumption,60.9,1,test
+LT-00781,MV switchgear,15kV,India,custom,1,2023Q2,0.905,0,0,0.543,62.9,BM-04,86.4,1,train
+LT-00782,LV switchboard,4000A,Europe,custom,1,2024Q2,1.005,0,0,0.558,43.0,assumption,47.1,1,val
+LT-00783,Busway,4000A,East Asia,configured,4,2024Q2,1.005,0,0,0.76,13.5,assumption,15.8,1,train
+LT-00784,HV circuit breaker,145kV,East Asia,custom,2,2026Q3,1.13,0,0,0.683,169.7,BM-07,153.2,1,train
+LT-00785,MV switchgear,15kV,Europe,standard,2,2024Q3,1.03,0,0,0.832,57.3,BM-04,55.5,1,train
+LT-00786,Chiller,500TR,India,configured,1,2024Q3,1.03,0,0,0.99,29.4,assumption,30.9,1,train
+LT-00787,MV switchgear,15kV,Europe,standard,1,2026Q2,1.13,0,0,0.953,56.6,BM-04,72.0,1,train
+LT-00788,Pad-mount transformer,2500kVA,India,standard,1,2025Q3,1.13,0,0,0.769,50.8,BM-06,62.7,1,train
+LT-00789,LV switchboard,4000A,India,configured,3,2025Q4,1.12,0,0,0.902,30.3,assumption,31.6,1,train
+LT-00790,MV switchgear,38kV,Europe,standard,2,2026Q3,1.13,1,0,0.611,98.6,BM-05,88.6,1,train
+LT-00791,LV switchboard,4000A,Europe,configured,1,2026Q3,1.09,0,0,0.96,32.7,assumption,34.4,1,train
+LT-00792,MV switchgear,15kV,India,standard,4,2025Q4,1.13,0,0,0.99,52.4,BM-04,71.5,1,train
+LT-00793,GSU transformer,200MVA,East Asia,custom,1,2023Q1,0.88,0,0,0.656,148.5,BM-02,200.1,1,train
+LT-00794,UPS,500kVA,India,configured,6,2023Q2,0.905,0,0,0.813,22.1,assumption,25.3,1,test
+LT-00795,MV cable,15kV 500kcmil,North America,custom,1,2024Q2,1.005,0,0,0.925,37.4,assumption,40.3,1,train
+LT-00796,Pad-mount transformer,2500kVA,Europe,custom,1,2024Q3,1.03,0,0,0.677,78.7,BM-06,68.5,1,test
+LT-00797,Power transformer,100MVA,East Asia,custom,1,2023Q1,0.88,0,1,0.731,102.0,BM-01,149.8,1,test
+LT-00798,Diesel generator,2MW,Europe,standard,2,2023Q3,0.93,1,0,0.875,43.5,assumption,45.7,1,train
+LT-00799,MV switchgear,38kV,India,configured,4,2023Q2,0.905,0,0,0.938,73.2,BM-05,65.5,1,train
+LT-00800,MV switchgear,38kV,Europe,custom,8,2025Q1,1.08,1,0,0.843,124.3,BM-05,147.7,1,train
+LT-00801,HV circuit breaker,145kV,India,configured,1,2026Q2,1.13,0,0,0.644,138.8,BM-07,134.4,1,train
+LT-00802,MV switchgear,38kV,India,configured,3,2023Q1,0.88,1,0,0.952,67.7,BM-05,81.4,1,train
+LT-00803,Diesel generator,2MW,India,standard,3,2024Q1,0.98,0,0,0.6,40.7,assumption,44.6,1,train
+LT-00804,Busway,4000A,Europe,standard,4,2025Q3,1.13,0,0,0.405,17.7,assumption,20.1,1,train
+LT-00805,MV switchgear,15kV,Europe,configured,1,2025Q2,1.105,0,0,0.791,81.1,BM-04,72.3,1,train
+LT-00806,Power transformer,100MVA,Europe,standard,8,2025Q1,1.08,1,0,0.848,131.5,BM-01,169.2,1,test
+LT-00807,Chiller,500TR,East Asia,custom,1,2024Q4,1.055,1,0,0.73,40.6,assumption,37.9,1,train
+LT-00808,Pad-mount transformer,2500kVA,East Asia,configured,4,2026Q3,1.09,0,0,0.827,54.5,BM-06,49.4,1,train
+LT-00809,GSU transformer,200MVA,North America,standard,4,2025Q3,1.13,0,0,0.632,201.4,BM-02,181.9,1,train
+LT-00810,GSU transformer,200MVA,India,standard,3,2024Q2,1.005,0,0,0.831,105.0,BM-02,143.9,1,train
+LT-00811,Chiller,500TR,Europe,configured,8,2023Q4,0.955,0,0,0.883,28.0,assumption,29.6,1,train
+LT-00812,UPS,500kVA,India,configured,1,2024Q2,1.005,0,0,0.834,22.3,assumption,24.6,1,train
+LT-00813,MV switchgear,38kV,India,standard,1,2024Q4,1.055,0,0,0.802,97.3,BM-05,93.4,1,val
+LT-00814,Pad-mount transformer,2500kVA,India,configured,3,2026Q2,1.1,0,0,0.518,57.9,BM-06,55.6,1,test
+LT-00815,Busway,4000A,India,configured,8,2025Q4,1.12,0,0,0.774,15.8,assumption,17.6,1,train
+LT-00816,MV cable,15kV 500kcmil,East Asia,configured,8,2024Q3,1.03,0,0,0.833,26.2,assumption,34.1,1,train
+LT-00817,HV circuit breaker,145kV,North America,configured,1,2025Q3,1.13,0,0,0.933,154.6,BM-07,137.9,1,val
+LT-00818,Pad-mount transformer,2500kVA,India,custom,1,2024Q3,1.03,0,0,0.701,56.3,BM-06,61.5,1,test
+LT-00819,UPS,500kVA,India,configured,1,2024Q4,1.055,0,0,0.727,23.8,assumption,22.7,1,test
+LT-00820,LV switchboard,4000A,India,custom,1,2024Q1,0.98,0,1,0.82,28.6,assumption,24.0,1,test
+LT-00821,Power transformer,100MVA,North America,configured,2,2025Q3,1.13,0,1,0.831,151.9,BM-01,139.0,1,train
+LT-00822,MV switchgear,38kV,Europe,configured,4,2025Q2,1.105,1,1,0.851,101.1,BM-05,115.9,1,val
+LT-00823,MV switchgear,15kV,India,configured,2,2025Q2,1.105,0,1,0.815,49.9,BM-04,57.8,1,train
+LT-00824,HV circuit breaker,145kV,India,standard,6,2024Q4,1.055,0,0,0.849,112.3,BM-07,127.9,1,test
+LT-00825,MV switchgear,38kV,North America,configured,1,2026Q2,1.13,0,0,0.796,114.4,BM-05,129.9,1,train
+LT-00826,HV circuit breaker,145kV,India,custom,2,2024Q3,1.03,0,0,0.778,127.0,BM-07,199.1,1,train
+LT-00827,MV switchgear,38kV,India,standard,1,2024Q3,1.03,0,0,0.967,79.5,BM-05,61.0,1,train
+LT-00828,Diesel generator,2MW,India,custom,3,2024Q3,1.03,0,0,0.894,56.0,assumption,61.9,1,train
+LT-00829,UPS,500kVA,India,custom,8,2025Q3,1.13,0,0,0.876,27.2,assumption,27.9,1,test
+LT-00830,MV switchgear,38kV,India,configured,6,2023Q1,0.88,0,0,0.768,73.4,BM-05,81.1,1,test
+LT-00831,GSU transformer,200MVA,India,configured,1,2026Q1,1.13,0,0,0.826,139.1,BM-02,159.5,1,train
+LT-00832,MV cable,15kV 500kcmil,India,configured,4,2023Q4,0.955,0,0,0.601,27.7,assumption,30.8,1,val
+LT-00833,HV circuit breaker,145kV,East Asia,standard,1,2026Q1,1.13,0,0,0.798,111.8,BM-07,143.9,1,train
+LT-00834,MV switchgear,38kV,India,standard,1,2024Q2,1.005,0,0,0.758,75.5,BM-05,73.5,1,train
+LT-00835,HV circuit breaker,145kV,East Asia,configured,1,2025Q2,1.105,0,1,0.886,135.3,BM-07,119.4,1,train
+LT-00836,Busway,4000A,East Asia,configured,2,2023Q1,0.88,0,0,0.779,13.4,assumption,14.0,1,train
+LT-00837,UPS,500kVA,India,standard,3,2026Q3,1.09,1,0,0.409,23.6,assumption,26.1,1,test
+LT-00838,Diesel generator,2MW,East Asia,configured,3,2023Q4,0.955,0,0,0.739,41.0,assumption,51.1,1,val
+LT-00839,Diesel generator,2MW,North America,configured,6,2024Q3,1.03,0,0,0.766,60.2,assumption,59.6,1,train
+LT-00840,MV switchgear,15kV,North America,configured,1,2024Q3,1.03,0,0,0.605,73.0,BM-04,113.8,1,train
+LT-00841,UPS,500kVA,East Asia,standard,4,2025Q3,1.13,0,0,0.604,24.1,assumption,23.0,1,train
+LT-00842,LV switchboard,4000A,India,standard,1,2024Q1,0.98,1,0,0.657,26.8,assumption,29.9,1,test
+LT-00843,LV switchboard,4000A,North America,configured,1,2025Q2,1.105,0,0,0.607,38.3,assumption,41.1,1,train
+LT-00844,Pad-mount transformer,2500kVA,India,custom,1,2024Q2,1.005,1,1,0.503,49.8,BM-06,59.3,1,test
+LT-00845,Pad-mount transformer,2500kVA,India,custom,2,2024Q2,1.005,0,0,0.699,55.9,BM-06,73.6,1,test
+LT-00846,HV circuit breaker,145kV,India,configured,6,2023Q2,0.905,0,0,0.855,99.0,BM-07,113.6,1,val
+LT-00847,HV circuit breaker,145kV,India,standard,4,2024Q2,1.005,0,0,0.53,111.5,BM-07,147.5,1,train
+LT-00848,Power transformer,100MVA,Europe,standard,2,2025Q1,1.08,1,0,0.67,149.2,BM-01,144.4,1,train
+LT-00849,GSU transformer,200MVA,India,standard,2,2025Q2,1.105,0,0,0.598,142.8,BM-02,150.8,1,train
+LT-00850,GSU transformer,200MVA,India,custom,4,2023Q4,0.955,0,1,0.752,134.2,BM-02,144.7,1,val
+LT-00851,MV cable,15kV 500kcmil,North America,configured,2,2026Q1,1.11,0,0,0.671,36.8,assumption,48.4,1,train
+LT-00852,Chiller,500TR,East Asia,standard,6,2026Q1,1.11,1,0,0.601,33.3,assumption,28.8,1,train
+LT-00853,GSU transformer,200MVA,East Asia,standard,3,2023Q2,0.905,0,1,0.674,103.1,BM-02,142.6,1,val
+LT-00854,LV switchboard,4000A,Europe,standard,6,2023Q4,0.955,1,0,0.878,31.2,assumption,25.2,1,train
+LT-00855,Power transformer,100MVA,India,standard,4,2025Q1,1.08,0,0,0.626,126.5,BM-01,100.5,1,train
+LT-00856,UPS,500kVA,Europe,configured,1,2023Q4,0.955,0,0,0.881,23.0,assumption,24.6,1,train
+LT-00857,MV switchgear,15kV,North America,standard,1,2024Q2,1.005,0,1,0.818,51.7,BM-04,69.8,1,train
+LT-00858,LV switchboard,4000A,India,standard,1,2024Q3,1.03,1,0,0.935,28.8,assumption,23.9,1,train
+LT-00859,LV switchboard,4000A,India,standard,3,2024Q2,1.005,0,0,0.861,20.9,assumption,27.0,1,val
+LT-00860,GSU transformer,200MVA,North America,standard,1,2024Q4,1.055,0,0,0.706,152.2,BM-02,132.6,1,train
+LT-00861,MV switchgear,15kV,India,custom,8,2023Q1,0.88,0,0,0.709,54.8,BM-04,74.5,1,train
+LT-00862,MV switchgear,38kV,India,standard,8,2023Q3,0.93,0,0,0.813,60.4,BM-05,78.1,1,train
+LT-00863,GSU transformer,200MVA,North America,configured,1,2026Q2,1.13,1,0,0.605,208.0,BM-02,227.1,1,train
+LT-00864,LV switchboard,4000A,India,standard,4,2024Q1,0.98,0,0,0.719,24.5,assumption,22.6,1,train
+LT-00865,MV switchgear,38kV,East Asia,standard,1,2024Q4,1.055,0,0,0.831,82.3,BM-05,84.2,1,train
+LT-00866,LV switchboard,4000A,East Asia,standard,4,2025Q3,1.13,0,0,0.842,30.0,assumption,30.9,1,train
+LT-00867,MV switchgear,38kV,East Asia,configured,8,2025Q2,1.105,1,0,0.777,105.1,BM-05,88.8,1,train
+LT-00868,UPS,500kVA,India,custom,1,2026Q3,1.09,0,0,0.888,25.6,assumption,30.4,1,train
+LT-00869,Pad-mount transformer,2500kVA,East Asia,configured,2,2026Q3,1.09,1,0,0.926,48.7,BM-06,61.3,1,train
+LT-00870,GSU transformer,200MVA,India,standard,1,2024Q4,1.055,0,1,0.783,111.2,BM-02,151.5,1,train
+LT-00871,Busway,4000A,India,configured,3,2026Q2,1.1,0,0,0.439,19.1,assumption,19.0,1,train
+LT-00872,Busway,4000A,India,standard,2,2025Q3,1.13,0,1,0.907,12.7,assumption,14.4,1,train
+LT-00873,MV switchgear,38kV,India,standard,1,2024Q2,1.005,0,0,0.662,65.4,BM-05,81.1,1,test
+LT-00874,HV circuit breaker,145kV,East Asia,custom,6,2024Q3,1.03,0,1,0.796,129.6,BM-07,157.5,1,train
+LT-00875,GSU transformer,200MVA,North America,standard,3,2023Q2,0.905,0,0,0.859,142.6,BM-02,152.8,1,test
+LT-00876,Diesel generator,2MW,India,standard,8,2023Q2,0.905,0,0,0.644,39.2,assumption,48.5,1,train
+LT-00877,MV switchgear,15kV,North America,configured,1,2026Q1,1.13,0,0,0.983,75.2,BM-04,72.4,1,train
+LT-00878,HV circuit breaker,145kV,Europe,standard,3,2023Q1,0.88,0,0,0.531,114.8,BM-07,135.1,1,train
+LT-00879,Diesel generator,2MW,North America,configured,2,2025Q2,1.105,0,1,0.731,57.8,assumption,71.9,1,train
+LT-00880,Chiller,500TR,East Asia,standard,6,2025Q2,1.105,1,0,0.741,27.4,assumption,27.8,1,train
+LT-00881,LV switchboard,4000A,India,configured,6,2025Q4,1.12,0,0,0.57,32.2,assumption,34.9,1,test
+LT-00882,MV switchgear,15kV,Europe,configured,8,2025Q4,1.13,0,0,0.847,82.3,BM-04,86.3,1,train
+LT-00883,LV switchboard,4000A,India,configured,1,2025Q4,1.12,0,0,0.486,37.6,assumption,37.0,1,train
+LT-00884,Busway,4000A,North America,custom,2,2025Q4,1.12,0,0,0.83,25.5,assumption,25.0,1,train
+LT-00885,MV switchgear,15kV,East Asia,standard,6,2025Q4,1.13,0,0,0.981,56.6,BM-04,53.8,1,train
+LT-00886,MV switchgear,15kV,Europe,custom,3,2024Q3,1.03,0,1,0.779,63.5,BM-04,72.3,1,train
+LT-00887,Pad-mount transformer,2500kVA,East Asia,standard,1,2025Q3,1.13,0,0,0.914,47.4,BM-06,59.2,1,train
+LT-00888,LV switchboard,4000A,India,standard,2,2024Q3,1.03,0,0,0.72,32.5,assumption,26.2,1,train
+LT-00889,Chiller,500TR,India,configured,2,2026Q2,1.1,0,1,0.829,32.9,assumption,31.2,1,train
+LT-00890,UPS,500kVA,East Asia,standard,2,2024Q2,1.005,0,0,0.544,21.1,assumption,21.1,1,train
+LT-00891,Busway,4000A,North America,standard,4,2023Q3,0.93,0,0,0.789,14.0,assumption,18.0,1,test
+LT-00892,Pad-mount transformer,2500kVA,North America,configured,3,2025Q4,1.12,0,0,0.678,68.6,BM-06,69.6,1,train
+LT-00893,MV switchgear,15kV,North America,configured,4,2024Q1,0.98,0,0,0.747,80.5,BM-04,88.1,1,test
+LT-00894,MV switchgear,38kV,India,custom,6,2025Q3,1.13,0,0,0.65,106.6,BM-05,117.3,1,val
+LT-00895,MV cable,15kV 500kcmil,India,configured,4,2025Q2,1.105,0,0,0.572,30.8,assumption,34.0,1,test
+LT-00896,MV switchgear,15kV,India,standard,2,2023Q1,0.88,0,0,0.854,44.7,BM-04,41.2,1,test
+LT-00897,UPS,500kVA,India,configured,4,2025Q2,1.105,0,0,0.568,23.8,assumption,27.7,1,train
+LT-00898,Power transformer,100MVA,North America,configured,1,2025Q3,1.13,0,1,0.452,144.6,BM-01,172.8,1,val
+LT-00899,MV switchgear,38kV,East Asia,configured,2,2024Q2,1.005,0,0,0.552,83.9,BM-05,99.0,1,train
+LT-00900,Pad-mount transformer,2500kVA,India,standard,2,2024Q1,0.98,0,0,0.384,48.8,BM-06,55.2,1,train
+LT-00901,HV circuit breaker,145kV,India,custom,1,2024Q3,1.03,1,0,0.753,118.7,BM-07,176.2,1,val
+LT-00902,MV cable,15kV 500kcmil,North America,standard,2,2025Q3,1.13,0,0,0.593,35.4,assumption,40.9,1,train
+LT-00903,Pad-mount transformer,2500kVA,India,standard,6,2024Q2,1.005,0,0,0.684,42.7,BM-06,50.9,1,train
+LT-00904,Diesel generator,2MW,India,configured,8,2024Q4,1.055,0,1,0.492,53.3,assumption,38.0,1,train
+LT-00905,Power transformer,100MVA,Europe,custom,8,2026Q2,1.13,1,0,0.878,208.1,BM-01,219.9,1,train
+LT-00906,Diesel generator,2MW,North America,configured,2,2023Q2,0.905,0,0,0.71,46.5,assumption,64.8,1,train
+LT-00907,MV switchgear,15kV,Europe,configured,4,2024Q2,1.005,1,0,0.878,66.4,BM-04,86.9,1,train
+LT-00908,MV cable,15kV 500kcmil,East Asia,standard,2,2026Q3,1.09,0,0,0.651,26.2,assumption,35.5,1,test
+LT-00909,HV circuit breaker,145kV,Europe,configured,2,2025Q1,1.08,0,0,0.733,149.4,BM-07,142.3,1,train
+LT-00910,GSU transformer,200MVA,Europe,configured,2,2023Q3,0.93,0,0,0.762,164.1,BM-02,143.5,1,test
+LT-00911,MV cable,15kV 500kcmil,East Asia,configured,6,2024Q3,1.03,0,1,0.769,30.7,assumption,28.7,1,train
+LT-00912,Pad-mount transformer,2500kVA,India,configured,8,2026Q3,1.09,0,0,0.652,54.7,BM-06,71.7,1,train
+LT-00913,Pad-mount transformer,2500kVA,North America,custom,1,2024Q1,0.98,0,0,0.669,65.2,BM-06,60.9,1,train
+LT-00914,UPS,500kVA,East Asia,configured,1,2025Q2,1.105,1,0,0.668,28.1,assumption,28.3,1,train
+LT-00915,Busway,4000A,North America,custom,6,2024Q1,0.98,0,0,0.924,20.1,assumption,18.4,1,train
+LT-00916,UPS,500kVA,Europe,custom,1,2024Q4,1.055,1,0,0.616,29.9,assumption,36.4,1,train
+LT-00917,LV switchboard,4000A,East Asia,standard,8,2026Q3,1.09,1,1,0.85,28.5,assumption,27.3,1,test
+LT-00918,Diesel generator,2MW,East Asia,configured,2,2023Q2,0.905,0,1,0.817,36.8,assumption,39.1,1,val
+LT-00919,LV switchboard,4000A,East Asia,custom,4,2024Q4,1.055,0,0,0.683,39.3,assumption,36.6,1,train
+LT-00920,HV circuit breaker,145kV,North America,custom,6,2023Q2,0.905,0,0,0.617,179.4,BM-07,198.1,1,train
+LT-00921,Diesel generator,2MW,North America,custom,6,2025Q2,1.105,0,0,0.829,78.2,assumption,82.4,1,train
+LT-00922,HV circuit breaker,145kV,India,standard,1,2025Q3,1.13,0,0,0.765,111.7,BM-07,124.9,1,test
+LT-00923,LV switchboard,4000A,North America,custom,2,2023Q1,0.88,0,0,0.733,37.2,assumption,37.2,1,val
+LT-00924,Power transformer,100MVA,East Asia,configured,2,2026Q3,1.13,0,0,0.878,142.4,BM-01,153.7,1,test
+LT-00925,Busway,4000A,Europe,custom,4,2025Q2,1.105,0,0,0.952,22.1,assumption,22.8,1,train
+LT-00926,HV circuit breaker,145kV,India,configured,6,2025Q1,1.08,0,1,0.565,123.7,BM-07,112.6,1,train
+LT-00927,MV switchgear,38kV,North America,configured,6,2024Q4,1.055,0,0,0.87,110.4,BM-05,105.3,1,train
+LT-00928,HV circuit breaker,145kV,East Asia,configured,8,2026Q2,1.13,1,0,0.929,149.3,BM-07,133.8,1,train
+LT-00929,GSU transformer,200MVA,Europe,standard,2,2025Q1,1.08,1,0,0.856,164.8,BM-02,149.8,1,test
+LT-00930,Power transformer,100MVA,North America,configured,1,2023Q2,0.905,0,0,0.892,110.7,BM-01,133.5,1,test
+LT-00931,Power transformer,100MVA,North America,configured,1,2024Q4,1.055,1,0,0.63,153.0,BM-01,192.3,1,train
+LT-00932,UPS,500kVA,North America,configured,3,2024Q3,1.03,0,0,0.909,27.0,assumption,29.8,1,train
+LT-00933,Pad-mount transformer,2500kVA,Europe,configured,1,2024Q3,1.03,0,0,0.625,57.1,BM-06,65.7,1,train
+LT-00934,Chiller,500TR,India,standard,2,2024Q3,1.03,0,1,0.91,21.6,assumption,24.6,1,train
+LT-00935,LV switchboard,4000A,East Asia,configured,1,2023Q4,0.955,0,0,0.608,27.2,assumption,25.3,1,train
+LT-00936,Pad-mount transformer,2500kVA,East Asia,configured,1,2025Q4,1.12,1,0,0.798,58.1,BM-06,55.1,1,val
+LT-00937,HV circuit breaker,145kV,India,standard,2,2023Q1,0.88,0,0,0.587,104.3,BM-07,112.2,1,train
+LT-00938,Power transformer,100MVA,North America,configured,3,2024Q1,0.98,0,0,0.648,170.9,BM-01,151.1,1,train
+LT-00939,HV circuit breaker,145kV,India,standard,2,2024Q2,1.005,0,0,0.484,105.6,BM-07,118.7,1,train
+LT-00940,LV switchboard,4000A,India,configured,3,2025Q2,1.105,0,0,0.917,27.9,assumption,26.6,1,train
+LT-00941,Diesel generator,2MW,East Asia,configured,1,2026Q3,1.09,0,0,0.713,47.8,assumption,51.3,1,train
+LT-00942,Pad-mount transformer,2500kVA,Europe,custom,1,2024Q2,1.005,1,0,0.727,74.5,BM-06,69.2,1,train
+LT-00943,GSU transformer,200MVA,Europe,custom,4,2024Q3,1.03,0,0,0.644,182.8,BM-02,188.0,1,train
+LT-00944,Busway,4000A,India,standard,1,2025Q3,1.13,0,0,0.436,15.7,assumption,15.2,1,train
+LT-00945,GSU transformer,200MVA,East Asia,standard,1,2026Q1,1.13,0,0,0.812,120.2,BM-02,122.5,1,train
+LT-00946,UPS,500kVA,East Asia,configured,2,2025Q4,1.12,0,0,0.797,25.6,assumption,24.2,1,train
+LT-00947,MV cable,15kV 500kcmil,India,configured,3,2024Q3,1.03,0,0,0.709,30.3,assumption,33.3,1,train
+LT-00948,HV circuit breaker,145kV,East Asia,configured,1,2024Q3,1.03,0,0,0.683,137.6,BM-07,140.4,1,train
+LT-00949,HV circuit breaker,145kV,India,configured,1,2026Q3,1.13,0,0,0.953,138.9,BM-07,126.2,1,train
+LT-00950,Power transformer,100MVA,East Asia,configured,1,2024Q3,1.03,0,0,0.841,109.5,BM-01,121.2,1,train
+LT-00951,LV switchboard,4000A,India,standard,1,2024Q1,0.98,0,0,0.463,23.0,assumption,24.8,1,val
+LT-00952,Busway,4000A,India,standard,2,2026Q1,1.11,0,0,0.881,15.7,assumption,13.4,1,val
+LT-00953,Pad-mount transformer,2500kVA,Europe,custom,2,2025Q3,1.13,0,0,0.658,71.4,BM-06,85.8,1,train
+LT-00954,Diesel generator,2MW,India,configured,6,2025Q3,1.13,0,0,0.617,59.3,assumption,69.1,1,val
+LT-00955,MV switchgear,15kV,India,configured,4,2024Q2,1.005,0,0,0.773,56.2,BM-04,64.4,1,train
+LT-00956,MV switchgear,38kV,North America,standard,8,2023Q3,0.93,0,0,0.873,92.5,BM-05,89.0,1,train
+LT-00957,Pad-mount transformer,2500kVA,East Asia,custom,4,2026Q3,1.09,0,0,0.625,66.0,BM-06,70.6,1,train
+LT-00958,Busway,4000A,North America,standard,1,2025Q3,1.13,0,0,0.456,18.4,assumption,24.3,1,train
+LT-00959,Busway,4000A,East Asia,standard,1,2026Q2,1.1,1,0,0.875,15.1,assumption,16.3,1,train
+LT-00960,Power transformer,100MVA,North America,configured,1,2025Q2,1.105,0,0,0.854,165.9,BM-01,146.0,1,train
+LT-00961,Busway,4000A,India,standard,2,2025Q1,1.08,0,1,0.792,13.4,assumption,16.4,1,test
+LT-00962,Diesel generator,2MW,India,configured,3,2024Q1,0.98,0,0,0.674,55.0,assumption,39.1,1,train
+LT-00963,Busway,4000A,India,standard,2,2025Q3,1.13,0,0,0.421,17.4,assumption,20.2,1,test
+LT-00964,MV switchgear,38kV,India,standard,6,2024Q2,1.005,0,0,0.802,85.6,BM-05,97.5,1,train
+LT-00965,GSU transformer,200MVA,India,configured,1,2023Q4,0.955,0,1,0.35,136.2,BM-02,156.6,1,val
+LT-00966,Chiller,500TR,East Asia,configured,1,2025Q2,1.105,0,1,0.889,32.5,assumption,36.8,1,val
+LT-00967,LV switchboard,4000A,Europe,configured,1,2023Q4,0.955,1,0,0.737,31.2,assumption,43.5,1,train
+LT-00968,UPS,500kVA,Europe,custom,2,2024Q4,1.055,1,1,0.845,31.5,assumption,29.4,1,train
+LT-00969,UPS,500kVA,East Asia,standard,2,2024Q1,0.98,0,1,0.615,19.5,assumption,24.1,1,train
+LT-00970,MV switchgear,15kV,India,custom,1,2025Q4,1.13,0,0,0.505,85.3,BM-04,94.4,1,test
+LT-00971,MV cable,15kV 500kcmil,East Asia,configured,4,2024Q4,1.055,0,0,0.73,29.8,assumption,34.3,1,test
+LT-00972,Busway,4000A,India,custom,1,2025Q1,1.08,0,0,0.609,21.6,assumption,23.8,1,val
+LT-00973,MV switchgear,15kV,North America,standard,3,2023Q1,0.88,0,0,0.954,51.3,BM-04,54.5,1,train
+LT-00974,GSU transformer,200MVA,East Asia,configured,8,2026Q2,1.13,0,0,0.842,164.8,BM-02,191.6,1,train
+LT-00975,MV switchgear,15kV,India,configured,6,2024Q1,0.98,0,1,0.782,54.0,BM-04,55.4,1,train
+LT-00976,LV switchboard,4000A,Europe,standard,2,2026Q1,1.11,0,0,0.782,31.8,assumption,31.4,1,train
+LT-00977,Chiller,500TR,India,custom,2,2026Q2,1.1,0,0,0.909,34.8,assumption,33.0,1,train
+LT-00978,Diesel generator,2MW,India,configured,1,2023Q1,0.88,0,0,0.883,35.5,assumption,41.9,1,train
+LT-00979,Chiller,500TR,India,standard,2,2023Q3,0.93,0,0,0.387,29.2,assumption,26.5,1,train
+LT-00980,HV circuit breaker,145kV,East Asia,configured,1,2025Q4,1.13,1,0,0.91,130.3,BM-07,120.1,1,train
+LT-00981,Pad-mount transformer,2500kVA,East Asia,configured,1,2023Q2,0.905,0,0,0.836,42.8,BM-06,51.3,1,train
+LT-00982,MV cable,15kV 500kcmil,India,standard,4,2024Q2,1.005,0,0,0.635,24.7,assumption,31.9,1,train
+LT-00983,Power transformer,100MVA,Europe,standard,2,2024Q4,1.055,0,0,0.883,122.6,BM-01,137.8,1,val
+LT-00984,Pad-mount transformer,2500kVA,East Asia,standard,4,2024Q3,1.03,0,0,0.871,50.4,BM-06,47.0,1,train
+LT-00985,LV switchboard,4000A,East Asia,standard,1,2023Q1,0.88,0,0,0.572,21.2,assumption,22.4,1,train
+LT-00986,HV circuit breaker,145kV,East Asia,configured,2,2025Q3,1.13,1,1,0.76,122.4,BM-07,137.2,1,train
+LT-00987,LV switchboard,4000A,North America,standard,8,2025Q2,1.105,0,0,0.979,34.6,assumption,36.1,1,train
+LT-00988,Chiller,500TR,India,standard,4,2024Q3,1.03,0,1,0.592,22.9,assumption,25.3,1,train
+LT-00989,UPS,500kVA,East Asia,standard,1,2025Q2,1.105,1,0,0.98,22.6,assumption,20.2,1,test
+LT-00990,HV circuit breaker,145kV,India,custom,2,2025Q1,1.08,0,0,0.961,151.6,BM-07,140.0,1,train
+LT-00991,Busway,4000A,North America,configured,2,2023Q2,0.905,0,1,0.96,15.3,assumption,16.7,1,val
+LT-00992,Diesel generator,2MW,East Asia,custom,1,2025Q2,1.105,0,0,0.834,58.1,assumption,61.7,1,train
+LT-00993,GSU transformer,200MVA,East Asia,configured,8,2023Q3,0.93,0,0,0.639,130.3,BM-02,128.3,1,train
+LT-00994,MV switchgear,38kV,Europe,standard,1,2024Q3,1.03,0,0,0.683,80.1,BM-05,69.5,1,test
+LT-00995,Pad-mount transformer,2500kVA,East Asia,standard,4,2026Q2,1.1,1,0,0.785,43.2,BM-06,55.5,1,train
+LT-00996,GSU transformer,200MVA,East Asia,configured,1,2025Q1,1.08,1,0,0.761,148.2,BM-02,158.3,1,train
+LT-00997,MV cable,15kV 500kcmil,Europe,configured,4,2024Q2,1.005,0,1,0.882,30.2,assumption,30.4,1,val
+LT-00998,MV switchgear,38kV,India,standard,1,2025Q2,1.105,0,0,0.837,76.3,BM-05,80.7,1,train
+LT-00999,Diesel generator,2MW,East Asia,standard,3,2023Q4,0.955,0,0,0.958,36.3,assumption,44.1,1,train
+LT-01000,HV circuit breaker,145kV,Europe,standard,1,2025Q4,1.13,0,0,0.827,142.3,BM-07,118.2,1,train
+LT-01001,MV switchgear,38kV,North America,configured,1,2024Q3,1.03,0,0,0.532,100.3,BM-05,100.5,1,train
+LT-01002,Pad-mount transformer,2500kVA,India,configured,2,2026Q2,1.1,0,1,0.793,49.7,BM-06,51.5,1,test
+LT-01003,UPS,500kVA,North America,custom,1,2025Q2,1.105,0,0,0.723,32.2,assumption,30.8,1,test
+LT-01004,HV circuit breaker,145kV,East Asia,configured,2,2026Q1,1.13,0,0,0.536,143.2,BM-07,140.4,1,train
+LT-01005,Power transformer,100MVA,North America,standard,1,2025Q1,1.08,0,0,0.716,120.4,BM-01,162.8,1,train
+LT-01006,Chiller,500TR,India,configured,1,2025Q4,1.12,0,1,0.706,23.4,assumption,32.0,1,val
+LT-01007,Busway,4000A,India,configured,4,2023Q1,0.88,0,0,0.35,13.1,assumption,14.4,1,train
+LT-01008,Busway,4000A,India,standard,1,2025Q4,1.12,0,0,0.506,13.1,assumption,13.8,1,train
+LT-01009,Pad-mount transformer,2500kVA,East Asia,custom,1,2026Q1,1.11,0,0,0.431,71.3,BM-06,74.2,1,train
+LT-01010,UPS,500kVA,India,standard,1,2025Q1,1.08,0,0,0.788,18.4,assumption,23.1,1,train
+LT-01011,Power transformer,100MVA,India,configured,4,2024Q2,1.005,0,1,0.673,111.8,BM-01,120.8,1,train
+LT-01012,HV circuit breaker,145kV,India,configured,2,2023Q4,0.955,0,0,0.708,104.4,BM-07,129.3,1,test
+LT-01013,UPS,500kVA,Europe,configured,1,2023Q1,0.88,0,1,0.697,20.8,assumption,26.1,1,train
+LT-01014,Chiller,500TR,North America,standard,4,2023Q1,0.88,0,0,0.892,25.5,assumption,29.3,1,train
+LT-01015,MV cable,15kV 500kcmil,North America,configured,4,2025Q4,1.12,0,0,0.424,46.0,assumption,54.2,1,val
+LT-01016,Diesel generator,2MW,North America,configured,1,2023Q4,0.955,1,0,0.843,52.3,assumption,61.8,1,train
+LT-01017,Busway,4000A,India,standard,3,2024Q4,1.055,0,0,0.871,14.2,assumption,13.7,1,val
+LT-01018,MV switchgear,38kV,North America,standard,8,2025Q2,1.105,0,0,0.472,117.5,BM-05,126.9,1,train
+LT-01019,GSU transformer,200MVA,India,standard,1,2023Q1,0.88,0,0,0.806,112.0,BM-02,96.9,1,train
+LT-01020,GSU transformer,200MVA,East Asia,custom,6,2026Q2,1.13,0,0,0.679,174.3,BM-02,179.9,1,train
+LT-01021,LV switchboard,4000A,India,configured,2,2025Q3,1.13,0,1,0.797,29.9,assumption,32.3,1,train
+LT-01022,GSU transformer,200MVA,India,configured,8,2025Q4,1.13,0,0,0.74,149.0,BM-02,173.4,1,train
+LT-01023,Chiller,500TR,India,standard,8,2023Q3,0.93,0,1,0.868,18.5,assumption,19.7,1,train
+LT-01024,GSU transformer,200MVA,East Asia,configured,3,2023Q1,0.88,0,0,0.97,120.4,BM-02,123.8,1,test
+LT-01025,Busway,4000A,Europe,configured,8,2026Q3,1.09,0,0,0.722,18.9,assumption,22.3,1,train
+LT-01026,Chiller,500TR,East Asia,configured,1,2025Q1,1.08,0,0,0.903,34.6,assumption,29.4,1,train
+LT-01027,GSU transformer,200MVA,India,configured,2,2023Q4,0.955,0,0,0.493,131.6,BM-02,142.9,1,train
+LT-01028,MV switchgear,38kV,India,configured,1,2024Q3,1.03,0,0,0.761,78.7,BM-05,82.0,1,test
+LT-01029,Busway,4000A,India,configured,4,2024Q4,1.055,0,0,0.931,15.2,assumption,15.7,1,train
+LT-01030,Pad-mount transformer,2500kVA,Europe,standard,2,2025Q1,1.08,1,0,0.897,53.6,BM-06,62.2,1,train
+LT-01031,Chiller,500TR,East Asia,configured,1,2023Q4,0.955,0,1,0.952,23.0,assumption,21.6,1,val
+LT-01032,MV switchgear,38kV,East Asia,standard,1,2024Q3,1.03,1,0,0.549,82.7,BM-05,92.2,1,train
+LT-01033,LV switchboard,4000A,India,custom,1,2024Q2,1.005,0,0,0.683,27.8,assumption,36.1,1,train
+LT-01034,Busway,4000A,East Asia,configured,2,2025Q1,1.08,0,0,0.747,16.5,assumption,19.7,1,test
+LT-01035,Power transformer,100MVA,North America,configured,2,2024Q4,1.055,0,0,0.824,158.6,BM-01,157.3,1,train
+LT-01036,MV switchgear,15kV,North America,configured,1,2025Q1,1.08,0,0,0.882,74.8,BM-04,77.3,1,train
+LT-01037,MV switchgear,15kV,North America,configured,2,2023Q2,0.905,0,0,0.598,64.9,BM-04,66.7,1,train
+LT-01038,UPS,500kVA,India,standard,3,2023Q1,0.88,0,0,0.877,15.6,assumption,17.9,1,train
+LT-01039,MV switchgear,15kV,East Asia,configured,1,2025Q3,1.13,1,1,0.493,88.7,BM-04,80.9,1,train
+LT-01040,Diesel generator,2MW,India,configured,1,2025Q2,1.105,0,0,0.825,47.3,assumption,60.2,1,train
+LT-01041,MV switchgear,15kV,India,standard,1,2025Q3,1.13,0,0,0.55,53.2,BM-04,65.3,1,test
+LT-01042,MV switchgear,15kV,India,standard,2,2025Q2,1.105,0,0,0.666,54.0,BM-04,60.4,1,train
+LT-01043,Diesel generator,2MW,Europe,standard,2,2026Q2,1.1,0,0,0.788,52.9,assumption,56.5,1,val
+LT-01044,Power transformer,100MVA,North America,custom,1,2023Q1,0.88,0,1,0.681,136.3,BM-01,155.1,1,test
+LT-01045,MV switchgear,38kV,Europe,configured,3,2026Q1,1.13,0,0,0.68,97.8,BM-05,117.4,1,val
+LT-01046,MV switchgear,38kV,India,standard,2,2023Q2,0.905,0,0,0.388,78.5,BM-05,75.7,1,train
+LT-01047,MV cable,15kV 500kcmil,Europe,custom,6,2024Q1,0.98,0,0,0.687,38.5,assumption,43.4,1,train
+LT-01048,Power transformer,100MVA,India,standard,1,2024Q1,0.98,0,1,0.94,89.9,BM-01,96.3,1,val
+LT-01049,LV switchboard,4000A,East Asia,custom,1,2025Q1,1.08,0,0,0.812,34.6,assumption,36.9,1,train
+LT-01050,UPS,500kVA,India,configured,6,2026Q2,1.1,0,1,0.942,22.3,assumption,25.6,1,train
+LT-01051,MV switchgear,38kV,North America,standard,2,2025Q3,1.13,1,0,0.772,102.7,BM-05,125.6,1,val
+LT-01052,Pad-mount transformer,2500kVA,East Asia,custom,4,2024Q2,1.005,1,0,0.409,61.5,BM-06,71.0,1,train
+LT-01053,GSU transformer,200MVA,Europe,configured,2,2025Q1,1.08,0,1,0.742,168.7,BM-02,174.1,1,val
+LT-01054,LV switchboard,4000A,India,standard,4,2025Q3,1.13,0,0,0.35,29.8,assumption,34.8,1,test
+LT-01055,Power transformer,100MVA,India,custom,2,2023Q1,0.88,0,1,0.741,111.4,BM-01,124.7,1,test
+LT-01056,Pad-mount transformer,2500kVA,India,custom,8,2025Q3,1.13,0,0,0.626,72.8,BM-06,61.4,1,train
+LT-01057,MV switchgear,38kV,India,configured,1,2025Q3,1.13,0,0,0.813,88.8,BM-05,76.5,1,train
+LT-01058,Diesel generator,2MW,Europe,configured,2,2023Q3,0.93,1,0,0.845,46.6,assumption,58.1,1,train
+LT-01059,LV switchboard,4000A,India,custom,4,2025Q3,1.13,0,0,0.729,35.6,assumption,41.2,1,val
+LT-01060,LV switchboard,4000A,Europe,standard,1,2024Q4,1.055,0,0,0.614,27.7,assumption,26.7,1,train
+LT-01061,Busway,4000A,North America,configured,6,2024Q4,1.055,0,1,0.801,19.0,assumption,18.7,1,train
+LT-01062,HV circuit breaker,145kV,India,custom,2,2026Q1,1.13,0,0,0.725,128.2,BM-07,150.5,1,test
+LT-01063,Pad-mount transformer,2500kVA,Europe,standard,6,2023Q1,0.88,0,0,0.755,41.0,BM-06,46.1,1,test
+LT-01064,Diesel generator,2MW,India,standard,1,2025Q2,1.105,0,1,0.6,43.9,assumption,43.7,1,train
+LT-01065,MV cable,15kV 500kcmil,Europe,configured,2,2024Q1,0.98,0,0,0.746,28.5,assumption,35.9,1,train
+LT-01066,Pad-mount transformer,2500kVA,India,standard,2,2025Q1,1.08,0,0,0.747,40.1,BM-06,44.8,1,train
+LT-01067,LV switchboard,4000A,India,configured,3,2024Q4,1.055,0,0,0.798,28.9,assumption,31.1,1,train
+LT-01068,Diesel generator,2MW,North America,standard,1,2026Q2,1.1,0,0,0.746,47.0,assumption,57.5,1,test
+LT-01069,Diesel generator,2MW,India,custom,1,2024Q3,1.03,0,0,0.744,51.1,assumption,54.2,1,train
+LT-01070,MV switchgear,38kV,North America,configured,1,2025Q4,1.13,0,0,0.588,112.0,BM-05,129.8,1,train
+LT-01071,LV switchboard,4000A,North America,configured,8,2025Q3,1.13,0,0,0.563,38.7,assumption,45.5,1,val
+LT-01072,Busway,4000A,East Asia,configured,1,2024Q2,1.005,1,0,0.954,17.2,assumption,15.4,1,train
+LT-01073,GSU transformer,200MVA,North America,configured,4,2025Q3,1.13,0,0,0.696,199.5,BM-02,200.1,1,val
+LT-01074,MV cable,15kV 500kcmil,Europe,custom,1,2026Q1,1.11,1,0,0.893,41.5,assumption,43.0,1,val
+LT-01075,MV cable,15kV 500kcmil,India,configured,2,2023Q4,0.955,0,0,0.777,23.8,assumption,25.9,1,val
+LT-01076,MV switchgear,15kV,India,standard,1,2024Q4,1.055,0,0,0.631,53.8,BM-04,55.0,1,train
+LT-01077,Busway,4000A,East Asia,standard,1,2025Q1,1.08,1,0,0.71,15.6,assumption,19.8,1,train
+LT-01078,Diesel generator,2MW,Europe,standard,8,2025Q1,1.08,1,0,0.617,60.6,assumption,70.6,1,train
+LT-01079,Power transformer,100MVA,East Asia,custom,1,2024Q3,1.03,1,0,0.806,156.9,BM-01,146.6,1,train
+LT-01080,Pad-mount transformer,2500kVA,India,standard,3,2025Q3,1.13,0,0,0.708,46.8,BM-06,54.1,1,train
+LT-01081,UPS,500kVA,East Asia,configured,1,2024Q2,1.005,0,0,0.831,21.6,assumption,17.7,1,val
+LT-01082,Chiller,500TR,Europe,standard,1,2023Q4,0.955,0,0,0.868,27.0,assumption,27.9,1,train
+LT-01083,MV switchgear,15kV,East Asia,configured,6,2025Q2,1.105,0,0,0.727,72.5,BM-04,87.3,1,test
+LT-01084,GSU transformer,200MVA,East Asia,standard,1,2023Q1,0.88,0,0,0.583,111.2,BM-02,143.5,1,val
+LT-01085,UPS,500kVA,India,configured,1,2025Q3,1.13,0,0,0.794,25.4,assumption,27.2,1,val
+LT-01086,LV switchboard,4000A,Europe,configured,1,2025Q4,1.12,1,0,0.584,41.5,assumption,33.4,1,val
+LT-01087,Chiller,500TR,East Asia,configured,1,2023Q1,0.88,0,0,0.734,25.7,assumption,27.1,1,train
+LT-01088,HV circuit breaker,145kV,India,configured,1,2023Q4,0.955,0,1,0.746,90.7,BM-07,101.9,1,train
+LT-01089,GSU transformer,200MVA,East Asia,standard,3,2023Q4,0.955,0,0,0.745,118.2,BM-02,125.1,1,train
+LT-01090,LV switchboard,4000A,East Asia,standard,3,2024Q1,0.98,1,0,0.632,29.6,assumption,24.3,1,test
+LT-01091,MV cable,15kV 500kcmil,India,standard,1,2023Q1,0.88,0,0,0.555,23.2,assumption,19.9,1,train
+LT-01092,HV circuit breaker,145kV,Europe,custom,4,2023Q4,0.955,0,0,0.529,160.1,BM-07,155.7,1,train
+LT-01093,Pad-mount transformer,2500kVA,India,standard,8,2026Q1,1.11,0,0,0.522,52.3,BM-06,57.8,1,train
+LT-01094,GSU transformer,200MVA,North America,configured,1,2025Q1,1.08,0,1,0.908,162.3,BM-02,202.5,1,train
+LT-01095,GSU transformer,200MVA,North America,custom,3,2024Q3,1.03,0,0,0.718,190.9,BM-02,186.5,1,train
+LT-01096,MV switchgear,38kV,East Asia,standard,1,2023Q3,0.93,0,0,0.878,72.2,BM-05,63.2,1,train
+LT-01097,Pad-mount transformer,2500kVA,Europe,standard,2,2023Q2,0.905,0,0,0.882,46.2,BM-06,50.4,1,train
+LT-01098,MV cable,15kV 500kcmil,North America,configured,1,2025Q1,1.08,0,0,0.78,37.1,assumption,35.9,1,train
+LT-01099,UPS,500kVA,India,standard,1,2023Q1,0.88,0,1,0.667,16.7,assumption,16.0,1,train
+LT-01100,HV circuit breaker,145kV,East Asia,configured,1,2023Q1,0.88,0,1,0.451,107.2,BM-07,128.9,1,val
+LT-01101,Power transformer,100MVA,East Asia,configured,2,2025Q2,1.105,1,0,0.933,146.6,BM-01,140.6,1,train
+LT-01102,MV switchgear,38kV,North America,standard,1,2026Q2,1.13,0,0,0.781,99.2,BM-05,106.3,1,val
+LT-01103,Diesel generator,2MW,North America,custom,2,2025Q2,1.105,0,0,0.721,77.6,assumption,81.8,1,train
+LT-01104,Busway,4000A,India,custom,1,2025Q2,1.105,0,0,0.929,17.0,assumption,17.9,1,train
+LT-01105,LV switchboard,4000A,East Asia,standard,4,2024Q3,1.03,0,0,0.762,25.7,assumption,30.5,1,train
+LT-01106,Diesel generator,2MW,East Asia,configured,3,2023Q4,0.955,0,0,0.739,47.3,assumption,48.1,1,train
+LT-01107,HV circuit breaker,145kV,East Asia,standard,4,2023Q3,0.93,0,0,0.621,115.9,BM-07,131.0,1,train
+LT-01108,MV switchgear,15kV,North America,standard,6,2024Q3,1.03,0,0,0.857,62.2,BM-04,85.1,1,train
+LT-01109,Pad-mount transformer,2500kVA,India,configured,6,2024Q1,0.98,0,0,0.507,53.7,BM-06,59.1,1,train
+LT-01110,Diesel generator,2MW,India,custom,4,2024Q1,0.98,0,0,0.87,55.9,assumption,54.4,1,train
+LT-01111,MV switchgear,15kV,East Asia,standard,2,2024Q4,1.055,0,0,0.931,58.2,BM-04,59.1,1,train
+LT-01112,Diesel generator,2MW,India,configured,2,2024Q4,1.055,0,0,0.632,48.4,assumption,47.9,1,train
+LT-01113,UPS,500kVA,North America,configured,1,2024Q2,1.005,0,0,0.664,27.6,assumption,27.2,1,test
+LT-01114,Diesel generator,2MW,India,standard,2,2026Q1,1.11,0,0,0.881,49.6,assumption,45.0,1,val
+LT-01115,Pad-mount transformer,2500kVA,East Asia,configured,3,2025Q4,1.12,0,0,0.756,69.4,BM-06,54.7,1,train
+LT-01116,Chiller,500TR,India,standard,4,2026Q2,1.1,0,1,0.935,24.0,assumption,22.0,1,train
+LT-01117,Power transformer,100MVA,East Asia,standard,1,2025Q3,1.13,1,0,0.706,129.8,BM-01,141.0,1,val
+LT-01118,Diesel generator,2MW,India,custom,2,2025Q3,1.13,0,0,0.8,59.5,assumption,69.3,1,train
+LT-01119,Diesel generator,2MW,Europe,configured,6,2024Q2,1.005,1,0,0.822,56.4,assumption,80.8,1,train
+LT-01120,MV cable,15kV 500kcmil,Europe,configured,1,2025Q1,1.08,1,1,0.35,42.1,assumption,40.9,1,train
+LT-01121,Chiller,500TR,India,standard,6,2023Q2,0.905,0,0,0.445,23.1,assumption,34.2,1,train
+LT-01122,Chiller,500TR,East Asia,configured,3,2024Q3,1.03,0,0,0.834,28.6,assumption,31.5,1,train
+LT-01123,HV circuit breaker,145kV,India,configured,6,2023Q4,0.955,0,0,0.881,110.7,BM-07,115.1,1,train
+LT-01124,GSU transformer,200MVA,East Asia,standard,3,2023Q3,0.93,0,1,0.769,106.5,BM-02,132.8,1,train
+LT-01125,MV cable,15kV 500kcmil,East Asia,configured,2,2025Q3,1.13,1,0,0.705,33.8,assumption,50.4,1,train
+LT-01126,HV circuit breaker,145kV,India,configured,2,2026Q2,1.13,0,0,0.841,130.1,BM-07,131.5,1,train
+LT-01127,UPS,500kVA,Europe,configured,1,2023Q3,0.93,0,0,0.85,21.7,assumption,20.6,1,train
+LT-01128,GSU transformer,200MVA,India,standard,6,2024Q4,1.055,0,0,0.663,124.1,BM-02,145.6,1,train
+LT-01129,UPS,500kVA,India,configured,6,2026Q3,1.09,0,1,0.963,22.6,assumption,27.6,1,train
+LT-01130,Diesel generator,2MW,India,standard,1,2023Q2,0.905,0,0,0.768,32.9,assumption,37.5,1,train
+LT-01131,MV switchgear,38kV,Europe,standard,1,2023Q3,0.93,0,0,0.677,80.8,BM-05,97.7,1,train
+LT-01132,Chiller,500TR,India,standard,1,2025Q3,1.13,0,0,0.832,23.5,assumption,21.9,1,train
+LT-01133,UPS,500kVA,India,custom,1,2026Q3,1.09,0,1,0.553,24.7,assumption,25.4,1,train
+LT-01134,HV circuit breaker,145kV,India,standard,3,2023Q2,0.905,0,0,0.855,86.8,BM-07,87.1,1,train
+LT-01135,MV switchgear,15kV,India,configured,8,2024Q2,1.005,0,1,0.752,58.5,BM-04,59.8,1,val
+LT-01136,Busway,4000A,Europe,configured,8,2025Q1,1.08,0,0,0.624,20.9,assumption,23.0,1,test
+LT-01137,Busway,4000A,Europe,configured,3,2026Q3,1.09,0,0,0.856,17.2,assumption,19.0,1,train
+LT-01138,LV switchboard,4000A,India,configured,2,2025Q4,1.12,0,0,0.935,26.3,assumption,33.0,1,train
+LT-01139,GSU transformer,200MVA,India,standard,8,2023Q2,0.905,0,0,0.953,104.8,BM-02,107.0,1,train
+LT-01140,MV cable,15kV 500kcmil,India,configured,1,2023Q1,0.88,0,1,0.71,23.0,assumption,21.6,1,test
+LT-01141,Busway,4000A,India,standard,1,2023Q4,0.955,0,0,0.669,11.7,assumption,13.8,1,val
+LT-01142,LV switchboard,4000A,North America,custom,2,2025Q2,1.105,0,0,0.836,47.9,assumption,38.4,1,train
+LT-01143,Diesel generator,2MW,East Asia,custom,8,2025Q2,1.105,0,0,0.574,60.5,assumption,74.2,1,train
+LT-01144,LV switchboard,4000A,India,configured,3,2024Q3,1.03,0,0,0.736,27.2,assumption,34.8,1,train
+LT-01145,Diesel generator,2MW,India,configured,2,2023Q3,0.93,1,0,0.569,49.4,assumption,51.7,1,train
+LT-01146,Chiller,500TR,India,standard,6,2023Q2,0.905,0,0,0.649,23.6,assumption,25.6,1,train
+LT-01147,Busway,4000A,Europe,standard,1,2024Q3,1.03,0,1,0.948,12.3,assumption,13.7,1,val
+LT-01148,HV circuit breaker,145kV,India,standard,6,2026Q2,1.13,0,0,0.943,131.4,BM-07,156.4,1,val
+LT-01149,MV switchgear,38kV,Europe,standard,1,2026Q1,1.13,0,1,0.639,83.5,BM-05,99.3,1,val
+LT-01150,MV switchgear,38kV,Europe,standard,4,2023Q1,0.88,0,1,0.869,67.5,BM-05,72.3,1,train
+LT-01151,MV cable,15kV 500kcmil,East Asia,custom,1,2025Q4,1.12,0,0,0.822,40.9,assumption,36.2,1,train
+LT-01152,Power transformer,100MVA,East Asia,configured,6,2023Q3,0.93,0,1,0.477,109.0,BM-01,105.1,1,train
+LT-01153,HV circuit breaker,145kV,Europe,standard,1,2023Q2,0.905,1,0,0.728,108.3,BM-07,106.0,1,train
+LT-01154,Diesel generator,2MW,East Asia,configured,1,2026Q2,1.1,0,0,0.787,54.1,assumption,43.8,1,train
+LT-01155,MV switchgear,38kV,India,custom,2,2024Q4,1.055,0,0,0.915,101.1,BM-05,109.5,1,train
+LT-01156,MV cable,15kV 500kcmil,India,configured,1,2023Q4,0.955,0,0,0.912,25.8,assumption,25.9,1,train
+LT-01157,MV switchgear,38kV,North America,configured,1,2024Q3,1.03,0,0,0.921,96.7,BM-05,113.2,1,train
+LT-01158,LV switchboard,4000A,North America,standard,1,2026Q1,1.11,0,1,0.699,33.5,assumption,33.8,1,train
+LT-01159,Power transformer,100MVA,Europe,configured,2,2025Q1,1.08,0,0,0.786,143.2,BM-01,141.8,1,val
+LT-01160,UPS,500kVA,India,configured,8,2023Q1,0.88,0,0,0.413,22.1,assumption,24.1,1,train
+LT-01161,HV circuit breaker,145kV,North America,custom,3,2023Q2,0.905,0,0,0.757,164.7,BM-07,157.1,1,train
+LT-01162,Power transformer,100MVA,India,configured,4,2024Q2,1.005,0,0,0.788,104.5,BM-01,112.2,1,train
+LT-01163,Busway,4000A,Europe,standard,8,2026Q1,1.11,1,0,0.938,19.3,assumption,17.8,1,train
+LT-01164,Power transformer,100MVA,East Asia,configured,2,2023Q1,0.88,0,0,0.658,104.8,BM-01,139.2,1,train
+LT-01165,MV switchgear,38kV,India,standard,1,2026Q3,1.13,0,0,0.762,72.0,BM-05,89.9,1,train
+LT-01166,Power transformer,100MVA,East Asia,configured,1,2023Q2,0.905,1,0,0.611,117.6,BM-01,122.1,1,val
+LT-01167,MV cable,15kV 500kcmil,India,standard,2,2026Q2,1.1,0,0,0.822,24.2,assumption,30.0,1,test
+LT-01168,MV cable,15kV 500kcmil,India,configured,3,2023Q4,0.955,0,0,0.589,26.0,assumption,30.7,1,train
+LT-01169,LV switchboard,4000A,India,configured,6,2025Q2,1.105,0,0,0.566,28.9,assumption,33.1,1,train
+LT-01170,HV circuit breaker,145kV,India,configured,1,2025Q1,1.08,0,0,0.736,117.1,BM-07,111.4,1,val
+LT-01171,UPS,500kVA,East Asia,standard,8,2023Q2,0.905,0,0,0.835,17.6,assumption,22.2,1,val
+LT-01172,Chiller,500TR,East Asia,configured,1,2026Q3,1.09,0,0,0.927,25.3,assumption,31.5,1,val
+LT-01173,LV switchboard,4000A,India,configured,1,2023Q3,0.93,0,0,0.803,23.3,assumption,28.3,1,train
+LT-01174,GSU transformer,200MVA,India,standard,2,2023Q2,0.905,0,0,0.983,105.9,BM-02,84.5,1,train
+LT-01175,MV cable,15kV 500kcmil,Europe,configured,3,2026Q2,1.1,0,0,0.776,38.2,assumption,29.2,1,val
+LT-01176,Power transformer,100MVA,Europe,custom,2,2025Q3,1.13,1,0,0.727,169.3,BM-01,271.6,1,test
+LT-01177,MV cable,15kV 500kcmil,Europe,standard,1,2023Q3,0.93,1,1,0.924,25.9,assumption,29.1,1,train
+LT-01178,GSU transformer,200MVA,India,standard,1,2023Q2,0.905,0,0,0.99,108.0,BM-02,94.1,1,val
+LT-01179,MV cable,15kV 500kcmil,India,standard,6,2026Q3,1.09,0,0,0.846,22.6,assumption,25.1,1,train
+LT-01180,Diesel generator,2MW,Europe,standard,4,2023Q3,0.93,0,0,0.514,43.2,assumption,51.0,1,train
+LT-01181,Power transformer,100MVA,Europe,configured,2,2024Q3,1.03,0,0,0.599,146.3,BM-01,139.3,1,train
+LT-01182,Busway,4000A,North America,configured,6,2025Q4,1.12,0,0,0.661,24.6,assumption,22.3,1,val
+LT-01183,LV switchboard,4000A,East Asia,custom,2,2024Q1,0.98,1,0,0.556,41.4,assumption,43.0,1,val
+LT-01184,HV circuit breaker,145kV,North America,configured,2,2026Q2,1.13,0,0,0.753,151.0,BM-07,222.3,1,train
+LT-01185,LV switchboard,4000A,India,configured,1,2026Q1,1.11,0,0,0.573,31.4,assumption,40.6,1,train
+LT-01186,GSU transformer,200MVA,North America,configured,6,2025Q2,1.105,0,0,0.711,208.5,BM-02,211.2,1,train
+LT-01187,MV switchgear,38kV,East Asia,standard,1,2024Q1,0.98,0,1,0.918,61.9,BM-05,78.3,1,train
+LT-01188,LV switchboard,4000A,North America,configured,2,2025Q4,1.12,0,0,0.848,36.2,assumption,42.1,1,train
+LT-01189,MV switchgear,15kV,India,configured,1,2026Q1,1.13,0,0,0.855,66.6,BM-04,57.2,1,train
+LT-01190,GSU transformer,200MVA,East Asia,custom,2,2025Q3,1.13,0,0,0.577,216.5,BM-02,230.8,1,test
+LT-01191,GSU transformer,200MVA,India,custom,1,2025Q4,1.13,0,0,0.69,187.3,BM-02,194.0,1,train
+LT-01192,Pad-mount transformer,2500kVA,Europe,custom,2,2023Q2,0.905,0,0,0.553,54.3,BM-06,70.4,1,test
+LT-01193,GSU transformer,200MVA,East Asia,custom,2,2024Q3,1.03,1,0,0.445,223.3,BM-02,186.7,1,train
+LT-01194,LV switchboard,4000A,India,configured,3,2023Q1,0.88,0,0,0.668,26.9,assumption,26.3,1,test
+LT-01195,Pad-mount transformer,2500kVA,East Asia,configured,2,2023Q3,0.93,0,0,0.663,48.6,BM-06,47.7,1,test
+LT-01196,GSU transformer,200MVA,Europe,configured,2,2026Q3,1.13,0,0,0.784,161.8,BM-02,210.3,1,val
+LT-01197,MV switchgear,15kV,East Asia,configured,2,2026Q3,1.13,0,0,0.721,65.6,BM-04,91.4,1,train
+LT-01198,HV circuit breaker,145kV,Europe,configured,2,2026Q2,1.13,0,0,0.64,126.9,BM-07,165.0,1,test
+LT-01199,LV switchboard,4000A,India,standard,2,2025Q3,1.13,0,1,0.823,27.2,assumption,27.5,1,val
+LT-01200,UPS,500kVA,East Asia,configured,1,2026Q1,1.11,0,0,0.638,24.7,assumption,24.9,1,train
+LT-01201,LV switchboard,4000A,Europe,configured,1,2026Q3,1.09,0,0,0.846,32.9,assumption,32.1,1,train
+LT-01202,Pad-mount transformer,2500kVA,East Asia,custom,8,2024Q1,0.98,0,0,0.867,50.2,BM-06,54.4,1,train
+LT-01203,UPS,500kVA,India,configured,1,2026Q1,1.11,0,0,0.725,27.2,assumption,20.3,1,train
+LT-01204,MV switchgear,15kV,Europe,configured,4,2024Q1,0.98,1,1,0.919,63.8,BM-04,68.7,1,train
+LT-01205,Power transformer,100MVA,East Asia,custom,4,2024Q3,1.03,0,0,0.657,149.8,BM-01,166.6,1,train
+LT-01206,UPS,500kVA,India,configured,4,2026Q2,1.1,0,0,0.887,26.4,assumption,21.2,1,train
+LT-01207,Chiller,500TR,India,custom,2,2026Q2,1.1,0,0,0.903,32.1,assumption,45.2,1,train
+LT-01208,Power transformer,100MVA,Europe,standard,1,2025Q4,1.13,0,0,0.536,131.3,BM-01,155.6,1,train
+LT-01209,Busway,4000A,India,standard,2,2023Q2,0.905,0,0,0.919,13.1,assumption,13.6,1,val
+LT-01210,UPS,500kVA,Europe,configured,2,2023Q2,0.905,1,0,0.678,25.6,assumption,31.7,1,test
+LT-01211,Chiller,500TR,India,configured,1,2023Q1,0.88,0,0,0.705,24.2,assumption,27.5,1,train
+LT-01212,Pad-mount transformer,2500kVA,East Asia,configured,1,2026Q3,1.09,1,0,0.673,58.2,BM-06,69.7,1,test
+LT-01213,MV switchgear,38kV,East Asia,configured,2,2025Q3,1.13,1,0,0.674,99.3,BM-05,109.8,1,val
+LT-01214,HV circuit breaker,145kV,India,configured,2,2024Q2,1.005,0,0,0.632,122.5,BM-07,138.6,1,train
+LT-01215,Pad-mount transformer,2500kVA,Europe,configured,3,2026Q1,1.11,0,0,0.782,58.5,BM-06,63.8,1,train
+LT-01216,HV circuit breaker,145kV,Europe,custom,2,2023Q3,0.93,0,0,0.667,152.8,BM-07,140.4,1,train
+LT-01217,UPS,500kVA,North America,custom,2,2025Q4,1.12,0,0,0.681,36.4,assumption,35.1,1,test
+LT-01218,Chiller,500TR,Europe,configured,6,2023Q4,0.955,1,0,0.936,36.1,assumption,31.4,1,val
+LT-01219,HV circuit breaker,145kV,Europe,custom,2,2023Q2,0.905,1,0,0.642,141.3,BM-07,152.1,1,train
+LT-01220,LV switchboard,4000A,East Asia,configured,8,2024Q3,1.03,0,0,0.728,32.5,assumption,34.5,1,train
+LT-01221,MV cable,15kV 500kcmil,North America,custom,1,2026Q2,1.1,0,0,0.792,43.5,assumption,43.3,1,train
+LT-01222,MV switchgear,38kV,India,standard,6,2025Q1,1.08,0,0,0.592,83.0,BM-05,99.1,1,train
+LT-01223,Diesel generator,2MW,India,standard,6,2026Q3,1.09,0,0,0.713,51.4,assumption,45.9,1,test
+LT-01224,UPS,500kVA,Europe,configured,1,2026Q3,1.09,1,1,0.771,27.2,assumption,24.4,1,test
+LT-01225,Power transformer,100MVA,Europe,configured,1,2023Q1,0.88,0,1,0.802,103.0,BM-01,102.7,1,train
+LT-01226,Pad-mount transformer,2500kVA,Europe,configured,1,2024Q4,1.055,1,0,0.695,63.0,BM-06,70.4,1,train
+LT-01227,MV cable,15kV 500kcmil,East Asia,custom,1,2026Q1,1.11,0,0,0.618,42.7,assumption,48.7,1,train
+LT-01228,GSU transformer,200MVA,North America,configured,1,2026Q3,1.13,0,1,0.689,172.8,BM-02,154.8,1,train
+LT-01229,HV circuit breaker,145kV,India,standard,1,2023Q3,0.93,0,0,0.879,96.3,BM-07,93.3,1,train
+LT-01230,LV switchboard,4000A,Europe,configured,1,2025Q3,1.13,1,0,0.794,42.3,assumption,35.1,1,train
+LT-01231,Diesel generator,2MW,Europe,configured,4,2024Q4,1.055,1,0,0.819,53.5,assumption,65.6,1,val
+LT-01232,Busway,4000A,North America,standard,1,2025Q2,1.105,1,1,0.541,19.0,assumption,17.7,1,test
+LT-01233,Diesel generator,2MW,India,standard,8,2024Q3,1.03,1,0,0.819,43.4,assumption,50.1,1,train
+LT-01234,GSU transformer,200MVA,East Asia,configured,1,2024Q4,1.055,0,1,0.647,134.5,BM-02,162.2,1,val
+LT-01235,LV switchboard,4000A,East Asia,custom,8,2025Q4,1.12,0,0,0.533,42.1,assumption,39.6,1,train
+LT-01236,MV cable,15kV 500kcmil,North America,custom,2,2023Q2,0.905,0,0,0.497,36.9,assumption,38.9,1,val
+LT-01237,MV cable,15kV 500kcmil,India,configured,4,2024Q2,1.005,0,0,0.655,26.3,assumption,29.0,1,train
+LT-01238,HV circuit breaker,145kV,India,standard,8,2026Q1,1.13,0,0,0.758,111.7,BM-07,149.8,1,train
+LT-01239,MV switchgear,38kV,India,configured,8,2023Q1,0.88,0,0,0.923,70.0,BM-05,67.3,1,val
+LT-01240,MV switchgear,38kV,East Asia,standard,2,2026Q1,1.13,1,1,0.88,83.9,BM-05,99.2,1,val
+LT-01241,GSU transformer,200MVA,East Asia,standard,4,2023Q1,0.88,0,0,0.536,101.6,BM-02,103.9,1,test
+LT-01242,Chiller,500TR,North America,configured,3,2023Q4,0.955,0,0,0.849,33.2,assumption,40.4,1,train
+LT-01243,MV switchgear,38kV,Europe,configured,6,2024Q1,0.98,0,0,0.846,98.0,BM-05,93.7,1,val
+LT-01244,Diesel generator,2MW,East Asia,standard,1,2026Q2,1.1,1,1,0.662,44.6,assumption,47.5,1,train
+LT-01245,UPS,500kVA,North America,custom,4,2025Q4,1.12,0,0,0.888,29.1,assumption,39.3,1,train
+LT-01246,Power transformer,100MVA,East Asia,custom,1,2026Q2,1.13,0,0,0.377,148.5,BM-01,174.4,1,train
+LT-01247,Busway,4000A,North America,configured,3,2026Q2,1.1,1,0,0.687,21.2,assumption,23.0,1,train
+LT-01248,UPS,500kVA,North America,configured,1,2024Q2,1.005,0,0,0.933,25.7,assumption,24.9,1,train
+LT-01249,Diesel generator,2MW,East Asia,standard,3,2026Q3,1.09,1,1,0.871,43.3,assumption,53.0,1,train
+LT-01250,MV switchgear,38kV,East Asia,configured,6,2025Q4,1.13,0,0,0.659,107.7,BM-05,116.4,1,test
+LT-01251,HV circuit breaker,145kV,India,standard,1,2023Q1,0.88,0,0,0.941,85.4,BM-07,86.3,1,train
+LT-01252,HV circuit breaker,145kV,East Asia,custom,6,2023Q1,0.88,0,0,0.71,139.0,BM-07,114.9,1,train
+LT-01253,MV cable,15kV 500kcmil,India,configured,1,2023Q4,0.955,0,1,0.874,22.3,assumption,26.7,1,train
+LT-01254,Pad-mount transformer,2500kVA,East Asia,standard,4,2024Q1,0.98,1,0,0.485,49.6,BM-06,53.1,1,train
+LT-01255,MV switchgear,15kV,India,standard,3,2025Q2,1.105,0,0,0.943,62.3,BM-04,49.3,1,val
+LT-01256,LV switchboard,4000A,Europe,configured,8,2025Q4,1.12,1,0,0.584,36.5,assumption,38.4,1,train
+LT-01257,LV switchboard,4000A,India,configured,6,2024Q3,1.03,0,0,0.894,26.3,assumption,24.8,1,train
+LT-01258,LV switchboard,4000A,India,standard,6,2026Q1,1.11,0,0,0.775,28.5,assumption,29.6,1,train
+LT-01259,MV switchgear,38kV,North America,configured,1,2025Q3,1.13,0,0,0.55,126.0,BM-05,163.1,1,train
+LT-01260,MV switchgear,38kV,North America,standard,1,2023Q1,0.88,0,0,0.881,75.7,BM-05,84.5,1,train
+LT-01261,MV switchgear,38kV,Europe,standard,8,2023Q1,0.88,1,0,0.612,92.7,BM-05,103.6,1,val
+LT-01262,UPS,500kVA,Europe,configured,1,2026Q3,1.09,0,0,0.603,24.0,assumption,33.0,1,train
+LT-01263,Busway,4000A,East Asia,custom,2,2025Q1,1.08,1,0,0.671,19.3,assumption,27.3,1,train
+LT-01264,Busway,4000A,Europe,custom,3,2023Q2,0.905,0,1,0.925,17.8,assumption,18.1,1,train
+LT-01265,MV cable,15kV 500kcmil,North America,custom,4,2023Q3,0.93,0,1,0.778,32.3,assumption,37.3,1,val
+LT-01266,Pad-mount transformer,2500kVA,North America,configured,1,2023Q1,0.88,0,0,0.982,45.3,BM-06,43.8,1,train
+LT-01267,Power transformer,100MVA,North America,configured,4,2024Q1,0.98,0,0,0.841,149.2,BM-01,160.4,1,train
+LT-01268,GSU transformer,200MVA,Europe,custom,8,2026Q2,1.13,1,0,0.948,212.7,BM-02,220.7,1,test
+LT-01269,LV switchboard,4000A,Europe,configured,6,2023Q1,0.88,0,0,0.831,28.9,assumption,34.6,1,val
+LT-01270,LV switchboard,4000A,North America,configured,1,2023Q1,0.88,0,1,0.896,22.2,assumption,25.6,1,train
+LT-01271,Chiller,500TR,East Asia,standard,1,2025Q1,1.08,0,0,0.867,29.1,assumption,27.5,1,test
+LT-01272,GSU transformer,200MVA,Europe,configured,2,2025Q4,1.13,1,0,0.458,228.0,BM-02,195.7,1,train
+LT-01273,Power transformer,100MVA,Europe,standard,6,2025Q3,1.13,1,0,0.78,152.5,BM-01,136.6,1,train
+LT-01274,LV switchboard,4000A,East Asia,configured,2,2023Q4,0.955,1,0,0.535,31.9,assumption,42.2,1,train
+LT-01275,GSU transformer,200MVA,East Asia,configured,4,2024Q3,1.03,0,0,0.577,142.0,BM-02,152.9,1,train
+LT-01276,LV switchboard,4000A,India,configured,2,2026Q2,1.1,0,1,0.917,22.7,assumption,29.2,1,train
+LT-01277,MV switchgear,15kV,North America,standard,2,2025Q4,1.13,0,0,0.647,81.9,BM-04,72.7,1,train
+LT-01278,Busway,4000A,India,standard,1,2025Q3,1.13,0,1,0.802,14.2,assumption,16.0,1,train
+LT-01279,Pad-mount transformer,2500kVA,North America,custom,3,2024Q3,1.03,0,0,0.837,76.1,BM-06,79.6,1,train
+LT-01280,HV circuit breaker,145kV,Europe,custom,6,2024Q4,1.055,0,0,0.751,158.6,BM-07,230.7,1,train
+LT-01281,Busway,4000A,North America,custom,8,2023Q1,0.88,0,0,0.806,19.9,assumption,19.7,1,test
+LT-01282,GSU transformer,200MVA,India,configured,3,2023Q3,0.93,0,1,0.971,93.9,BM-02,97.6,1,train
+LT-01283,Busway,4000A,India,standard,1,2025Q4,1.12,0,0,0.783,15.5,assumption,13.0,1,train
+LT-01284,MV switchgear,38kV,India,custom,1,2024Q4,1.055,0,1,0.703,87.5,BM-05,105.4,1,train
+LT-01285,Power transformer,100MVA,Europe,standard,2,2025Q4,1.13,0,0,0.752,122.1,BM-01,180.5,1,test
+LT-01286,HV circuit breaker,145kV,India,standard,6,2024Q4,1.055,0,0,0.853,111.6,BM-07,129.6,1,train
+LT-01287,MV switchgear,38kV,East Asia,custom,1,2024Q2,1.005,0,0,0.534,99.9,BM-05,112.3,1,train
+LT-01288,Chiller,500TR,India,configured,8,2024Q1,0.98,0,0,0.952,27.5,assumption,34.2,1,train
+LT-01289,MV switchgear,15kV,India,standard,1,2023Q3,0.93,0,0,0.578,50.9,BM-04,66.7,1,val
+LT-01290,UPS,500kVA,East Asia,configured,1,2026Q2,1.1,1,0,0.701,26.2,assumption,25.9,1,train
+LT-01291,Busway,4000A,East Asia,configured,1,2024Q3,1.03,1,0,0.866,18.6,assumption,15.0,1,train
+LT-01292,Busway,4000A,India,configured,3,2023Q4,0.955,0,0,0.836,12.0,assumption,14.5,1,train
+LT-01293,Chiller,500TR,India,custom,6,2023Q1,0.88,0,1,0.758,26.7,assumption,27.4,1,train
+LT-01294,GSU transformer,200MVA,East Asia,custom,6,2023Q4,0.955,0,0,0.932,167.0,BM-02,162.3,1,train
+LT-01295,Power transformer,100MVA,East Asia,configured,6,2024Q1,0.98,0,0,0.579,130.4,BM-01,135.0,1,train
+LT-01296,Pad-mount transformer,2500kVA,India,configured,3,2023Q3,0.93,0,0,0.94,44.4,BM-06,50.4,1,train
+LT-01297,GSU transformer,200MVA,India,custom,6,2025Q4,1.13,0,0,0.814,182.9,BM-02,197.1,1,train
+LT-01298,MV switchgear,38kV,East Asia,configured,3,2026Q2,1.13,0,0,0.974,96.4,BM-05,85.6,1,train
+LT-01299,Power transformer,100MVA,India,configured,8,2024Q3,1.03,0,0,0.708,117.0,BM-01,127.1,1,test
+LT-01300,Busway,4000A,Europe,configured,1,2024Q1,0.98,0,1,0.884,13.8,assumption,16.2,1,train
+LT-01301,MV switchgear,15kV,East Asia,standard,2,2024Q3,1.03,0,0,0.786,60.9,BM-04,61.8,1,train
+LT-01302,UPS,500kVA,Europe,configured,1,2023Q3,0.93,0,0,0.555,27.7,assumption,24.3,1,test
+LT-01303,LV switchboard,4000A,East Asia,standard,8,2025Q1,1.08,0,1,0.71,28.2,assumption,25.8,1,test
+LT-01304,GSU transformer,200MVA,India,configured,2,2024Q1,0.98,0,0,0.631,125.1,BM-02,151.6,1,test
+LT-01305,Pad-mount transformer,2500kVA,Europe,custom,4,2023Q4,0.955,0,0,0.958,68.2,BM-06,61.1,1,val
+LT-01306,UPS,500kVA,India,standard,1,2026Q3,1.09,0,0,0.678,24.2,assumption,19.9,1,train
+LT-01307,Busway,4000A,East Asia,standard,8,2025Q2,1.105,0,0,0.69,15.8,assumption,22.8,1,train
+LT-01308,Chiller,500TR,India,configured,2,2026Q2,1.1,0,1,0.74,28.5,assumption,29.9,1,train
+LT-01309,Power transformer,100MVA,India,configured,8,2024Q1,0.98,0,0,0.772,126.1,BM-01,138.0,1,train
+LT-01310,MV switchgear,38kV,North America,configured,1,2023Q2,0.905,0,0,0.573,90.7,BM-05,93.8,1,val
+LT-01311,Power transformer,100MVA,India,configured,6,2025Q1,1.08,0,0,0.97,125.2,BM-01,119.3,1,val
+LT-01312,MV switchgear,38kV,India,custom,2,2023Q4,0.955,0,0,0.543,88.9,BM-05,93.0,1,train
+LT-01313,HV circuit breaker,145kV,India,configured,8,2025Q4,1.13,0,0,0.913,130.7,BM-07,151.4,1,val
+LT-01314,Diesel generator,2MW,East Asia,standard,1,2025Q3,1.13,0,0,0.906,45.1,assumption,59.3,1,train
+LT-01315,MV switchgear,15kV,India,standard,6,2026Q2,1.13,1,0,0.572,66.4,BM-04,66.5,1,test
+LT-01316,Pad-mount transformer,2500kVA,East Asia,configured,1,2023Q2,0.905,0,0,0.686,41.1,BM-06,49.4,1,train
+LT-01317,Power transformer,100MVA,North America,configured,2,2023Q2,0.905,1,0,0.774,150.9,BM-01,145.3,1,train
+LT-01318,Power transformer,100MVA,North America,standard,3,2024Q1,0.98,0,1,0.878,109.9,BM-01,103.7,1,val
+LT-01319,UPS,500kVA,India,configured,2,2025Q1,1.08,0,0,0.592,21.6,assumption,27.7,1,train
+LT-01320,MV cable,15kV 500kcmil,India,configured,1,2026Q3,1.09,0,0,0.447,33.8,assumption,33.9,1,val
+LT-01321,Pad-mount transformer,2500kVA,East Asia,configured,6,2026Q2,1.1,1,0,0.771,63.4,BM-06,71.5,1,test
+LT-01322,Power transformer,100MVA,India,configured,6,2025Q1,1.08,0,0,0.939,135.3,BM-01,114.7,1,train
+LT-01323,LV switchboard,4000A,India,configured,1,2025Q2,1.105,0,0,0.956,27.6,assumption,31.2,1,train
+LT-01324,Power transformer,100MVA,India,configured,1,2023Q1,0.88,0,0,0.879,107.0,BM-01,95.3,1,train
+LT-01325,Chiller,500TR,East Asia,configured,2,2025Q3,1.13,1,0,0.637,33.7,assumption,43.6,1,val
+LT-01326,Pad-mount transformer,2500kVA,India,configured,2,2025Q4,1.12,0,0,0.846,54.6,BM-06,62.0,1,test
+LT-01327,Diesel generator,2MW,India,standard,1,2023Q4,0.955,0,0,0.693,44.6,assumption,39.6,1,test
+LT-01328,LV switchboard,4000A,Europe,configured,8,2024Q2,1.005,1,0,0.893,32.7,assumption,30.0,1,train
+LT-01329,HV circuit breaker,145kV,India,configured,2,2024Q2,1.005,0,0,0.894,109.9,BM-07,129.7,1,train
+LT-01330,Chiller,500TR,India,standard,2,2025Q1,1.08,0,0,0.711,28.4,assumption,36.3,1,train
+LT-01331,Power transformer,100MVA,India,configured,8,2023Q2,0.905,0,0,0.701,117.4,BM-01,99.0,1,train
+LT-01332,MV switchgear,38kV,East Asia,configured,1,2023Q3,0.93,0,0,0.668,75.9,BM-05,74.4,1,train
+LT-01333,MV switchgear,15kV,India,configured,2,2026Q3,1.13,0,1,0.655,57.7,BM-04,61.6,1,train
+LT-01334,MV cable,15kV 500kcmil,India,configured,1,2025Q2,1.105,0,0,0.851,29.1,assumption,31.8,1,train
+LT-01335,HV circuit breaker,145kV,East Asia,custom,1,2024Q1,0.98,0,0,0.686,153.1,BM-07,130.8,1,train
+LT-01336,MV switchgear,38kV,Europe,standard,2,2024Q2,1.005,0,0,0.958,82.2,BM-05,94.5,1,test
+LT-01337,HV circuit breaker,145kV,North America,configured,2,2025Q1,1.08,0,0,0.661,148.7,BM-07,128.9,1,train
+LT-01338,LV switchboard,4000A,Europe,custom,4,2024Q4,1.055,0,0,0.547,42.8,assumption,46.6,1,train
+LT-01339,HV circuit breaker,145kV,East Asia,standard,1,2024Q1,0.98,0,1,0.912,83.3,BM-07,97.3,1,train
+LT-01340,LV switchboard,4000A,India,standard,6,2025Q3,1.13,0,1,0.761,30.6,assumption,26.6,1,train
+LT-01341,MV switchgear,15kV,North America,standard,3,2025Q3,1.13,0,1,0.433,69.6,BM-04,69.2,1,test
+LT-01342,Pad-mount transformer,2500kVA,India,configured,2,2023Q3,0.93,1,0,0.608,47.1,BM-06,53.7,1,train
+LT-01343,Pad-mount transformer,2500kVA,India,configured,1,2024Q3,1.03,0,0,0.671,48.7,BM-06,53.1,1,test
+LT-01344,MV switchgear,15kV,East Asia,configured,1,2023Q2,0.905,0,0,0.935,51.3,BM-04,57.7,1,train
+LT-01345,UPS,500kVA,East Asia,configured,3,2024Q4,1.055,0,0,0.812,25.0,assumption,19.4,1,test
+LT-01346,Pad-mount transformer,2500kVA,North America,configured,8,2023Q4,0.955,0,0,0.798,50.5,BM-06,53.4,1,train
+LT-01347,Busway,4000A,East Asia,standard,6,2024Q1,0.98,0,0,0.842,13.5,assumption,16.7,1,train
+LT-01348,Diesel generator,2MW,Europe,standard,6,2023Q1,0.88,1,0,0.705,48.1,assumption,59.6,1,train
+LT-01349,Chiller,500TR,East Asia,custom,3,2024Q3,1.03,0,1,0.706,36.7,assumption,34.2,1,val
+LT-01350,UPS,500kVA,North America,standard,3,2024Q2,1.005,0,0,0.736,29.2,assumption,22.7,1,test
+LT-01351,Chiller,500TR,India,custom,1,2024Q1,0.98,0,0,0.739,28.8,assumption,36.8,1,train
+LT-01352,HV circuit breaker,145kV,North America,custom,8,2023Q3,0.93,0,0,0.852,151.4,BM-07,204.8,1,train
+LT-01353,LV switchboard,4000A,Europe,configured,8,2023Q2,0.905,0,0,0.809,29.2,assumption,30.1,1,test
+LT-01354,LV switchboard,4000A,East Asia,configured,2,2023Q3,0.93,0,0,0.644,29.7,assumption,27.4,1,val
+LT-01355,Diesel generator,2MW,Europe,configured,8,2024Q2,1.005,1,0,0.69,65.0,assumption,70.1,1,train
+LT-01356,Power transformer,100MVA,Europe,custom,1,2023Q3,0.93,0,0,0.811,133.3,BM-01,181.3,1,train
+LT-01357,Chiller,500TR,East Asia,standard,4,2023Q1,0.88,0,0,0.856,21.2,assumption,26.4,1,test
+LT-01358,HV circuit breaker,145kV,North America,standard,8,2023Q4,0.955,0,0,0.463,139.3,BM-07,136.4,1,test
+LT-01359,HV circuit breaker,145kV,India,configured,1,2023Q1,0.88,0,0,0.485,109.8,BM-07,110.1,1,test
+LT-01360,Diesel generator,2MW,East Asia,standard,2,2024Q3,1.03,0,0,0.692,41.2,assumption,44.6,1,train
+LT-01361,MV switchgear,15kV,East Asia,configured,1,2024Q2,1.005,0,1,0.644,59.6,BM-04,58.0,1,val
+LT-01362,MV switchgear,15kV,India,custom,1,2023Q1,0.88,0,0,0.702,58.6,BM-04,55.3,1,test
+LT-01363,Diesel generator,2MW,East Asia,configured,1,2026Q3,1.09,0,0,0.534,60.3,assumption,59.8,1,train
+LT-01364,MV switchgear,38kV,Europe,standard,2,2025Q3,1.13,0,0,0.666,102.1,BM-05,102.9,1,train
+LT-01365,MV cable,15kV 500kcmil,North America,configured,1,2026Q3,1.09,0,0,0.693,39.5,assumption,44.4,1,train
+LT-01366,MV switchgear,15kV,India,standard,3,2026Q1,1.13,0,0,0.843,51.4,BM-04,52.5,1,test
+LT-01367,MV switchgear,15kV,India,custom,1,2023Q3,0.93,0,1,0.722,59.2,BM-04,74.9,1,test
+LT-01368,MV cable,15kV 500kcmil,India,configured,8,2024Q1,0.98,1,0,0.513,28.0,assumption,30.4,1,train
+LT-01369,Power transformer,100MVA,North America,custom,1,2025Q2,1.105,0,0,0.498,186.5,BM-01,178.7,1,train
+LT-01370,UPS,500kVA,India,custom,3,2023Q3,0.93,0,0,0.809,21.4,assumption,22.4,1,test
+LT-01371,Chiller,500TR,India,standard,2,2023Q1,0.88,0,0,0.625,21.4,assumption,26.5,1,train
+LT-01372,UPS,500kVA,India,standard,4,2023Q2,0.905,0,0,0.765,17.6,assumption,22.9,1,test
+LT-01373,MV switchgear,15kV,India,configured,1,2025Q2,1.105,0,0,0.766,62.2,BM-04,58.1,1,val
+LT-01374,Chiller,500TR,India,configured,1,2024Q1,0.98,0,0,0.722,24.9,assumption,25.5,1,train
+LT-01375,GSU transformer,200MVA,Europe,configured,8,2023Q2,0.905,0,0,0.834,131.9,BM-02,192.5,1,train
+LT-01376,LV switchboard,4000A,East Asia,standard,2,2026Q3,1.09,0,0,0.94,27.0,assumption,29.0,1,train
+LT-01377,Busway,4000A,North America,custom,4,2025Q3,1.13,0,0,0.916,23.8,assumption,31.8,1,train
+LT-01378,Pad-mount transformer,2500kVA,Europe,custom,6,2024Q2,1.005,1,0,0.676,67.1,BM-06,76.7,1,train
+LT-01379,MV switchgear,15kV,Europe,standard,1,2026Q3,1.13,0,0,0.705,64.9,BM-04,82.3,1,train
+LT-01380,Power transformer,100MVA,East Asia,configured,2,2025Q1,1.08,0,0,0.807,118.7,BM-01,126.6,1,train
+LT-01381,HV circuit breaker,145kV,India,custom,2,2024Q2,1.005,0,0,0.752,126.4,BM-07,181.7,1,train
+LT-01382,MV switchgear,38kV,Europe,standard,2,2026Q1,1.13,1,1,0.801,89.9,BM-05,102.7,1,test
+LT-01383,GSU transformer,200MVA,India,configured,1,2024Q1,0.98,0,0,0.838,120.9,BM-02,130.9,1,train
+LT-01384,Power transformer,100MVA,East Asia,configured,2,2025Q1,1.08,1,0,0.848,140.6,BM-01,169.2,1,val
+LT-01385,Diesel generator,2MW,Europe,configured,2,2026Q1,1.11,1,0,0.723,61.9,assumption,69.3,1,train
+LT-01386,MV cable,15kV 500kcmil,North America,configured,6,2026Q2,1.1,0,0,0.797,39.5,assumption,44.1,1,train
+LT-01387,MV cable,15kV 500kcmil,East Asia,standard,1,2025Q3,1.13,0,0,0.952,28.2,assumption,24.6,1,train
+LT-01388,Pad-mount transformer,2500kVA,India,standard,1,2025Q2,1.105,0,1,0.668,43.1,BM-06,47.5,1,train
+LT-01389,Power transformer,100MVA,East Asia,standard,1,2026Q2,1.13,0,1,0.736,127.4,BM-01,127.9,1,test
+LT-01390,Pad-mount transformer,2500kVA,Europe,standard,8,2023Q4,0.955,0,0,0.909,43.8,BM-06,42.0,1,train
+LT-01391,Busway,4000A,India,standard,2,2023Q1,0.88,0,0,0.875,12.6,assumption,12.2,1,train
+LT-01392,Diesel generator,2MW,Europe,configured,1,2023Q3,0.93,1,0,0.619,51.0,assumption,48.5,1,train
+LT-01393,LV switchboard,4000A,India,configured,2,2026Q3,1.09,0,0,0.455,30.3,assumption,35.7,1,train
+LT-01394,MV switchgear,15kV,North America,configured,1,2025Q4,1.13,0,0,0.527,95.1,BM-04,93.6,1,val
+LT-01395,GSU transformer,200MVA,India,custom,3,2026Q2,1.13,0,0,0.962,176.7,BM-02,195.8,1,test
+LT-01396,Pad-mount transformer,2500kVA,East Asia,custom,1,2023Q2,0.905,1,0,0.808,49.6,BM-06,62.5,1,train
+LT-01397,Chiller,500TR,India,standard,2,2024Q3,1.03,0,1,0.723,22.7,assumption,21.9,1,val
+LT-01398,MV switchgear,38kV,East Asia,standard,3,2024Q2,1.005,1,0,0.562,84.2,BM-05,102.0,1,val
+LT-01399,GSU transformer,200MVA,India,custom,3,2023Q2,0.905,1,0,0.905,131.9,BM-02,135.5,1,train
+LT-01400,Chiller,500TR,Europe,standard,2,2024Q2,1.005,1,0,0.872,28.6,assumption,31.0,1,val
+LT-01401,Pad-mount transformer,2500kVA,Europe,standard,2,2023Q4,0.955,0,0,0.805,48.0,BM-06,54.6,1,test
+LT-01402,Chiller,500TR,North America,configured,8,2025Q1,1.08,0,1,0.35,39.8,assumption,38.8,1,train
+LT-01403,Pad-mount transformer,2500kVA,India,configured,1,2025Q2,1.105,0,0,0.57,51.4,BM-06,72.5,1,val
+LT-01404,MV switchgear,38kV,East Asia,configured,1,2026Q3,1.13,1,0,0.799,99.4,BM-05,118.5,1,train
+LT-01405,GSU transformer,200MVA,India,configured,2,2025Q2,1.105,0,0,0.843,145.8,BM-02,115.3,1,test
+LT-01406,UPS,500kVA,East Asia,standard,2,2024Q1,0.98,0,0,0.85,19.5,assumption,21.7,1,train
+LT-01407,Chiller,500TR,Europe,standard,2,2024Q4,1.055,0,0,0.713,29.9,assumption,34.8,1,train
+LT-01408,GSU transformer,200MVA,India,custom,1,2023Q4,0.955,0,1,0.708,152.4,BM-02,141.7,1,train
+LT-01409,MV cable,15kV 500kcmil,East Asia,configured,8,2026Q1,1.11,1,0,0.919,34.6,assumption,33.8,1,val
+LT-01410,MV cable,15kV 500kcmil,Europe,configured,1,2023Q1,0.88,1,0,0.802,31.2,assumption,29.0,1,train
+LT-01411,HV circuit breaker,145kV,North America,configured,1,2024Q4,1.055,0,1,0.738,137.2,BM-07,166.7,1,val
+LT-01412,Chiller,500TR,India,standard,1,2023Q4,0.955,1,0,0.784,25.2,assumption,21.1,1,train
+LT-01413,GSU transformer,200MVA,Europe,configured,4,2026Q2,1.13,0,0,0.855,172.7,BM-02,221.8,1,train
+LT-01414,Power transformer,100MVA,India,configured,4,2024Q4,1.055,0,0,0.576,123.1,BM-01,144.2,1,val
+LT-01415,GSU transformer,200MVA,East Asia,standard,1,2023Q4,0.955,1,0,0.687,120.5,BM-02,135.0,1,train
+LT-01416,MV switchgear,15kV,India,custom,2,2026Q1,1.13,0,0,0.761,82.5,BM-04,89.7,1,test
+LT-01417,Busway,4000A,East Asia,custom,2,2023Q4,0.955,0,0,0.823,18.0,assumption,17.1,1,train
+LT-01418,Diesel generator,2MW,India,configured,6,2024Q4,1.055,0,0,0.872,51.3,assumption,58.3,1,train
+LT-01419,MV cable,15kV 500kcmil,India,configured,3,2024Q1,0.98,0,0,0.927,26.9,assumption,31.6,1,train
+LT-01420,MV switchgear,38kV,Europe,configured,6,2025Q1,1.08,1,0,0.852,98.6,BM-05,99.2,1,train
+LT-01421,MV switchgear,15kV,Europe,standard,8,2023Q1,0.88,0,0,0.773,46.5,BM-04,75.0,1,train
+LT-01422,UPS,500kVA,Europe,standard,8,2024Q3,1.03,0,0,0.531,22.8,assumption,34.6,1,train
+LT-01423,Pad-mount transformer,2500kVA,India,standard,1,2026Q1,1.11,0,1,0.696,45.6,BM-06,40.6,1,train
+LT-01424,LV switchboard,4000A,India,configured,8,2026Q1,1.11,1,0,0.638,32.6,assumption,42.0,1,test
+LT-01425,MV cable,15kV 500kcmil,Europe,standard,1,2023Q2,0.905,0,1,0.853,22.0,assumption,33.0,1,test
+LT-01426,UPS,500kVA,Europe,custom,4,2025Q4,1.12,1,0,0.85,39.4,assumption,40.6,1,train
+LT-01427,Diesel generator,2MW,India,standard,4,2024Q1,0.98,0,1,0.866,35.5,assumption,47.5,1,val
+LT-01428,MV switchgear,38kV,India,configured,2,2026Q3,1.13,0,0,0.828,86.9,BM-05,82.3,1,train
+LT-01429,HV circuit breaker,145kV,India,configured,3,2025Q2,1.105,0,1,0.79,126.0,BM-07,125.8,1,train
+LT-01430,Power transformer,100MVA,Europe,custom,6,2025Q1,1.08,1,0,0.541,180.9,BM-01,209.1,1,test
+LT-01431,Diesel generator,2MW,India,custom,8,2025Q3,1.13,0,0,0.651,67.8,assumption,74.3,1,train
+LT-01432,MV cable,15kV 500kcmil,North America,configured,1,2023Q2,0.905,0,0,0.581,36.9,assumption,32.4,1,train
+LT-01433,Chiller,500TR,East Asia,custom,4,2024Q4,1.055,0,0,0.731,35.7,assumption,39.2,1,test
+LT-01434,MV switchgear,38kV,North America,configured,3,2025Q2,1.105,0,0,0.835,118.9,BM-05,113.6,1,train
+LT-01435,UPS,500kVA,India,custom,6,2025Q1,1.08,0,0,0.745,28.0,assumption,25.6,1,test
+LT-01436,HV circuit breaker,145kV,India,configured,2,2024Q2,1.005,0,0,0.927,126.4,BM-07,118.5,1,train
+LT-01437,LV switchboard,4000A,Europe,standard,1,2023Q3,0.93,0,0,0.752,24.5,assumption,26.7,1,val
+LT-01438,Diesel generator,2MW,India,custom,6,2025Q2,1.105,0,0,0.771,68.9,assumption,62.8,1,train
+LT-01439,MV cable,15kV 500kcmil,East Asia,configured,3,2026Q1,1.11,0,0,0.904,29.4,assumption,33.8,1,train
+LT-01440,Diesel generator,2MW,India,configured,2,2024Q1,0.98,0,0,0.605,45.8,assumption,51.3,1,train
+LT-01441,MV switchgear,38kV,India,custom,1,2024Q1,0.98,0,0,0.611,96.8,BM-05,114.0,1,train
+LT-01442,MV cable,15kV 500kcmil,Europe,custom,4,2023Q4,0.955,0,0,0.584,39.3,assumption,39.3,1,train
+LT-01443,HV circuit breaker,145kV,India,standard,4,2025Q1,1.08,0,0,0.719,98.3,BM-07,107.5,1,train
+LT-01444,Chiller,500TR,Europe,configured,2,2023Q3,0.93,0,0,0.603,30.2,assumption,40.9,1,test
+LT-01445,Pad-mount transformer,2500kVA,East Asia,custom,6,2024Q2,1.005,0,0,0.651,59.1,BM-06,65.1,1,train
+LT-01446,Busway,4000A,East Asia,configured,8,2024Q2,1.005,1,0,0.815,16.1,assumption,18.0,1,train
+LT-01447,LV switchboard,4000A,East Asia,custom,2,2023Q2,0.905,0,0,0.729,30.2,assumption,30.9,1,train
+LT-01448,HV circuit breaker,145kV,East Asia,standard,1,2025Q3,1.13,1,0,0.634,133.9,BM-07,140.6,1,val
+LT-01449,UPS,500kVA,India,configured,2,2024Q2,1.005,0,0,0.869,21.0,assumption,18.6,1,train
+LT-01450,MV switchgear,15kV,Europe,standard,3,2025Q2,1.105,0,0,0.739,71.5,BM-04,71.6,1,test
+LT-01451,MV cable,15kV 500kcmil,North America,standard,8,2024Q1,0.98,0,0,0.871,29.1,assumption,26.1,1,train
+LT-01452,MV switchgear,15kV,India,standard,2,2024Q1,0.98,0,1,0.948,46.1,BM-04,54.0,1,train
+LT-01453,LV switchboard,4000A,Europe,custom,8,2023Q1,0.88,1,0,0.913,36.9,assumption,46.3,1,val
+LT-01454,Power transformer,100MVA,East Asia,configured,2,2026Q3,1.13,1,1,0.738,151.6,BM-01,130.4,1,train
+LT-01455,LV switchboard,4000A,East Asia,custom,4,2025Q3,1.13,1,0,0.964,36.8,assumption,45.3,1,train
+LT-01456,Power transformer,100MVA,East Asia,configured,6,2026Q1,1.13,1,0,0.902,142.6,BM-01,178.4,1,train
+LT-01457,Power transformer,100MVA,India,standard,1,2024Q2,1.005,0,0,0.746,107.6,BM-01,137.9,1,train
+LT-01458,Busway,4000A,India,custom,4,2025Q4,1.12,0,0,0.888,18.7,assumption,19.5,1,test
+LT-01459,MV cable,15kV 500kcmil,East Asia,custom,2,2025Q4,1.12,0,1,0.852,36.6,assumption,40.8,1,train
+LT-01460,MV switchgear,38kV,India,standard,3,2024Q3,1.03,0,1,0.687,68.4,BM-05,69.4,1,train
+LT-01461,MV switchgear,15kV,India,standard,1,2025Q3,1.13,0,0,0.818,56.3,BM-04,74.7,1,test
+LT-01462,MV cable,15kV 500kcmil,India,configured,2,2025Q4,1.12,0,0,0.571,32.6,assumption,38.7,1,test
+LT-01463,UPS,500kVA,Europe,configured,2,2025Q4,1.12,0,1,0.582,30.9,assumption,29.3,1,train
+LT-01464,GSU transformer,200MVA,East Asia,configured,1,2024Q4,1.055,0,0,0.817,119.8,BM-02,153.8,1,train
+LT-01465,HV circuit breaker,145kV,East Asia,standard,3,2024Q3,1.03,0,0,0.671,118.3,BM-07,125.0,1,train
+LT-01466,MV switchgear,15kV,North America,standard,2,2025Q2,1.105,0,0,0.516,82.8,BM-04,86.0,1,train
+LT-01467,Busway,4000A,East Asia,standard,2,2025Q1,1.08,1,1,0.435,15.3,assumption,18.3,1,train
+LT-01468,Power transformer,100MVA,Europe,standard,6,2026Q3,1.13,0,0,0.772,142.6,BM-01,148.4,1,train
+LT-01469,MV cable,15kV 500kcmil,India,configured,3,2024Q4,1.055,0,0,0.576,33.3,assumption,27.8,1,test
+LT-01470,Chiller,500TR,India,configured,6,2023Q1,0.88,0,1,0.783,22.1,assumption,27.9,1,train
+LT-01471,Pad-mount transformer,2500kVA,India,configured,6,2025Q3,1.13,0,0,0.739,62.9,BM-06,62.0,1,test
+LT-01472,Power transformer,100MVA,East Asia,standard,8,2023Q3,0.93,1,0,0.87,124.0,BM-01,99.0,1,val
+LT-01473,Busway,4000A,East Asia,configured,1,2024Q1,0.98,0,0,0.567,16.8,assumption,18.7,1,train
+LT-01474,Pad-mount transformer,2500kVA,India,standard,1,2025Q3,1.13,0,1,0.431,44.8,BM-06,60.1,1,val
+LT-01475,HV circuit breaker,145kV,Europe,configured,1,2026Q3,1.13,0,1,0.475,140.4,BM-07,174.7,1,train
+LT-01476,Diesel generator,2MW,North America,configured,2,2024Q4,1.055,0,0,0.632,54.3,assumption,71.9,1,train
+LT-01477,Busway,4000A,Europe,configured,6,2023Q2,0.905,0,1,0.816,14.0,assumption,19.0,1,val
+LT-01478,Power transformer,100MVA,East Asia,configured,1,2024Q4,1.055,0,0,0.721,114.5,BM-01,123.0,1,train
+LT-01479,Power transformer,100MVA,India,custom,6,2026Q2,1.13,0,0,0.914,139.0,BM-01,190.0,1,train
+LT-01480,Chiller,500TR,India,configured,4,2025Q4,1.12,0,0,0.772,28.9,assumption,36.1,1,train
+LT-01481,GSU transformer,200MVA,India,custom,1,2025Q4,1.13,0,0,0.851,151.8,BM-02,174.7,1,train
+LT-01482,Busway,4000A,North America,standard,3,2023Q2,0.905,0,0,0.752,17.4,assumption,16.2,1,train
+LT-01483,MV switchgear,15kV,India,configured,6,2026Q3,1.13,0,0,0.933,57.6,BM-04,81.4,1,test
+LT-01484,HV circuit breaker,145kV,North America,configured,1,2023Q2,0.905,0,0,0.554,145.9,BM-07,133.6,1,val
+LT-01485,MV cable,15kV 500kcmil,India,standard,2,2024Q2,1.005,0,1,0.878,22.8,assumption,18.5,1,test
+LT-01486,MV cable,15kV 500kcmil,North America,standard,8,2025Q1,1.08,0,1,0.787,31.0,assumption,32.0,1,train
+LT-01487,UPS,500kVA,Europe,configured,1,2024Q2,1.005,0,0,0.927,26.1,assumption,27.6,1,train
+LT-01488,Busway,4000A,East Asia,configured,8,2024Q2,1.005,0,0,0.794,13.9,assumption,13.7,1,train
+LT-01489,Chiller,500TR,Europe,custom,8,2024Q1,0.98,1,1,0.572,38.9,assumption,44.6,1,train
+LT-01490,LV switchboard,4000A,East Asia,configured,3,2024Q4,1.055,1,0,0.735,34.1,assumption,34.4,1,train
+LT-01491,HV circuit breaker,145kV,India,standard,2,2024Q3,1.03,0,0,0.484,137.4,BM-07,129.2,1,train
+LT-01492,Power transformer,100MVA,East Asia,custom,1,2023Q3,0.93,1,1,0.746,127.3,BM-01,126.6,1,train
+LT-01493,Power transformer,100MVA,Europe,configured,6,2024Q4,1.055,0,0,0.568,171.2,BM-01,181.7,1,train
+LT-01494,HV circuit breaker,145kV,East Asia,custom,1,2026Q1,1.13,1,0,0.642,179.3,BM-07,231.3,1,train
+LT-01495,UPS,500kVA,Europe,custom,4,2023Q1,0.88,0,0,0.894,26.6,assumption,25.1,1,train
+LT-01496,MV switchgear,15kV,North America,standard,1,2025Q1,1.08,0,0,0.838,70.1,BM-04,70.9,1,test
+LT-01497,MV switchgear,15kV,East Asia,standard,4,2023Q2,0.905,0,0,0.821,57.0,BM-04,55.1,1,train
+LT-01498,LV switchboard,4000A,India,standard,1,2025Q3,1.13,0,0,0.99,25.6,assumption,28.1,1,train
+LT-01499,MV cable,15kV 500kcmil,India,configured,6,2023Q1,0.88,0,0,0.35,26.6,assumption,32.6,1,train
+LT-01500,Chiller,500TR,East Asia,standard,1,2025Q1,1.08,0,0,0.937,25.4,assumption,27.4,1,test

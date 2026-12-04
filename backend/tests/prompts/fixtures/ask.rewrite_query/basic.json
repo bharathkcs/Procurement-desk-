@@ -1,0 +1,5 @@
+{"version": "1.0",
+ "variables": {"question": "Where does the INR 18 lakh freight for Vendor B come from?"},
+ "sources": [],
+ "response": {"queries": ["Vendor B freight transportation to site charged separately", "Vendor B ex-works exclusions"], "vendor": "Vendor B", "item": null, "page": null},
+ "expect": {"vendor": "Vendor B"}}

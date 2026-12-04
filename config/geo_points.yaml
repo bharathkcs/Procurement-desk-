@@ -1,0 +1,17 @@
+# Coordinates approximate - verify before production (spec A6).
+points:
+  - {code: HORMUZ, name: Strait of Hormuz, kind: chokepoint, lat: 26.6, lon: 56.3, aliases: [Hormuz, Strait of Hormuz]}
+  - {code: BAB, name: Bab-el-Mandeb Strait, kind: chokepoint, lat: 12.6, lon: 43.3, aliases: [Bab-el-Mandeb, Bab el Mandeb, Bab-el-Mandeb Strait, Red Sea]}
+  - {code: SUEZ, name: Suez Canal, kind: chokepoint, lat: 30.6, lon: 32.3, aliases: [Suez, Suez Canal]}
+  - {code: MALACCA, name: Strait of Malacca, kind: chokepoint, lat: 2.5, lon: 101.0, aliases: [Malacca, Strait of Malacca]}
+  - {code: MAA, name: Chennai Port, kind: port, lat: 13.1, lon: 80.3, aliases: [Chennai Port, Chennai]}
+  - {code: NSA, name: Nhava Sheva (JNPT), kind: port, lat: 18.95, lon: 72.95, aliases: [Nhava Sheva, JNPT, Nhava Sheva (JNPT)]}
+  - {code: MUN, name: Mundra Port, kind: port, lat: 22.74, lon: 69.70, aliases: [Mundra, Mundra Port]}
+  - {code: SIN, name: Port of Singapore, kind: port, lat: 1.26, lon: 103.84, aliases: [Port of Singapore, Singapore]}
+  - {code: JEA, name: Jebel Ali, kind: port, lat: 25.01, lon: 55.06, aliases: [Jebel Ali]}
+  - {code: RTM, name: Port of Rotterdam, kind: port, lat: 51.95, lon: 4.14, aliases: [Rotterdam, Port of Rotterdam]}
+  - {code: SHA, name: Port of Shanghai, kind: port, lat: 31.2, lon: 121.5, aliases: [Shanghai, Port of Shanghai]}
+  - {code: BUS, name: Port of Busan, kind: port, lat: 35.1, lon: 129.0, aliases: [Busan, Port of Busan]}
+  - {code: HAM, name: Port of Hamburg, kind: port, lat: 53.54, lon: 9.98, aliases: [Hamburg, Port of Hamburg]}
+  - {code: PNQ, name: Pune, kind: city, lat: 18.52, lon: 73.86, aliases: [Pune]}
+  - {code: HOU, name: Houston, kind: city, lat: 29.76, lon: -95.37, aliases: [Houston]}

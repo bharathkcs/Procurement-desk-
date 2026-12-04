@@ -1,0 +1,33 @@
+{
+  "version": "1.0",
+  "variables": {
+    "packages": [
+      {
+        "code": "SWG-01",
+        "title": "MV switchgear"
+      },
+      {
+        "code": "CBL-02",
+        "title": "HV cable"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "E1",
+      "text": "Our offer for MV switchgear\nPlease find attached our quotation against package SWG-01 for the 15 kV switchgear.\nRegards, Beta Switchgear",
+      "file": "email"
+    }
+  ],
+  "response": {
+    "is_bid": true,
+    "package_ref": "SWG-01",
+    "vendor_name": "Beta Switchgear",
+    "confidence": 0.92,
+    "evidence_quote": "our quotation against package SWG-01"
+  },
+  "expect": {
+    "is_bid": true,
+    "package_ref": "SWG-01"
+  }
+}

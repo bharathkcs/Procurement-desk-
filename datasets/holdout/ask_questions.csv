@@ -1,0 +1,31 @@
+question,expected
+What is Vendor B's quoted price?,"3,90,00,000"
+What is Vendor A's total price?,"4,20,00,000"
+What is Vendor C's lump sum price?,"4,00,00,000"
+How much does Vendor B charge for transportation?,"18,00,000"
+What does Vendor B charge for testing and commissioning?,"12,00,000"
+What is Vendor A's delivery time?,64
+What is Vendor B's delivery time?,60
+What is Vendor C's delivery time?,62
+How long is Vendor A's offer valid?,90
+What is Vendor B's price validity?,60
+What warranty does Vendor B offer?,18 months
+What are Vendor A's payment terms?,30%
+What are Vendor C's payment terms?,100%
+Which vendor has a price variation clause?,Vendor C
+Which vendor is recommended?,Vendor C
+Is GST included in Vendor B's price?,GST
+What enclosure rating did Vendor C submit?,IP54
+What main bus current does the submittal state?,1250
+Does the enclosure protection comply?,COMPLIES
+What is the overall submittal verdict?,REVISE_AND_RESUBMIT
+What rated voltage does the spec require?,15 kV
+What is Vendor A's GSTIN?,33XXXXX0000X1Z0
+What is the chance that SWG-01 is late?,%
+What is the delivery range for SWG-01?,P90
+Is the Strait of Hormuz closed?,Hormuz
+What is Vendor E's price?,ABSTAIN
+What penalty clause did Vendor C accept?,ABSTAIN
+What is the serial number of the circuit breaker?,ABSTAIN
+What did the Bloomberg article say about Chennai Port?,ABSTAIN
+What insurance premium did Vendor A quote?,ABSTAIN

@@ -1,0 +1,25 @@
+# USD per 1 million tokens, per model (spec 11.6).
+#
+# FILL THESE FROM THE PROVIDER'S PRICING PAGE. DO NOT GUESS.
+# A value of null means "price not entered": the cost of that call is recorded as unknown
+# (cost_usd = 0 with cost_known = false in run_meta) and the Settings page shows a warning.
+# Local models (ollama/*) cost 0 by definition.
+#
+# Keys are LiteLLM model names exactly as used in LLM_MODEL_* / LOCAL_MODEL_* / LLM_FALLBACK_MODEL.
+
+models:
+  anthropic/claude-sonnet-5-5:
+    input: null
+    cached_input: null
+    output: null
+  anthropic/claude-haiku-5-5:
+    input: null
+    cached_input: null
+    output: null
+  anthropic/claude-opus-5-5:
+    input: null
+    cached_input: null
+    output: null
+
+# Any model whose name starts with one of these prefixes is free (runs on your own hardware).
+free_prefixes: ["ollama/", "ollama_chat/", "mock/"]

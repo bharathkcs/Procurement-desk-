@@ -1,0 +1,53 @@
+{
+  "version": "1.0",
+  "variables": {},
+  "sources": [
+    {
+      "id": "P1",
+      "text": "Section 26 13 00 - Medium-voltage switchgear (synthetic)\n1.1 Rated voltage: minimum 15 kV\n1.2 Short-circuit rating: minimum 31.5 kA for 3 s\n1.3 Enclosure: IP4X or better\n1.4 Type tests: IEC 62271-200 or approved equal, certificate required\n2.1 Freight to site in vendor scope\n2.2 Factory acceptance test, witnessed by purchaser\n2.3 Spares for two years of operation",
+      "file": "spec.pdf",
+      "page": 1
+    }
+  ],
+  "response": {
+    "requirements": [
+      {
+        "req_code": "1.1",
+        "text": "Rated voltage at least 15 kV",
+        "parameter": "Rated voltage",
+        "operator": "min",
+        "value": "15",
+        "unit": "kV",
+        "mandatory": true,
+        "source_id": "P1",
+        "quote": "1.1 Rated voltage: minimum 15 kV"
+      },
+      {
+        "req_code": "1.3",
+        "text": "Enclosure IP4X or better",
+        "parameter": "Enclosure",
+        "operator": "one_of_or_better",
+        "value": "IP4X",
+        "unit": null,
+        "mandatory": true,
+        "source_id": "P1",
+        "quote": "1.3 Enclosure: IP4X or better"
+      },
+      {
+        "req_code": "1.4",
+        "text": "Type tests to IEC 62271-200 or approved equal, with certificate",
+        "parameter": "Type-test certificate",
+        "operator": "equals_or_approved_equal",
+        "value": "IEC 62271-200",
+        "unit": null,
+        "mandatory": true,
+        "source_id": "P1",
+        "quote": "1.4 Type tests: IEC 62271-200 or approved equal, certificate required"
+      }
+    ]
+  },
+  "expect": {
+    "requirements[0].operator": "min",
+    "requirements[2].value": "IEC 62271-200"
+  }
+}

@@ -1,0 +1,170 @@
+# Procurement Desk (spec 6.3).
+#   make up                                     core: postgres(+pgvector), redis, minio, api, web, worker, beat, mcp
+#   docker compose --profile offline up -d      + ollama  (set LLM_MODE=local; pull models: make ollama-pull)
+#   docker compose --profile scan up -d         + clamav  (set CLAMAV_HOST=clamav)
+#   docker compose --profile observability up   + langfuse on :3001 (set LANGFUSE_ENABLED=true and keys)
+# Every value can be overridden from .env (copy .env.example). Secrets have no defaults here.
+x-env: &env
+  APP_ENV: ${APP_ENV:-development}
+  APP_BASE_URL: ${APP_BASE_URL:-http://localhost:3000}
+  PORTAL_BASE_URL: ${PORTAL_BASE_URL:-http://localhost:3000/b}
+  DATABASE_URL: postgresql+psycopg://pdesk:pdesk@postgres:5432/pdesk
+  REDIS_URL: redis://redis:6379/0
+  CELERY_BROKER_URL: redis://redis:6379/1
+  SESSION_SECRET: ${SESSION_SECRET:-change-me-64-random-chars}
+  TOKEN_ENCRYPTION_KEY: ${TOKEN_ENCRYPTION_KEY:-}
+  DEMO_MODE: ${DEMO_MODE:-true}
+  STORAGE_DIR: /srv/data/storage
+  OUTBOX_DIR: /srv/data/outbox
+  STORAGE_BACKEND: ${STORAGE_BACKEND:-minio}
+  S3_BUCKET: ${S3_BUCKET:-pdesk-docs}
+  S3_ENDPOINT_URL: ${S3_ENDPOINT_URL:-http://minio:9000}
+  S3_ACCESS_KEY: ${S3_ACCESS_KEY:-minioadmin}
+  S3_SECRET_KEY: ${S3_SECRET_KEY:-minioadmin}
+  # LLM (section 11). LLM_MODE=off runs rules only; cloud needs a provider key; local needs the offline profile.
+  LLM_MODE: ${LLM_MODE:-off}
+  ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+  OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+  GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+  AZURE_OPENAI_API_KEY: ${AZURE_OPENAI_API_KEY:-}
+  AZURE_OPENAI_ENDPOINT: ${AZURE_OPENAI_ENDPOINT:-}
+  LLM_MODEL_REASONING: ${LLM_MODEL_REASONING:-anthropic/claude-sonnet-5-5}
+  LLM_MODEL_EXTRACTION: ${LLM_MODEL_EXTRACTION:-anthropic/claude-sonnet-5-5}
+  LLM_MODEL_FAST: ${LLM_MODEL_FAST:-anthropic/claude-haiku-5-5}
+  LLM_MODEL_VISION: ${LLM_MODEL_VISION:-anthropic/claude-sonnet-5-5}
+  LLM_MODEL_JUDGE: ${LLM_MODEL_JUDGE:-anthropic/claude-haiku-5-5}
+  LLM_FALLBACK_MODEL: ${LLM_FALLBACK_MODEL:-}
+  OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://ollama:11434}
+  LOCAL_MODEL_REASONING: ${LOCAL_MODEL_REASONING:-ollama/qwen2.5:14b-instruct}
+  LOCAL_MODEL_EXTRACTION: ${LOCAL_MODEL_EXTRACTION:-ollama/qwen2.5:14b-instruct}
+  LOCAL_MODEL_FAST: ${LOCAL_MODEL_FAST:-ollama/llama3.1:8b-instruct}
+  LOCAL_MODEL_VISION: ${LOCAL_MODEL_VISION:-ollama/qwen2.5vl:7b}
+  EMBEDDING_PROVIDER: ${EMBEDDING_PROVIDER:-local}
+  EMBEDDING_AUTO_DOWNLOAD: ${EMBEDDING_AUTO_DOWNLOAD:-false}
+  HF_HOME: /srv/data/hf                     # embedding/reranker weights cache (volume)
+  LANGFUSE_ENABLED: ${LANGFUSE_ENABLED:-false}
+  LANGFUSE_HOST: ${LANGFUSE_HOST:-http://langfuse:3000}
+  LANGFUSE_PUBLIC_KEY: ${LANGFUSE_PUBLIC_KEY:-}
+  LANGFUSE_SECRET_KEY: ${LANGFUSE_SECRET_KEY:-}
+  ADMIN_URL_TOKEN: ${ADMIN_URL_TOKEN:-}
+  ADMIN_VIEW_TOKEN: ${ADMIN_VIEW_TOKEN:-}
+  ADMIN_IP_ALLOWLIST: ${ADMIN_IP_ALLOWLIST:-}
+  SMTP_HOST: ${SMTP_HOST:-}
+  SMTP_PORT: ${SMTP_PORT:-587}
+  SMTP_USER: ${SMTP_USER:-}
+  SMTP_PASSWORD: ${SMTP_PASSWORD:-}
+  SMTP_FROM: ${SMTP_FROM:-Procurement Desk <no-reply@example.com>}
+  TWILIO_ACCOUNT_SID: ${TWILIO_ACCOUNT_SID:-}
+  TWILIO_AUTH_TOKEN: ${TWILIO_AUTH_TOKEN:-}
+  TWILIO_FROM_NUMBER: ${TWILIO_FROM_NUMBER:-}
+  TWILIO_FROM_SMS: ${TWILIO_FROM_SMS:-}
+  TWILIO_FROM_WHATSAPP: ${TWILIO_FROM_WHATSAPP:-}
+  NEWSAPI_KEY: ${NEWSAPI_KEY:-}
+  GDELT_ENABLED: ${GDELT_ENABLED:-true}
+  WATCH_EXTRA_RSS_FEEDS: ${WATCH_EXTRA_RSS_FEEDS:-}
+  CLAMAV_HOST: ${CLAMAV_HOST:-}
+  CLAMAV_PORT: ${CLAMAV_PORT:-3310}
+  REGISTRY_MODE: ${REGISTRY_MODE:-mock}
+  SAM_GOV_API_KEY: ${SAM_GOV_API_KEY:-}
+  WHOIS_ENABLED: ${WHOIS_ENABLED:-false}
+  GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-${GMAIL_CLIENT_ID:-}}
+  GOOGLE_CLIENT_SECRET: ${GOOGLE_CLIENT_SECRET:-${GMAIL_CLIENT_SECRET:-}}
+  GOOGLE_REDIRECT_URI: ${GOOGLE_REDIRECT_URI:-${GMAIL_REDIRECT_URI:-}}
+  MS_TENANT_ID: ${MS_TENANT_ID:-}
+  MS_CLIENT_ID: ${MS_CLIENT_ID:-}
+  MS_CLIENT_SECRET: ${MS_CLIENT_SECRET:-}
+  MS_REDIRECT_URI: ${MS_REDIRECT_URI:-}
+  EMAIL_INTAKE_MODE: ${EMAIL_INTAKE_MODE:-off}
+  GEOIP_DB_PATH: ${GEOIP_DB_PATH:-/srv/data/geoip/GeoLite2-City.mmdb}
+  SCHEDULER: "off"              # Celery beat schedules the jobs
+x-app: &app
+  build: {context: ., dockerfile: backend/Dockerfile, args: {BASE_IMAGE: "${BASE_IMAGE:-python:3.12-slim}", SKIP_INSTALL: "${SKIP_INSTALL:-0}",
+                                                           WITH_EMBEDDINGS: "${WITH_EMBEDDINGS:-0}"}}
+  image: pdesk-app:latest
+  environment: *env
+  volumes: ["appdata:/srv/data"]
+  restart: unless-stopped
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    environment: {POSTGRES_USER: pdesk, POSTGRES_PASSWORD: pdesk, POSTGRES_DB: pdesk}
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    ports: ["5432:5432"]
+    healthcheck: {test: ["CMD-SHELL", "pg_isready -U pdesk -h 127.0.0.1"], interval: 5s, retries: 20}
+    restart: unless-stopped
+  redis:
+    image: redis:7
+    ports: ["6379:6379"]
+    healthcheck: {test: ["CMD", "redis-cli", "ping"], interval: 5s, retries: 20}
+    restart: unless-stopped
+  minio:
+    image: minio/minio
+    command: ["server", "/data", "--console-address", ":9001"]
+    environment: {MINIO_ROOT_USER: "${S3_ACCESS_KEY:-minioadmin}", MINIO_ROOT_PASSWORD: "${S3_SECRET_KEY:-minioadmin}"}
+    volumes: ["miniodata:/data"]
+    ports: ["9000:9000", "9001:9001"]
+    healthcheck: {test: ["CMD", "mc", "ready", "local"], interval: 5s, retries: 20}
+    restart: unless-stopped
+  minio-init:                     # creates the bucket once, then exits
+    image: minio/mc
+    depends_on: {minio: {condition: service_healthy}}
+    entrypoint: ["/bin/sh", "-c", "mc alias set local http://minio:9000 \"$${S3_ACCESS_KEY:-minioadmin}\" \"$${S3_SECRET_KEY:-minioadmin}\" && mc mb -p local/$${S3_BUCKET:-pdesk-docs}"]
+    environment: {S3_ACCESS_KEY: "${S3_ACCESS_KEY:-minioadmin}", S3_SECRET_KEY: "${S3_SECRET_KEY:-minioadmin}", S3_BUCKET: "${S3_BUCKET:-pdesk-docs}"}
+    restart: "no"
+  api:
+    <<: *app
+    ports: ["8000:8000"]
+    depends_on: {postgres: {condition: service_healthy}, redis: {condition: service_healthy}, minio-init: {condition: service_completed_successfully}}
+  web:                            # the Next.js app (static export) served on :3000; /api is proxied to the api service
+    <<: *app
+    command: ["python3", "-m", "uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "3000", "--proxy-headers"]
+    ports: ["3000:3000"]
+    healthcheck: {test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:3000/api/v1/healthz')"], interval: 15s, retries: 5}
+    depends_on: {api: {condition: service_healthy}}
+  worker:
+    <<: *app
+    command: ["python3", "-m", "celery", "-A", "app.worker", "worker", "-l", "info", "--concurrency", "2", "-Q", "agents,intake,watch,default,celery"]
+    healthcheck: {disable: true}
+    depends_on: {api: {condition: service_healthy}}
+  beat:
+    <<: *app
+    command: ["python3", "-m", "celery", "-A", "app.worker", "beat", "-l", "info", "-s", "/tmp/celerybeat-schedule"]
+    healthcheck: {disable: true}
+    depends_on: {api: {condition: service_healthy}}
+  mcp:
+    <<: *app
+    environment:
+      <<: *env
+      MCP_AUTH_TOKEN: ${MCP_AUTH_TOKEN:-change-me}          # APP_ENV=production refuses to start with this placeholder
+    command: ["python3", "-m", "app.mcp_server", "--http"]
+    ports: ["8765:8765"]
+    healthcheck: {disable: true}
+    depends_on: {api: {condition: service_healthy}}
+  ollama:
+    image: ollama/ollama
+    profiles: ["offline"]
+    volumes: ["ollama:/root/.ollama"]
+    ports: ["11434:11434"]
+    restart: unless-stopped
+  clamav:
+    image: clamav/clamav
+    profiles: ["scan"]
+    ports: ["3310:3310"]
+    restart: unless-stopped
+  langfuse-db:
+    image: postgres:16
+    profiles: ["observability"]
+    environment: {POSTGRES_USER: langfuse, POSTGRES_PASSWORD: langfuse, POSTGRES_DB: langfuse}
+    volumes: ["langfusedb:/var/lib/postgresql/data"]
+    healthcheck: {test: ["CMD-SHELL", "pg_isready -U langfuse -h 127.0.0.1"], interval: 5s, retries: 20}
+  langfuse:
+    image: langfuse/langfuse:2
+    profiles: ["observability"]
+    environment:
+      DATABASE_URL: postgresql://langfuse:langfuse@langfuse-db:5432/langfuse
+      NEXTAUTH_URL: http://localhost:3001
+      NEXTAUTH_SECRET: ${LANGFUSE_NEXTAUTH_SECRET:-}      # required by Langfuse: set in .env
+      SALT: ${LANGFUSE_SALT:-}                           # required by Langfuse: set in .env
+    ports: ["3001:3000"]
+    depends_on: {langfuse-db: {condition: service_healthy}}
+volumes: {pgdata: {}, appdata: {}, miniodata: {}, ollama: {}, langfusedb: {}}

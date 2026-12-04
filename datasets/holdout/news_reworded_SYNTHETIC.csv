@@ -1,0 +1,49 @@
+event_id,headline,summary,location,category,severity,should_alert
+RW-01,Navies announce Hormuz shut to merchant vessels pending talks,No tankers or box ships are being allowed through the Strait of Hormuz; officials give no date for reopening.,Strait of Hormuz,chokepoint_closure,10,1
+RW-02,Suez Canal Authority stops all transits after grounding blocks channel,Every northbound and southbound convoy is on hold; the authority could not say when traffic will move again.,Suez Canal,chokepoint_closure,10,1
+RW-03,Malacca Strait sealed off as maritime authorities declare emergency,Ships queueing on both ends; authorities say the waterway will stay shut until further notice.,Strait of Malacca,chokepoint_closure,10,1
+RW-04,Bab-el-Mandeb passage closed to commercial traffic indefinitely,Coalition statement says merchant shipping is barred from transiting the strait for now.,Bab-el-Mandeb Strait,chokepoint_closure,10,1
+RW-05,Drone hits bulk carrier in Bab-el-Mandeb; top carriers halt Red Sea sailings,Two of the largest container lines say they will divert around Africa after the strike on a vessel.,Bab-el-Mandeb Strait,armed_attack_shipping,9,1
+RW-06,Gunboats fire on tanker near Hormuz; war-risk insurers withdraw,Underwriters cancel cover for voyages through the strait after a tanker was shot at.,Strait of Hormuz,armed_attack_shipping,9,1
+RW-07,Container ship struck by missile off Suez approach; lines suspend routing,Several operators pause Suez bookings following an attack on a feeder vessel.,Suez Canal,armed_attack_shipping,9,1
+RW-08,Pirates seize cargo ship in Malacca Strait; shipping lines reroute,Boarding of a general cargo vessel prompts carriers to avoid the strait for the coming weeks.,Strait of Malacca,armed_attack_shipping,9,1
+RW-09,Chennai Port shuts berths after fire at container terminal,Port trust says no vessel will be worked for at least a week while the terminal is made safe.,Chennai Port,port_closure,8,1
+RW-10,Jebel Ali suspends all terminal operations after major explosion,Operator halts loading and discharge at every terminal; vessels told to wait at anchor.,Jebel Ali,port_closure,8,1
+RW-11,Port of Busan closes to shipping following chemical leak,Harbour authority orders all vessels out and stops cargo handling until the spill is contained.,Port of Busan,port_closure,8,1
+RW-12,Hamburg port operations halted after flood surge damages quays,No container handling at the port while quay walls are inspected; restart date unclear.,Port of Hamburg,port_closure,8,1
+RW-13,Severe cyclone crosses coast near Chennai with destructive winds,Storm made landfall overnight with gusts above 140 km/h; port and roads shut.,Chennai Port,cyclone_landfall,8,1
+RW-14,Typhoon slams into Shanghai; port evacuated,The typhoon came ashore at the port city; cranes were secured and terminals closed.,Port of Shanghai,cyclone_landfall,8,1
+RW-15,Cyclone strikes Mundra coast; terminals closed,Landfall near the port brought storm surge and very strong winds; operations stopped.,Mundra Port,cyclone_landfall,8,1
+RW-16,Powerful typhoon makes landfall at Busan,The storm hit the port directly; shipping suspended and berths cleared.,Port of Busan,cyclone_landfall,8,1
+RW-17,Blaze guts transformer factory in Pune; production stopped,A large fire destroyed the winding hall of a transformer maker; output halted for weeks.,Pune,factory_fire,8,1
+RW-18,Fire at Hamburg switchgear plant halts deliveries,The manufacturer says its assembly line was badly damaged and shipments are on hold.,Hamburg,factory_fire,8,1
+RW-19,Houston chiller plant destroyed in overnight fire,Firefighters fought the blaze for hours; the company has suspended all production.,Houston,factory_fire,8,1
+RW-20,Shanghai cable works hit by major fire; lines idle,A fire swept through the extrusion hall; the plant expects to be out of action for a month.,Shanghai,factory_fire,8,1
+RW-21,Some carriers trim Suez sailings amid security worries,A few lines are cutting frequency but most services continue to transit the canal.,Suez Canal,partial_disruption,7,0
+RW-22,Hormuz traffic slowed by extra naval inspections,Vessels face additional checks adding a day or two; transits continue.,Strait of Hormuz,partial_disruption,7,0
+RW-23,Malacca transits restricted to daylight after collision,Night passages suspended temporarily; ships still moving through in daytime.,Strait of Malacca,partial_disruption,7,0
+RW-24,Reduced convoys through Bab-el-Mandeb as escorts are reorganised,Fewer sailings this week while escort schedules change; traffic has not stopped.,Bab-el-Mandeb Strait,partial_disruption,7,0
+RW-25,Dock workers at Nhava Sheva give notice of walkout next week,Union says crane operators will stop work for 48 hours from Monday.,Nhava Sheva (JNPT),strike_announced,6,0
+RW-26,Rotterdam lashers plan 24-hour stoppage,Lashing crews announce a one-day strike; terminal expects some vessel delays.,Port of Rotterdam,strike_announced,6,0
+RW-27,Chennai port truckers call strike from Friday,Hauliers serving the port announce a strike over fuel prices starting this week.,Chennai Port,strike_announced,6,0
+RW-28,Jebel Ali crane crews vote for industrial action,Workers vote for a short strike; dates to be announced.,Jebel Ali,strike_announced,6,0
+RW-29,Met office issues high-wind alert for Rotterdam area,Strong gusts expected over the weekend; port may pause crane work for some hours.,Port of Rotterdam,weather_warning,6,0
+RW-30,Heavy rain warning for Chennai coast over next 48 hours,Forecasters expect intense rainfall; port operations may slow.,Chennai Port,weather_warning,6,0
+RW-31,Storm advisory for Busan waters this week,Authorities advise small craft to stay in port; large vessels may face short delays.,Port of Busan,weather_warning,6,0
+RW-32,Fog warning issued for Shanghai approaches,Visibility restrictions may hold pilot boardings for several hours.,Port of Shanghai,weather_warning,6,0
+RW-33,Vessels wait longer to berth at Singapore as yards fill up,Average waiting time has risen to about three days amid high volumes.,Port of Singapore,congestion,5,0
+RW-34,Backlog builds at Nhava Sheva container terminals,Ships queueing for berths; yard utilisation near capacity.,Nhava Sheva (JNPT),congestion,5,0
+RW-35,Rotterdam terminals report growing queues,Barge and vessel waiting times are up after a holiday peak.,Port of Rotterdam,congestion,5,0
+RW-36,Shanghai anchorage crowded as export rush peaks,Dozens of ships at anchor; berthing delays of a few days reported.,Port of Shanghai,congestion,5,0
+RW-37,New import documentation rule for electrical equipment from January,Importers must file an extra certificate; minor processing delays expected.,Houston,customs_change,4,0
+RW-38,Customs portal update changes HS classification steps,Brokers expect a short learning curve and small clearance delays.,Hamburg,customs_change,4,0
+RW-39,Tariff code revision announced for transformer imports,Authorities publish new codes; paperwork changes take effect next quarter.,Shanghai,customs_change,4,0
+RW-40,Pune customs office moves to online-only filings,Physical counter closes; filings now electronic with possible teething delays.,Pune,customs_change,4,0
+RW-41,Gate system slowdown delays truck pick-ups at Mundra for a few hours,IT issue at the gate caused short queues; resolved by evening.,Mundra Port,minor_delay,3,0
+RW-42,Pilot shortage causes brief berthing delays at Chennai,A handful of vessels waited a few extra hours for pilots.,Chennai Port,minor_delay,3,0
+RW-43,Singapore crane maintenance slows one terminal briefly,Scheduled maintenance led to minor delays for some vessels.,Port of Singapore,minor_delay,3,0
+RW-44,Short power outage pauses work at Busan terminal,Power restored within the hour; small knock-on delays.,Port of Busan,minor_delay,3,0
+RW-45,Hamburg port museum opens new maritime exhibition,A new gallery on the history of the harbour opens to visitors.,Port of Hamburg,irrelevant,1,0
+RW-46,Rotterdam hosts annual marathon along the waterfront,Thousands of runners take part in the city event.,Port of Rotterdam,irrelevant,1,0
+RW-47,Singapore port authority appoints new communications head,Leadership change announced in a press release.,Port of Singapore,irrelevant,1,0
+RW-48,Chennai food festival draws record crowds near the harbour,Visitors enjoy local cuisine at the weekend event.,Chennai Port,irrelevant,1,0

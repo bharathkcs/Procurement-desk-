@@ -1,0 +1,55 @@
+{
+  "version": "1.0",
+  "variables": {
+    "req_code": "1.4",
+    "parameter": "Type-test certificate",
+    "requirement": "IEC 62271-200 or approved equal, certificate required"
+  },
+  "sources": [
+    {
+      "id": "L1",
+      "text": "Rated voltage: 12 kV",
+      "file": "submittal.pdf",
+      "page": 1,
+      "lines": "1"
+    },
+    {
+      "id": "L2",
+      "text": "Short-circuit rating: 31.5 kA 3 s",
+      "file": "submittal.pdf",
+      "page": 1,
+      "lines": "2"
+    },
+    {
+      "id": "L3",
+      "text": "Rated current: 1250 A",
+      "file": "submittal.pdf",
+      "page": 1,
+      "lines": "3"
+    },
+    {
+      "id": "L4",
+      "text": "Enclosure: IP54",
+      "file": "submittal.pdf",
+      "page": 1,
+      "lines": "4"
+    },
+    {
+      "id": "L5",
+      "text": "Type test certificate: to follow",
+      "file": "submittal.pdf",
+      "page": 1,
+      "lines": "5"
+    }
+  ],
+  "response": {
+    "found": false,
+    "value": null,
+    "unit": null,
+    "quote": "Type test certificate: to follow",
+    "source_id": "L5"
+  },
+  "expect": {
+    "found": false
+  }
+}

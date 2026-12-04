@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex">
+<title>Console</title><link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="nav"><div class="brand"><span class="logo">◧</span>Console</div><nav id="anav"></nav><p class="small muted" id="who" style="margin:16px 8px"></p></aside>
+  <main><section id="v" style="padding-top:18px"></section></main>
+</div>
+<div class="toast" id="toast" hidden></div>
+<script>
+"use strict";
+const $ = (s) => document.querySelector(s);
+const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+document.documentElement.dataset.theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+history.replaceState(null, "", location.pathname.replace(/[^/]+$/, "***"));        // keep the token out of history and screenshots
+let ME = {};
+async function api(p, o = {}) {
+  o.credentials = "same-origin"; o.headers = o.headers || {};
+  if (o.body && typeof o.body !== "string") { o.headers["Content-Type"] = "application/json"; o.body = JSON.stringify(o.body); }
+  const r = await fetch("/api/v1/admin" + p, o); const ct = r.headers.get("content-type") || "";
+  const d = ct.includes("json") ? await r.json() : await r.text();
+  if (!r.ok) throw new Error(d.detail ? (typeof d.detail === "string" ? d.detail : JSON.stringify(d.detail)) : d.title || r.statusText);
+  return d;
+}
+function toast(m) { const t = $("#toast"); t.textContent = m; t.hidden = false; setTimeout(() => (t.hidden = true), 3500); }
+const PAGES = { overview: "Overview", agents: "Agents", features: "Features", settings: "Rules and settings", content: "Content (languages)", templates: "Templates", announcements: "Announcements", places: "Places and routes", models: "ML models", users: "Users", projects: "Projects and data", analytics: "Usage analytics", people: "People and live now", audit: "Activity and audit", health: "System health", maintenance: "Maintenance" };
+$("#anav").innerHTML = Object.entries(PAGES).map(([k, v]) => `<a href="#${k}">${v}</a>`).join("");
+window.onhashchange = show;
+async function start() {
+  ME = await api("/whoami");
+  if (!ME.name) {
+    $("#v").innerHTML = `<form class="card welcome" id="nm"><h1>Your name</h1><p class="muted">Recorded on every change you make.</p><input name="n" required minlength="2"><button style="margin-top:10px">Continue</button></form>`;
+    $("#nm").onsubmit = async (e) => { e.preventDefault(); ME = await api("/session/name", { method: "POST", body: { name: new FormData(e.target).get("n") } }); show(); };
+    return;
+  }
+  show();
+}
+const ro = () => ME.read_only;
+async function setKey(key, value) {
+  try {
+    const pv = await api(`/config/${encodeURIComponent(key)}/preview`, { method: "POST", body: { value } });
+    const reason = prompt(`${pv.impact}\n\nReason for this change (optional):`); if (reason === null) return false;
+    const r = await api(`/config/${encodeURIComponent(key)}`, { method: "PUT", body: { value, reason } }); toast(r.message); return true;
+  } catch (e) { toast(e.message); return false; }
+}
+async function show() {
+  const page = location.hash.slice(1) || "overview";
+  $("#who").textContent = `${ME.name || ""}${ro() ? " · read-only" : ""}`;
+  document.querySelectorAll("#anav a").forEach((a) => a.classList.toggle("active", a.getAttribute("href") === "#" + page));
+  try { await ({ overview, agents, features, settings, content, templates, announcements, places, models, users, projects, analytics, people, audit, health, maintenance }[page] || overview)(); }
+  catch (e) { $("#v").innerHTML = `<div class="card badbox">${esc(e.message)}</div>`; }
+}
+async function overview() {
+  const o = await api("/overview");
+  $("#v").innerHTML = `<h1>Overview</h1><div class="grid g3">${[["Active users today", o.active_users_today], ["Users", o.users], ["Projects", o.projects], ["Runs today", o.runs_today], ["Failed runs", o.failed_runs_today], ["Open alerts", o.open_alerts], ["Ask-why questions", o.ask_questions], ["Pending decisions", o.pending_decisions], ["LLM cost (USD)", o.llm_cost_usd]].map(([k, v]) => `<div class="card"><div class="muted small">${k}</div><div class="kpi">${v}</div></div>`).join("")}</div>
+    <div class="card"><h2>Last changes</h2>${auditTable(o.recent_changes)}</div>`;
+}
+async function agents() {
+  const a = await api("/agents");
+  $("#v").innerHTML = `<h1>Agents</h1>${a.map((x) => `<div class="card"><div class="row space"><b>${x.code} ${esc(x.name)}</b><select data-mode="${x.code}" style="width:auto" ${ro() ? "disabled" : ""}>${["enabled", "paused", "manual", "disabled"].map((m) => `<option ${x.mode === m ? "selected" : ""}>${m}</option>`).join("")}</select></div>
+    ${Object.entries(x.settings).map(([k, v]) => `<label>${esc(k)}<div class="row"><input data-key="${k}" value="${esc(v)}" style="width:160px" ${ro() ? "disabled" : ""}><button class="ghost" data-save="${k}" ${ro() ? "disabled" : ""}>Save</button></div></label>`).join("")}</div>`).join("")}`;
+  document.querySelectorAll("[data-mode]").forEach((s) => (s.onchange = async () => { if (!(await setKey(`agents.${s.dataset.mode}.mode`, s.value))) agents(); }));
+  bindSaves();
+}
+function bindSaves() { document.querySelectorAll("[data-save]").forEach((b) => (b.onclick = async () => { const inp = document.querySelector(`[data-key="${b.dataset.save}"]`); let v = inp.value; try { v = JSON.parse(v); } catch (_) {} await setKey(b.dataset.save, v); })); }
+async function features() {
+  const f = await api("/features");
+  $("#v").innerHTML = `<h1>Features</h1><div class="card">${Object.entries(f).map(([k, v]) => `<label class="row" style="color:var(--ink)"><input type="checkbox" data-f="${k}" ${v ? "checked" : ""} ${ro() ? "disabled" : ""} style="width:auto"> ${esc(k.replace(/_/g, " "))}</label>`).join("")}</div>`;
+  document.querySelectorAll("[data-f]").forEach((c) => (c.onchange = async () => { if (!(await setKey(`features.${c.dataset.f}`, c.checked))) features(); }));
+}
+async function settings() {
+  const [reg, cfg] = await Promise.all([api("/config/registry"), api("/config")]);
+  const cats = [...new Set(reg.filter((r) => !r.key.startsWith("agents.") && !r.key.startsWith("features.")).map((r) => r.category))];
+  $("#v").innerHTML = `<h1>Rules and settings</h1>${cats.map((c) => `<div class="card"><h2>${esc(c)}</h2>${reg.filter((r) => r.category === c && !r.key.startsWith("agents.") && !r.key.startsWith("features.")).map((r) => `<label>${esc(r.description)} <span class="mono">${esc(r.key)}</span>${r.min != null ? ` <span class="small">(${r.min}–${r.max})</span>` : ""}${r.locked ? " · locked by environment" : ""}
+    <div class="row">${r.type === "text" || r.type === "list" ? `<textarea data-key="${r.key}" rows="${r.type === "list" ? 6 : 3}" ${ro() || r.locked ? "disabled" : ""}>${esc(r.type === "list" ? JSON.stringify(cfg[r.key], null, 1) : cfg[r.key])}</textarea>` : r.type === "enum" ? `<select data-key="${r.key}" style="width:auto" ${ro() || r.locked ? "disabled" : ""}>${r.options.map((o) => `<option ${cfg[r.key] === o ? "selected" : ""}>${o}</option>`).join("")}</select>` : r.type === "bool" ? `<select data-key="${r.key}" style="width:auto" ${ro() ? "disabled" : ""}><option ${cfg[r.key] ? "selected" : ""}>true</option><option ${!cfg[r.key] ? "selected" : ""}>false</option></select>` : `<input data-key="${r.key}" value="${esc(cfg[r.key])}" ${ro() || r.locked ? "disabled" : ""}>`}
+    <button class="ghost" data-save="${r.key}" data-type="${r.type}" ${ro() || r.locked ? "disabled" : ""}>Save</button></div></label>`).join("")}</div>`).join("")}`;
+  document.querySelectorAll("[data-save]").forEach((b) => (b.onclick = async () => { const el = document.querySelector(`[data-key="${b.dataset.save}"]`); let v = el.value; if (["int", "float", "bool", "list"].includes(b.dataset.type)) { try { v = JSON.parse(v); } catch (_) { return toast("Not a valid value."); } } await setKey(b.dataset.save, v); }));
+}
+async function models() {
+  const m = await api("/ml-models");
+  $("#v").innerHTML = `<h1>ML models</h1>${m.map((c) => `<div class="card"><div class="row space"><b>${esc(c.name)}@${esc(c.version)}</b><span>${c.passed_gate ? '<span class="chip ok">gate passed</span>' : '<span class="chip bad">gate failed</span>'} <span class="chip ${c.active ? "ok" : ""}">${c.active ? "active" : "inactive"}</span></span></div>
+    <p class="small mono">${esc(JSON.stringify(c.metrics))}</p><p class="small muted">${esc(c.limitations)}</p>
+    <div class="row"><button class="ghost" data-act="${c.name}" data-v="${!c.active}" ${ro() ? "disabled" : ""}>${c.active ? "Deactivate" : "Activate"}</button><button class="ghost" data-rt="${c.name}" ${ro() ? "disabled" : ""}>Retrain</button></div></div>`).join("")}`;
+  document.querySelectorAll("[data-act]").forEach((b) => (b.onclick = async () => { try { await api(`/ml-models/${b.dataset.act}`, { method: "PATCH", body: { active: b.dataset.v === "true" } }); models(); } catch (e) { toast(e.message); } }));
+  document.querySelectorAll("[data-rt]").forEach((b) => (b.onclick = async () => { b.disabled = true; try { await api(`/ml-models/${b.dataset.rt}/retrain`, { method: "POST" }); models(); } catch (e) { toast(e.message); } }));
+}
+async function users() {
+  const u = await api("/users");
+  $("#v").innerHTML = `<h1>Users</h1><div class="card"><table><tr><th>Name</th><th>Email</th><th>Status</th><th>Last seen</th><th></th></tr>${u.map((x) => `<tr><td>${esc(x.name)}</td><td>${esc(x.email)}</td><td>${esc(x.status)}</td><td class="small">${esc(x.last_seen_at)}</td><td>${ro() ? "" : x.status === "blocked" ? `<button class="ghost" data-ub="${x.id}">Unblock</button>` : x.status === "active" ? `<button class="ghost" data-b="${x.id}">Block</button> <button class="ghost" data-so="${x.id}">Sign out</button>` : ""}</td></tr>`).join("")}</table></div>`;
+  document.querySelectorAll("[data-b]").forEach((b) => (b.onclick = async () => { const reason = prompt("Reason for blocking:"); if (reason === null) return; await api(`/users/${b.dataset.b}/block`, { method: "POST", body: { reason } }); users(); }));
+  document.querySelectorAll("[data-ub]").forEach((b) => (b.onclick = async () => { await api(`/users/${b.dataset.ub}/unblock`, { method: "POST" }); users(); }));
+  document.querySelectorAll("[data-so]").forEach((b) => (b.onclick = async () => { await api(`/users/${b.dataset.so}/signout`, { method: "POST" }); toast("Signed out."); }));
+}
+async function projects() {
+  const p = await api("/projects");
+  $("#v").innerHTML = `<h1>Projects and data</h1><div class="card"><table><tr><th>Project</th><th>Owner</th><th>Status</th><th></th></tr>${p.map((x) => `<tr><td>${esc(x.name)}</td><td>${esc(x.owner)}</td><td>${x.archived ? "archived" : "active"}</td><td>${ro() ? "" : `<button class="ghost" data-ar="${x.id}" data-a="${x.archived ? "restore" : "archive"}">${x.archived ? "Restore" : "Archive"}</button>`}</td></tr>`).join("")}</table></div>`;
+  document.querySelectorAll("[data-ar]").forEach((b) => (b.onclick = async () => { await api(`/projects/${b.dataset.ar}/${b.dataset.a}`, { method: "POST" }); projects(); }));
+}
+const kv = (o) => `<table>${Object.entries(o).map(([k, v]) => `<tr><td>${esc(k)}</td><td class="num">${v}</td></tr>`).join("")}</table>`;
+async function analytics() {
+  const a = await api("/analytics/summary");
+  $("#v").innerHTML = `<div class="row space"><h1>Usage analytics</h1><a class="btn ghost" href="/api/v1/admin/analytics/export">Export CSV</a></div><p class="small muted">${esc(a.geoip)}</p>
+    <div class="grid g3"><div class="card"><div class="muted small">Requests (30 days)</div><div class="kpi">${a.events}</div></div><div class="card"><div class="muted small">People</div><div class="kpi">${a.users}</div></div><div class="card"><div class="muted small">Live now</div><div class="kpi">${a.live_now}</div></div></div>
+    <div class="grid g3"><div class="card"><h2>Operating system</h2>${kv(a.by_os)}</div><div class="card"><h2>Device</h2>${kv(a.by_device)}</div><div class="card"><h2>Browser</h2>${kv(a.by_browser)}</div>
+    <div class="card"><h2>Country</h2>${kv(a.by_country)}</div><div class="card"><h2>Who</h2>${kv(a.by_actor)}</div><div class="card"><h2>Events</h2>${kv(a.by_event)}</div></div>`;
+}
+function auditTable(rows) { return `<table><tr><th>When</th><th>Who</th><th>Change</th><th>Before</th><th>After</th><th></th></tr>${rows.map((r) => `<tr><td class="small">${esc(r.at)}</td><td class="small">${esc(r.actor)}</td><td class="mono">${esc(r.action)} ${esc(r.target)}</td><td class="small mono">${esc(JSON.stringify(r.before))}</td><td class="small mono">${esc(JSON.stringify(r.after))}</td><td>${r.action === "config.set" && !r.reverted_by && !ro() ? `<button class="ghost" data-rv="${r.id}">Revert</button>` : r.reverted_by ? "reverted" : ""}</td></tr>`).join("")}</table>`; }
+async function audit() {
+  const [a, acc] = await Promise.all([api("/audit"), api("/access-log")]);
+  $("#v").innerHTML = `<h1>Activity and audit</h1><div class="card">${auditTable(a)}</div><div class="card"><h2>Console access log</h2><table>${acc.map((x) => `<tr><td class="small">${esc(x.at)}</td><td class="mono">${esc(x.path)}</td><td>${esc(x.outcome)}</td><td class="small">${esc(x.ip)} · ${esc(x.os)} · ${esc(x.browser)}</td></tr>`).join("")}</table></div>`;
+  document.querySelectorAll("[data-rv]").forEach((b) => (b.onclick = async () => { if (!confirm("Revert this change?")) return; await api(`/audit/${b.dataset.rv}/revert`, { method: "POST" }); toast("Reverted. Live in a few seconds."); audit(); }));
+}
+async function health() {
+  const h = await api("/health");
+  $("#v").innerHTML = `<h1>System health</h1><div class="grid g3">${[["Database", h.database], ["Storage", h.storage], ["Requests (1 h)", h.requests_last_hour], ["Error rate", h.error_rate], ["p95 latency (ms)", h.p95_latency_ms ?? "—"], ["Failed runs", h.failed_runs.length]].map(([k, v]) => `<div class="card"><div class="muted small">${k}</div><div class="kpi">${esc(v)}</div></div>`).join("")}</div>
+    <div class="card"><h2>Recent conductor steps</h2><pre class="mono small" style="white-space:pre-wrap">${esc(h.recent_conductor_steps.map((s) => `${s.at} ${s.event} ${s.action}: ${s.outcome}`).join("\n"))}</pre></div>`;
+}
+async function maintenance() {
+  $("#v").innerHTML = `<h1>Maintenance</h1><div class="card"><div class="row"><button id="mon" ${ro() ? "disabled" : ""}>Maintenance mode on</button><button class="ghost" id="moff" ${ro() ? "disabled" : ""}>Off</button><button class="ghost" id="flush" ${ro() ? "disabled" : ""}>Flush caches</button><a class="btn ghost" href="/api/v1/admin/config/export" download="config.json">Export configuration</a></div></div>
+    <div class="card"><h2>Rotate admin URL</h2><p class="small">Issues a new console address, shows it once, and ends every admin session. The old address stops working.</p><button class="danger" id="rot" ${ro() ? "disabled" : ""}>Rotate admin URL</button><p id="newurl" class="mono"></p></div>`;
+  $("#mon").onclick = () => setKey("maintenance.on", true); $("#moff").onclick = () => setKey("maintenance.on", false);
+  $("#flush").onclick = async () => { await api("/cache/flush", { method: "POST" }); toast("Caches flushed."); };
+  $("#rot").onclick = async () => { if (!confirm("Rotate now? You will be signed out of the console.")) return; const r = await api("/rotate-url", { method: "POST" }); $("#newurl").textContent = location.origin + r.new_url; };
+}
+async function content() {
+  const lang = sessionStorage.getItem("cl") || "ta", rows = await api(`/content/strings?lang=${lang}`);
+  $("#v").innerHTML = `<div class="row space"><h1>Content</h1><select id="cl" style="width:auto">${["ta", "hi", "en"].map((l) => `<option ${l === lang ? "selected" : ""}>${l}</option>`).join("")}</select></div>
+    <p class="small muted">Built-in text per language; an override replaces it everywhere within seconds. Clear an override to reset.</p>
+    <div class="card"><table><tr><th>English</th><th>Built-in</th><th>Override</th><th></th></tr>${rows.map((r, i) => `<tr><td class="small">${esc(r.english)}</td><td class="small">${esc(r.default)}</td><td><input data-i="${i}" value="${esc(r.override ?? "")}" ${ro() ? "disabled" : ""}></td><td><button class="ghost" data-s="${i}" ${ro() ? "disabled" : ""}>Save</button></td></tr>`).join("")}</table></div>`;
+  $("#cl").onchange = (e) => { sessionStorage.setItem("cl", e.target.value); content(); };
+  document.querySelectorAll("[data-s]").forEach((b) => (b.onclick = async () => { const v = document.querySelector(`[data-i="${b.dataset.s}"]`).value; await api("/content/strings", { method: "PUT", body: { key: rows[+b.dataset.s].key, lang, text: v || null } }); toast("Live in a few seconds."); }));
+}
+async function templates() {
+  const ts = await api("/templates");
+  $("#v").innerHTML = `<h1>Templates</h1>${ts.map((x) => `<div class="card"><h2>${esc(x.name)}</h2><p class="small muted">Variables: ${x.variables.map((v) => `{${v}}`).join(" ")}</p>
+    ${x.subject != null ? `<label>Subject<input data-sub="${x.name}" value="${esc(x.subject)}" ${ro() ? "disabled" : ""}></label>` : ""}<label>Body<textarea data-body="${x.name}" rows="5" ${ro() ? "disabled" : ""}>${esc(x.body)}</textarea></label>
+    <div class="row"><button class="ghost" data-prev="${x.name}">Preview</button><input data-to="${x.name}" placeholder="Test to email or phone" style="width:240px"><button class="ghost" data-test="${x.name}" ${ro() ? "disabled" : ""}>Send test</button><button data-save="${x.name}" ${ro() ? "disabled" : ""}>Save</button></div><pre class="small" data-out="${x.name}" style="white-space:pre-wrap"></pre></div>`).join("")}`;
+  const vals = (n) => ({ subject: document.querySelector(`[data-sub="${n}"]`)?.value ?? null, body: document.querySelector(`[data-body="${n}"]`).value });
+  document.querySelectorAll("[data-prev]").forEach((b) => (b.onclick = async () => { const n = b.dataset.prev; try { const p = await api(`/templates/${n}/preview`, { method: "POST", body: vals(n) }); document.querySelector(`[data-out="${n}"]`).textContent = `${p.subject}\n\n${p.body}`; } catch (e) { toast(e.message); } }));
+  document.querySelectorAll("[data-test]").forEach((b) => (b.onclick = async () => { const n = b.dataset.test; try { await api(`/templates/${n}/test`, { method: "POST", body: { to: document.querySelector(`[data-to="${n}"]`).value } }); toast("Test sent."); } catch (e) { toast(e.message); } }));
+  document.querySelectorAll("[data-save]").forEach((b) => (b.onclick = async () => { const n = b.dataset.save, v = vals(n); if (v.subject != null && !(await setKey(`templates.${n}.subject`, v.subject))) return; await setKey(`templates.${n}.body`, v.body); }));
+}
+async function announcements() {
+  const a = await api("/announcements");
+  $("#v").innerHTML = `<h1>Announcements</h1><div class="card"><table><tr><th>Text</th><th>Tone</th><th>Window</th><th>Active</th><th></th></tr>${a.map((x) => `<tr><td>${esc(x.text)}</td><td>${esc(x.tone)}</td><td class="small">${esc(x.starts_at || "now")} → ${esc(x.ends_at || "until removed")}</td><td>${x.active}</td><td>${ro() ? "" : `<button class="ghost" data-del="${x.id}">Remove</button>`}</td></tr>`).join("")}</table></div>
+    ${ro() ? "" : `<form class="card" id="na"><h2>New announcement</h2><label>Text<input name="text" required></label><div class="grid g3"><label>Tone<select name="tone"><option>info</option><option>warning</option><option>critical</option></select></label><label>Starts<input type="datetime-local" name="starts_at"></label><label>Ends<input type="datetime-local" name="ends_at"></label></div><button>Publish</button></form>`}`;
+  document.querySelectorAll("[data-del]").forEach((b) => (b.onclick = async () => { await api(`/announcements/${b.dataset.del}`, { method: "DELETE" }); announcements(); }));
+  $("#na") && ($("#na").onsubmit = async (e) => { e.preventDefault(); const f = Object.fromEntries(new FormData(e.target)); ["starts_at", "ends_at"].forEach((k) => (f[k] = f[k] ? new Date(f[k]).toISOString() : null)); try { await api("/announcements", { method: "POST", body: f }); announcements(); } catch (er) { toast(er.message); } });
+}
+async function places() {
+  const p = await api("/places");
+  $("#v").innerHTML = `<h1>Places and routes</h1><p class="small muted">Ports, chokepoints, cities and sea lanes used by Global Watch and delivery risk. Saved values replace the built-in lists; Global Watch rebuilds its watch list on the next poll.</p>
+    ${["geo_points", "lanes"].map((k) => `<div class="card"><h2>${k === "lanes" ? "Sea lanes" : "Places"}</h2><textarea id="pl-${k}" rows="14" class="mono" ${ro() ? "disabled" : ""}>${esc(JSON.stringify(p[k], null, 1))}</textarea><button data-pl="${k}" ${ro() ? "disabled" : ""}>Save</button></div>`).join("")}`;
+  document.querySelectorAll("[data-pl]").forEach((b) => (b.onclick = async () => { let v; try { v = JSON.parse($(`#pl-${b.dataset.pl}`).value); } catch (_) { return toast("Not valid JSON."); } await setKey(`places.${b.dataset.pl}`, v); }));
+}
+async function people() {
+  const [live, ppl] = await Promise.all([api("/analytics/live"), api("/analytics/people")]);
+  $("#v").innerHTML = `<h1>People and live now</h1><div class="card"><h2>Live now (last 5 minutes)</h2><table><tr><th>Who</th><th>Page</th><th>City</th><th>Device</th><th>Browser</th></tr>${live.map((x) => `<tr><td>${esc(x.user)}</td><td class="mono">${esc(x.path)}</td><td>${esc(x.city || "unknown")}</td><td>${esc(x.os)} · ${esc(x.device)}</td><td>${esc(x.browser)}</td></tr>`).join("") || `<tr><td class="muted">Nobody right now.</td></tr>`}</table></div>
+    <div class="card"><h2>People</h2><table><tr><th>Name</th><th>Last seen</th><th>Requests</th><th>City</th><th>Device</th><th>Most used</th></tr>${ppl.map((x) => `<tr><td><button class="link" data-tl="${x.id}">${esc(x.name)}</button><div class="small muted">${esc(x.email || "")}</div></td><td class="small">${esc(x.last_seen)}</td><td>${x.requests}</td><td>${esc(x.city || "unknown")}</td><td>${esc(x.device)} · ${esc(x.browser)}</td><td class="small mono">${x.top_paths.map(esc).join("<br>")}</td></tr>`).join("")}</table></div><div id="tl"></div>`;
+  document.querySelectorAll("[data-tl]").forEach((b) => (b.onclick = async () => { const t = await api(`/analytics/people/${b.dataset.tl}`); $("#tl").innerHTML = `<div class="card"><h2>Timeline</h2><table>${t.map((e) => `<tr><td class="small">${esc(e.at)}</td><td>${esc(e.method)}</td><td class="mono">${esc(e.path)}</td><td>${e.status}</td></tr>`).join("")}</table></div>`; }));
+}
+start().catch(() => (document.body.innerHTML = "<h1>Page not found</h1>"));
+</script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+{
+  "task": "delivery range (P10/P50/P90 of log(actual/quote), CQR-widened)",
+  "data_hash": "8b63fae1683f53f4",
+  "features": [
+    "category",
+    "rating_class",
+    "manufacturer_region",
+    "customization",
+    "order_quarter",
+    "quantity",
+    "market_tightness_index",
+    "tariff_exposure",
+    "expedite_requested",
+    "vendor_on_time_rate",
+    "vendor_quoted_weeks"
+  ],
+  "baseline": "trust the vendor quote",
+  "algorithm": "sklearn GradientBoostingRegressor (quantile) + CQR",
+  "metrics": {
+    "coverage_p10_p90": 0.7822222222222223,
+    "p50_within_20pct": 0.8133333333333334,
+    "mae_weeks": 8.095097690340003,
+    "mae_quote_weeks": 8.848888888888888,
+    "median_bias": -0.003339478495178783,
+    "quote_median_bias": -0.06675392670157079,
+    "quote_within_20pct": 0.8266666666666667,
+    "n_test": 225
+  },
+  "gates": {
+    "coverage in [0.75,0.88]": true,
+    "P50 within 20% >= 0.80": true,
+    "MAE beats vendor quote": true,
+    "|median bias| <= 0.03": true
+  },
+  "passed_gate": true,
+  "qhat": 0.0049793486885566516,
+  "category_counts": {
+    "MV switchgear": 169,
+    "HV circuit breaker": 114,
+    "Diesel generator": 98,
+    "LV switchboard": 98,
+    "Power transformer": 89,
+    "Chiller": 84,
+    "Pad-mount transformer": 84,
+    "Busway": 82,
+    "GSU transformer": 81,
+    "UPS": 77,
+    "MV cable": 74
+  },
+  "limitations": "Superseded by 2.0.0 when that passes its gate. Synthetic history.",
+  "name": "lead_time",
+  "version": "1.0.0",
+  "trained_at": "2026-12-04T06:38:57+00:00",
+  "library_versions": {
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.3",
+    "lightgbm": "4.7.0"
+  },
+  "seed": 42,
+  "artifact_key": "lead_time/1.0.0/model.pkl",
+  "gate_enforced": true,
+  "active": true
+}

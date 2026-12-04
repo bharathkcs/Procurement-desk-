@@ -1,0 +1,33 @@
+{
+  "task": "calibrate A2 confidence to P(correct)",
+  "algorithm": "constant",
+  "metrics": {
+    "n": 600,
+    "accuracy": 1.0,
+    "mean_raw_confidence": 0.9041103333333332,
+    "ece_raw": 0.09588966666666666,
+    "ece_calibrated": 0.0
+  },
+  "gates": {
+    "ECE <= 0.08": true
+  },
+  "passed_gate": true,
+  "data_hash": null,
+  "features": [
+    "raw_confidence"
+  ],
+  "baseline": "uncalibrated raw confidence",
+  "limitations": "Every evaluation case was correct; the calibrator returns 1.00. This says nothing about harder real inputs.",
+  "name": "calibrator_A2",
+  "version": "1.0.0",
+  "trained_at": "2026-12-04T06:42:46+00:00",
+  "library_versions": {
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.3",
+    "lightgbm": "4.7.0"
+  },
+  "seed": 42,
+  "artifact_key": "calibrator_A2/1.0.0/model.pkl",
+  "gate_enforced": true,
+  "active": true
+}

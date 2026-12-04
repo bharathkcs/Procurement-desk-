@@ -1,0 +1,9 @@
+{
+  "version": "1.0",
+  "variables": {"turns": [{"role": "user", "text": "Why not Vendor B?"},
+                          {"role": "assistant", "text": "Vendor B is INR 4.20 Cr after freight of 18 lakh and testing of 12 lakh."}]},
+  "sources": [],
+  "response": {"text": "The user asked why Vendor B was not recommended. Vendor B is INR 4.20 Cr after freight of 18 lakh and testing of 12 lakh."},
+  "expect": {},
+  "numbers_from_variables": true
+}

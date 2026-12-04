@@ -1,0 +1,89 @@
+{
+  "version": "1.0",
+  "variables": {
+    "vendor_hint": "Beta Switchgear Pvt Ltd (synthetic)",
+    "scope": [
+      {
+        "code": "freight",
+        "description": "Freight to site"
+      },
+      {
+        "code": "testing_commissioning",
+        "description": "Site testing and commissioning"
+      },
+      {
+        "code": "fat",
+        "description": "Factory acceptance test"
+      },
+      {
+        "code": "spares",
+        "description": "Spares"
+      }
+    ],
+    "scope_codes": [
+      "freight",
+      "testing_commissioning",
+      "fat",
+      "spares"
+    ]
+  },
+  "sources": [
+    {
+      "id": "P1",
+      "text": "Quotation - Beta Switchgear Pvt Ltd (synthetic)\nRef: RFQ-SWG-01\nLump sum price for 15 kV switchgear lineup: INR 3,90,00,000\nPrices are ex-works; freight to site can be offered at Rs 18,00,000\nSite testing and commissioning charged separately: Rs 12,00,000\nOffer valid for 60 days\nDelivery: 22 weeks from approved drawings\nWarranty: 18 months from supply or 12 months from commissioning\nGST extra as applicable",
+      "file": "bid_B.pdf",
+      "page": 1
+    }
+  ],
+  "response": {
+    "vendor_name": "Beta Switchgear Pvt Ltd (synthetic)",
+    "quoted_total": 39000000.0,
+    "total_quote": "Lump sum price for 15 kV switchgear lineup: INR 3,90,00,000",
+    "total_source_id": "P1",
+    "clauses": [
+      {
+        "quote": "Prices are ex-works; freight to site can be offered at Rs 18,00,000",
+        "clause_type": "EXCLUSION",
+        "category": "freight",
+        "amount": 1800000.0,
+        "source_id": "P1"
+      },
+      {
+        "quote": "Site testing and commissioning charged separately: Rs 12,00,000",
+        "clause_type": "EXCLUSION",
+        "category": "testing_commissioning",
+        "amount": 1200000.0,
+        "source_id": "P1"
+      },
+      {
+        "quote": "GST extra as applicable",
+        "clause_type": "EXCLUSION",
+        "category": "taxes",
+        "amount": null,
+        "source_id": "P1"
+      }
+    ],
+    "terms": {
+      "validity_days": 60,
+      "delivery_weeks": 22,
+      "warranty_months": 12,
+      "price_basis": "ex-works",
+      "taxes": "extra",
+      "quotes": {
+        "validity_days": "Offer valid for 60 days",
+        "delivery_weeks": "Delivery: 22 weeks from approved drawings",
+        "warranty_months": "Warranty: 18 months from supply or 12 months from commissioning"
+      },
+      "source_ids": {
+        "validity_days": "P1",
+        "delivery_weeks": "P1",
+        "warranty_months": "P1"
+      }
+    }
+  },
+  "expect": {
+    "quoted_total": 39000000.0,
+    "clauses[0].clause_type": "EXCLUSION",
+    "terms.warranty_months": 12.0
+  }
+}

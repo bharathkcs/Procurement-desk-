@@ -1,0 +1,29 @@
+# Ordinal tables used by the rules engine (spec section 9, A4).
+# Higher rank = better. Equal rank means equivalent ("IP4X = IP42").
+ip_rating_rank:
+  IP2X: 2
+  IP31: 3
+  IP4X: 4
+  IP42: 4
+  IP54: 5
+  IP55: 6
+  IP65: 7
+
+# Phrases that mean "not delivered yet" -> MISSING (BR-31).
+not_provided_phrases:
+  - to follow
+  - will be submitted
+  - to be submitted
+  - tbd
+  - to be advised
+  - tba
+  - not provided
+  - not available
+  - pending
+  - none stated
+  - not stated
+  - n/a
+
+# Text-only hints for NEEDS_REVIEW notes. Never used to auto-approve (BR-33).
+standard_equivalence_hints:
+  "IEC 62271-200": ["IEEE C37.20.2", "IEC 61439-2"]

@@ -1,0 +1,13 @@
+# Default sea lanes (spec A6/A7). base_transit_days are planning assumptions; verify per carrier.
+lanes:
+  - {code: HAM-SUEZ-MAA, legs: [Port of Hamburg, Suez Canal, Bab-el-Mandeb Strait, Chennai Port], base_transit_days: 24,
+     alternative: {code: HAM-CAPE-MAA, legs: [Port of Hamburg, Cape of Good Hope, Chennai Port], base_transit_days: 36}}
+  - {code: JEA-HORMUZ-MAA, legs: [Jebel Ali, Strait of Hormuz, Chennai Port], base_transit_days: 7,
+     alternative: {code: SALALAH-MAA, legs: [Salalah, Chennai Port], base_transit_days: 10}}
+  - {code: SHA-MALACCA-MAA, legs: [Port of Shanghai, Strait of Malacca, Chennai Port], base_transit_days: 14,
+     alternative: {code: SHA-SUNDA-MAA, legs: [Port of Shanghai, Sunda Strait, Chennai Port], base_transit_days: 17}}
+  - {code: BUS-MALACCA-MAA, legs: [Port of Busan, Strait of Malacca, Chennai Port], base_transit_days: 15,
+     alternative: {code: BUS-SUNDA-MAA, legs: [Port of Busan, Sunda Strait, Chennai Port], base_transit_days: 18}}
+  - {code: RTM-SUEZ-NSA, legs: [Port of Rotterdam, Suez Canal, Bab-el-Mandeb Strait, Nhava Sheva (JNPT)], base_transit_days: 22,
+     alternative: {code: RTM-CAPE-NSA, legs: [Port of Rotterdam, Cape of Good Hope, Nhava Sheva (JNPT)], base_transit_days: 34}}
+default_sea_transit_days: 21

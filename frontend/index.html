@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Procurement Desk</title>
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<div id="banner" class="banner" hidden></div>
+<div id="app" class="shell">
+  <aside class="nav" id="nav" aria-label="Main navigation">
+    <div class="brand"><span class="logo" aria-hidden="true">◧</span><span id="product-name">Procurement Desk</span></div>
+    <label class="proj-pick" id="proj-pick" hidden>Project<select id="project-select" aria-label="Project"></select></label>
+    <nav id="nav-items"></nav>
+  </aside>
+  <main id="main" tabindex="-1">
+    <header class="top">
+      <div class="strip" id="agent-strip" role="group" aria-label="Agent status"></div>
+      <form class="askbox" id="global-ask" role="search">
+        <input id="global-ask-input" placeholder="Ask about this project… e.g. Why not Vendor B?" aria-label="Ask a question">
+      </form>
+      <button class="me" id="me-btn" aria-haspopup="menu"></button>
+      <div class="menu" id="me-menu" role="menu" hidden>
+        <div id="me-email" class="muted"></div>
+        <button role="menuitem" id="switch-user">Switch user</button>
+      </div>
+    </header>
+    <section id="view" aria-live="polite"></section>
+  </main>
+</div>
+<div class="drawer" id="drawer" hidden role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+  <div class="drawer-head"><h2 id="drawer-title"></h2><button class="ghost" id="drawer-close" aria-label="Close">✕</button></div>
+  <div id="drawer-body"></div>
+</div>
+<div class="toast" id="toast" role="status" hidden></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

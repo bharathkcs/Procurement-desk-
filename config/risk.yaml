@@ -1,0 +1,20 @@
+# Distribution parameters for schedule-impact estimates (days).
+# Overridable by REVIEW_CYCLE_DAYS_* environment variables.
+vendor_revision_days: {min: 5, mode: 10, max: 20}
+review_cycle_days:    {min: 7, mode: 14, max: 28}
+simulations: 10000
+rejection_prob_next_cycle: 0.25
+rejection_prob_not_submitted: 0.35
+max_review_cycles: 4
+road_days: {min: 2, mode: 4, max: 8}
+air_days: {min: 3, mode: 5, max: 7}
+customs_days: {min: 3, mode: 7, max: 15}
+last_mile_days: {min: 1, mode: 2, max: 5}
+sea_lognormal_sigma: 0.15
+event_probability: {confirmed: 0.9, reported: 0.5, speculative: 0.2, resolved: 0.0}
+critical_float_days: 10
+expedite_default_pct: 8
+# A5 fallbacks
+quote_optimism: 1.07
+quote_only: {p10: 0.90, p50: 1.07, p90: 1.35}
+lead_time_defaults: {market_tightness_index: 1.10, vendor_on_time_rate: 0.75, tariff_exposure: 0, expedite_requested: 0, customization: configured, quantity: 1}

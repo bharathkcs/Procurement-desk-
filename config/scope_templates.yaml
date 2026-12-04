@@ -1,0 +1,13 @@
+# Default scope lines per equipment category, plus the parameters a reviewer
+# normally expects. Used when the spec has none, and for the A4
+# "not_in_spec" / "not_in_submittal" lists.
+switchgear:
+  scope_lines:
+    - {code: main_equipment, description: "Main equipment supply", keywords: ["lineup", "switchgear", "lump sum", "total price"]}
+    - {code: freight,        description: "Freight to site",                keywords: ["freight", "transport", "carriage", "delivery: for site", "ex-works"]}
+    - {code: testing_commissioning, description: "Site testing & commissioning", keywords: ["commissioning", "site testing"]}
+    - {code: fat,            description: "Factory acceptance test (witnessed)", keywords: ["factory acceptance", "fat"]}
+    - {code: spares,         description: "Operational spares (2 years)",  keywords: ["spares"]}
+  typical_spec_parameters: ["noise level"]
+  required_submittal_fields:
+    - {name: "circuit breaker model number", pattern: "circuit breaker.*(model|type|make)"}

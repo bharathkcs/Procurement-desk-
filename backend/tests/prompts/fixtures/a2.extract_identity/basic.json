@@ -1,0 +1,40 @@
+{
+  "version": "1.0",
+  "variables": {
+    "vendor": "Beta Switchgear Pvt Ltd"
+  },
+  "sources": [
+    {
+      "id": "D0P1",
+      "text": "Beta Switchgear Pvt Ltd (synthetic)\nGSTIN: 27AABCB1234C1Z5\nRegistered office: Plot 7, MIDC Bhosari, Pune 411026\nwww.beta-switchgear.example",
+      "file": "letterhead.pdf",
+      "page": 1
+    }
+  ],
+  "response": {
+    "legal_name": {
+      "value": "Beta Switchgear Pvt Ltd",
+      "quote": "Beta Switchgear Pvt Ltd (synthetic)",
+      "source_id": "D0P1"
+    },
+    "tax_id": {
+      "value": "27AABCB1234C1Z5",
+      "quote": "GSTIN: 27AABCB1234C1Z5",
+      "source_id": "D0P1"
+    },
+    "address": {
+      "value": "Plot 7, MIDC Bhosari, Pune 411026",
+      "quote": "Registered office: Plot 7, MIDC Bhosari, Pune 411026",
+      "source_id": "D0P1"
+    },
+    "website": {
+      "value": "www.beta-switchgear.example",
+      "quote": "www.beta-switchgear.example",
+      "source_id": "D0P1"
+    }
+  },
+  "expect": {
+    "tax_id.value": "27AABCB1234C1Z5",
+    "company_reg_no.value": null
+  }
+}

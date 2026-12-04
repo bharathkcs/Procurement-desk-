@@ -1,0 +1,10 @@
+{"version": "1.0",
+ "variables": {"question": "Why not Vendor B?", "summary": "", "turns": []},
+ "sources": [
+   {"id": "S1", "text": "Vendor B Electricals (synthetic) quoted price INR 3,90,00,000. Adders: Freight to site excluded, added INR 18,00,000 (vendor stated). Leveled total price including freight, testing and all excluded items: INR 4,20,00,000 (INR 4.20 Cr).", "file": "decision record A3_bid_leveling"},
+   {"id": "S2", "text": "Transportation to site will be charged separately at Rs 18,00,000.", "file": "bid_vendor_B.pdf", "page": 2, "lines": "5-5"}],
+ "response": {"answer": "Vendor B looks cheapest at INR 3,90,00,000 but its leveled total is INR 4,20,00,000 [S1]. Freight is charged separately at Rs 18,00,000 [S2].",
+   "claims": [{"text": "Vendor B's leveled total is INR 4,20,00,000.", "source_ids": ["S1"], "quote": "Leveled total price including freight, testing and all excluded items: INR 4,20,00,000"},
+              {"text": "Vendor B charges freight separately at Rs 18,00,000.", "source_ids": ["S2"], "quote": "Transportation to site will be charged separately at Rs 18,00,000."}],
+   "abstain": false, "abstain_reason": null, "follow_ups": ["Show Vendor B's full exclusions"]},
+ "expect": {"abstain": false, "claims[1].source_ids[0]": "S2"}}

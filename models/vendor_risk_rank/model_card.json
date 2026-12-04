@@ -1,0 +1,58 @@
+{
+  "task": "order vendors within a rule label (P(HIGH_RISK))",
+  "data_hash": "3b2498cbe1482f90",
+  "features": [
+    "gst_status",
+    "company_status",
+    "email_domain_type",
+    "address_type",
+    "company_age_months",
+    "domain_age_days",
+    "references_verified",
+    "checks_completed_pct",
+    "price_deviation_pct",
+    "pdf_metadata_edited",
+    "on_debarment_list",
+    "fraud_court_cases",
+    "bank_name_mismatch",
+    "certificates_claimed",
+    "certificates_checked",
+    "certificates_verified"
+  ],
+  "baseline": "rule label only, no ordering",
+  "limitations": "Ranking only; the label always comes from rule BR-10. Synthetic vendors.",
+  "algorithm": "LightGBM classifier",
+  "hyperparameters": {
+    "num_leaves": 7,
+    "n_estimators": 100,
+    "learning_rate": 0.05
+  },
+  "metrics": {
+    "high_risk_recall": 0.9655172413793104,
+    "high_risk_precision": 0.9655172413793104,
+    "accuracy": 0.9777777777777777,
+    "ece_raw": 0.028167330281942068,
+    "ece_calibrated": 0.05312360564606342,
+    "calibrator": "sigmoid",
+    "calibrator_passed_gate": true,
+    "val_accuracy": 0.9888888888888889
+  },
+  "gates": {
+    "HIGH_RISK recall >= 0.90": true,
+    "HIGH_RISK precision >= 0.80": true,
+    "accuracy >= 0.80": true
+  },
+  "passed_gate": true,
+  "name": "vendor_risk_rank",
+  "version": "2.0.0",
+  "trained_at": "2026-12-04T06:39:45+00:00",
+  "library_versions": {
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.3",
+    "lightgbm": "4.7.0"
+  },
+  "seed": 42,
+  "artifact_key": "vendor_risk_rank/2.0.0/model.pkl",
+  "gate_enforced": true,
+  "active": true
+}

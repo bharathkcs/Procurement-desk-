@@ -1,0 +1,47 @@
+
+== Lead time (quantile GBM + split-conformal, CQR) ==
+  test rows=225  P10-P90 coverage=0.782 (target 0.80, band 0.75-0.88)
+  P50 within +/-20%=0.813  MAE=8.10 wk  median bias=-0.003
+  baseline 'trust vendor quote': within +/-20%=0.827  MAE=8.85 wk  median bias=-0.067
+  share of orders arriving later than quoted=0.680
+  GATE coverage in [0.75,0.88]: PASS
+  GATE P50 within 20% >= 0.80: PASS
+  GATE MAE beats vendor-quote baseline: PASS
+  GATE |median bias| <= 0.03: PASS
+
+== Price anomaly (robust z-score vs peers + quantity rule) ==
+  test lines=410  precision=0.938 recall=1.000
+  GATE recall >= 0.80: PASS
+  GATE precision >= 0.70: PASS
+
+== Vendor trust (gradient boosting, 3-class) ==
+              precision    recall  f1-score   support
+
+   HIGH_RISK      0.967     1.000     0.983        29
+  UNVERIFIED      1.000     1.000     1.000        24
+    VERIFIED      1.000     0.973     0.986        37
+
+    accuracy                          0.989        90
+   macro avg      0.989     0.991     0.990        90
+weighted avg      0.989     0.989     0.989        90
+
+  GATE HIGH_RISK recall >= 0.90: PASS
+  GATE HIGH_RISK precision >= 0.80: PASS
+  GATE overall accuracy >= 0.80: PASS
+  note: production decision = deterministic rule engine (100% on this key); ML used for ranking/score only
+
+== Event severity (TF-IDF + logistic regression) ==
+  test=63 exact=1.000 within+/-1=1.000 alert recall=1.000 precision=1.000
+  GATE within +/-1 >= 0.80: PASS
+  GATE alert recall >= 0.90: PASS
+  caution: templated synthetic text is easier than real news; re-evaluate the LLM rubric classifier on a real labelled sample
+
+== Item matching (string + numeric features, logistic regression) ==
+  test=106 F1=0.968
+  GATE F1 >= 0.85: PASS
+  note: production adds embedding cosine + LLM tie-break for 0.4-0.6 band
+
+== Bid clause type (TF-IDF baseline; LLM extractor must beat this) ==
+  test=63 macro-F1=1.000
+  GATE macro-F1 >= 0.80: PASS
+  caution: clause phrasings repeat across splits; hold out unseen phrasings when testing the LLM

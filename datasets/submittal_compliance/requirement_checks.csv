@@ -1,0 +1,361 @@
+case_id,parameter,operator,spec_value,spec_unit,submittal_value,submittal_unit,expected_verdict,rule_explanation,tricky_case,is_synthetic
+SC-0001,Shipping weight,max,8000,kg,8000.0,kg,COMPLIES,8000 <= 8000 kg,0,1
+SC-0002,Transformer rating,min,2500,kVA,3.15,MVA,COMPLIES,3.15e+06 >= 2.5e+06 VA,1,1
+SC-0003,Efficiency at 50% load,min,98.5,%,78.8,%,DEVIATES,78.8 < 98.5 %,0,1
+SC-0004,Rated voltage,min,15,kV,13.5,kV,DEVIATES,13500 < 15000 V,0,1
+SC-0005,Type-test standard,equals_or_approved_equal,IEC 62271-200,,IEEE C37.20.2,,NEEDS_REVIEW,different standard; 'or approved equal' requires engineer judgement,1,1
+SC-0006,Ambient temperature rating,min,50,C,104.0,F,DEVIATES,40 < 50 C,1,1
+SC-0007,Warranty,min,5,years,5.0,years,COMPLIES,60 >= 60 months,0,1
+SC-0008,Generator output,min,2,MW,2.2,MW,COMPLIES,2.2e+06 >= 2e+06 W,1,1
+SC-0009,Type-test standard,equals_or_approved_equal,IEC 62271-200,,IEC 61439-2,,NEEDS_REVIEW,different standard; 'or approved equal' requires engineer judgement,1,1
+SC-0010,Type-test standard,equals_or_approved_equal,IEC 62271-200,,IEC 62271-200,,COMPLIES,exact standard,0,1
+SC-0011,Main bus continuous current,min,1200,A,1800.0,A,COMPLIES,1800 >= 1200 A,1,1
+SC-0012,Rated voltage,min,15,kV,16500.0,V,COMPLIES,16500 >= 15000 V,1,1
+SC-0013,Short-circuit withstand,min,25,kA,,,MISSING,value not found in submittal,0,1
+SC-0014,Warranty,min,5,years,5.85,years,COMPLIES,70.2 >= 60 months,1,1
+SC-0015,Warranty,min,5,years,66.0,months,COMPLIES,66 >= 60 months,1,1
+SC-0016,Generator output,min,2,MW,1.8,MW,DEVIATES,1.8e+06 < 2e+06 W,0,1
+SC-0017,Generator output,min,2,MW,3.0,MW,COMPLIES,3e+06 >= 2e+06 W,1,1
+SC-0018,Main bus continuous current,min,1200,A,1200.0,A,COMPLIES,1200 >= 1200 A,0,1
+SC-0019,Main bus continuous current,min,1200,A,1.512,kA,COMPLIES,1512 >= 1200 A,1,1
+SC-0020,Rated voltage,min,15,kV,15.0,kV,COMPLIES,15000 >= 15000 V,0,1
+SC-0021,Shipping weight,max,8000,kg,8000.0,kg,COMPLIES,8000 <= 8000 kg,0,1
+SC-0022,Enclosure ingress protection,one_of_or_better,IP4X,,IP31,,DEVIATES,IP31 rank 3 vs required IP4X rank 4,1,1
+SC-0023,Rated voltage,min,15,kV,15.0,kV,COMPLIES,15000 >= 15000 V,0,1
+SC-0024,Shipping weight,max,8000,kg,8000.0,kg,COMPLIES,8000 <= 8000 kg,0,1
+SC-0025,Efficiency at 50% load,min,98.5,%,,,MISSING,value not found in submittal,0,1
+SC-0026,Shipping weight,max,8000,kg,6.4,t,COMPLIES,6400 <= 8000 kg,1,1
+SC-0027,Shipping weight,max,8000,kg,8000.0,kg,COMPLIES,8000 <= 8000 kg,0,1
+SC-0028,Transformer rating,min,2500,kVA,3750.0,kVA,COMPLIES,3.75e+06 >= 2.5e+06 VA,1,1
+SC-0029,Transformer rating,min,2500,kVA,2.0,MVA,DEVIATES,2e+06 < 2.5e+06 VA,1,1
+SC-0030,Enclosure ingress protection,one_of_or_better,IP4X,,IP54,,COMPLIES,IP54 rank 5 vs required IP4X rank 4,1,1
+SC-0031,Main bus continuous current,min,1200,A,1200.0,A,COMPLIES,1200 >= 1200 A,0,1
+SC-0032,Generator output,min,2,MW,2200.0,kW,COMPLIES,2.2e+06 >= 2e+06 W,1,1
+SC-0033,Main bus continuous current,min,1200,A,1512.0,A,COMPLIES,1512 >= 1200 A,1,1
+SC-0034,Panel depth,max,2400,mm,94.4882,in,DEVIATES,2.4 > 2.4 m,1,1
+SC-0035,Ambient temperature rating,min,50,C,104.0,F,DEVIATES,40 < 50 C,1,1
+SC-0036,Shipping weight,max,8000,kg,7200.0,kg,COMPLIES,7200 <= 8000 kg,0,1
+SC-0037,Transformer rating,min,2500,kVA,3.75,MVA,COMPLIES,3.75e+06 >= 2.5e+06 VA,1,1
+SC-0038,Enclosure ingress protection,one_of_or_better,IP4X,,IP31,,DEVIATES,IP31 rank 3 vs required IP4X rank 4,1,1
+SC-0039,Shipping weight,max,8000,kg,8.0,t,COMPLIES,8000 <= 8000 kg,1,1
+SC-0040,Efficiency at 50% load,min,98.5,%,108.35,%,COMPLIES,108.35 >= 98.5 %,1,1
+SC-0041,Shipping weight,max,8000,kg,6.4,t,COMPLIES,6400 <= 8000 kg,1,1
+SC-0042,Rated voltage,min,15,kV,15000.0,V,COMPLIES,15000 >= 15000 V,1,1
+SC-0043,Type-test standard,equals_or_approved_equal,IEC 62271-200,,IEEE C37.20.2,,NEEDS_REVIEW,different standard; 'or approved equal' requires engineer judgement,1,1
+SC-0044,Transformer rating,min,2500,kVA,2.5,MVA,COMPLIES,2.5e+06 >= 2.5e+06 VA,1,1
+SC-0045,Enclosure ingress protection,one_of_or_better,IP4X,,IP2X,,DEVIATES,IP2X rank 2 vs required IP4X rank 4,1,1
+SC-0046,Main bus continuous current,min,1200,A,960.0,A,DEVIATES,960 < 1200 A,0,1
+SC-0047,Short-circuit withstand,min,25,kA,20.0,kA,DEVIATES,20000 < 25000 A,0,1
+SC-0048,Noise level at 1 m,max,75,dBA,,,MISSING,value not found in submittal,0,1
+SC-0049,Panel depth,max,2400,mm,,,MISSING,value not found in submittal,0,1
+SC-0050,Main bus continuous current,min,1200,A,1800.0,A,COMPLIES,1800 >= 1200 A,1,1
+SC-0051,Panel depth,max,2400,mm,94.4882,in,DEVIATES,2.4 > 2.4 m,1,1
+SC-0052,Efficiency at 50% load,min,98.5,%,,,MISSING,value not found in submittal,0,1
+SC-0053,Type-test standard,equals_or_approved_equal,IEC 62271-200,,none stated,,MISSING,no standard stated,1,1
+SC-0054,Noise level at 1 m,max,75,dBA,78.75,dBA,DEVIATES,78.75 > 75 dBA,0,1
+SC-0055,Generator output,min,2,MW,2.0,MW,COMPLIES,2e+06 >= 2e+06 W,0,1
+SC-0056,Main bus continuous current,min,1200,A,1.2,kA,COMPLIES,1200 >= 1200 A,1,1
+SC-0057,Efficiency at 50% load,min,98.5,%,98.5,%,COMPLIES,98.5 >= 98.5 %,0,1
+SC-0058,Enclosure ingress protection,one_of_or_better,IP4X,,IP2X,,DEVIATES,IP2X rank 2 vs required IP4X rank 4,1,1
+SC-0059,Main bus continuous current,min,1200,A,1.2,kA,COMPLIES,1200 >= 1200 A,1,1
+SC-0060,Type-test standard,equals_or_approved_equal,IEC 62271-200,,IEC 62271-200,,COMPLIES,exact standard,0,1
+SC-0061,Ambient temperature rating,min,50,C,137.3,F,COMPLIES,58.5 >= 50 C,1,1
+SC-0062,Type-test standard,equals_or_approved_equal,IEC 62271-200,,IEEE C37.20.2,,NEEDS_REVIEW,different standard; 'or approved equal' requires engineer judgement,1,1
+SC-0063,Rated voltage,min,15,kV,13.5,kV,DEVIATES,13500 < 15000 V,0,1
+SC-0064,Rated voltage,min,15,kV,12000.0,V,DEVIATES,12000 < 15000 V,1,1
+SC-0065,Noise level at 1 m,max,75,dBA,75.0,dBA,COMPLIES,75 <= 75 dBA,0,1
+SC-0066,Warranty,min,5,years,6.3,years,COMPLIES,75.6 >= 60 months,1,1
+SC-0067,Type-test standard,equals_or_approved_equal,IEC 62271-200,,IEC 61439-2,,NEEDS_REVIEW,different standard; 'or approved equal' requires engineer judgement,1,1
+SC-0068,Transformer rating,min,2500,kVA,3750.0,kVA,COMPLIES,3.75e+06 >= 2.5e+06 VA,1,1
+SC-0069,Generator output,min,2,MW,2200.0,kW,COMPLIES,2.2e+06 >= 2e+06 W,1,1
+SC-0070,Ambient temperature rating,min,50,C,122.0,F,COMPLIES,50 >= 50 C,1,1
+SC-0071,Main bus continuous current,min,1200,A,,,MISSING,value not found in submittal,0,1
+SC-0072,Ambient temperature rating,min,50,C,55.0,C,COMPLIES,55 >= 50 C,1,1
+SC-0073,Noise level at 1 m,max,75,dBA,90.0,dBA,DEVIATES,90 > 75 dBA,0,1
+SC-0074,Rated voltage,min,15,kV,16.5,kV,COMPLIES,16500 >= 15000 V,1,1
+SC-0075,Shipping weight,max,8000,kg,,,MISSING,value not found in submittal,1,1
+SC-0076,Noise level at 1 m,max,75,dBA,,,MISSING,value not found in submittal,0,1
+SC-0077,Enclosure ingress protection,one_of_or_better,IP4X,,IP54,,COMPLIES,IP54 rank 5 vs required IP4X rank 4,1,1
+SC-0078,Main bus continuous current,min,1200,A,1320.0,A,COMPLIES,1320 >= 1200 A,1,1
+SC-0079,Efficiency at 50% load,min,98.5,%,88.65,%,DEVIATES,88.65 < 98.5 %,0,1
+SC-0080,Type-test standard,equals_or_approved_equal,IEC 62271-200,,IEEE C37.20.2,,NEEDS_REVIEW,different standard; 'or approved equal' requires engineer judgement,1,1
+SC-0081,Warranty,min,5,years,60.0,months,COMPLIES,60 >= 60 months,1,1
+SC-0082,Transformer rating,min,2500,kVA,2500.0,kVA,COMPLIES,2.5e+06 >= 2.5e+06 VA,0,1
+SC-0083,Shipping weight,max,8000,kg,8000.0,kg,COMPLIES,8000 <= 8000 kg,0,1
+SC-0084,Noise level at 1 m,max,75,dBA,60.0,dBA,COMPLIES,60 <= 75 dBA,0,1
+SC-0085,Noise level at 1 m,max,75,dBA,,,MISSING,value not found in submittal,0,1
+SC-0086,Efficiency at 50% load,min,98.5,%,108.35,%,COMPLIES,108.35 >= 98.5 %,1,1
+SC-0087,Shipping weight,max,8000,kg,7.2,t,COMPLIES,7200 <= 8000 kg,1,1
+SC-0088,Shipping weight,max,8000,kg,7.2,t,COMPLIES,7200 <= 8000 kg,1,1
+SC-0089,Warranty,min,5,years,48.0,months,DEVIATES,48 < 60 months,1,1
+SC-0090,Enclosure ingress protection,one_of_or_better,IP4X,,IP54,,COMPLIES,IP54 rank 5 vs required IP4X rank 4,1,1
+SC-0091,Short-circuit withstand,min,25,kA,27.5,kA,COMPLIES,27500 >= 25000 A,1,1
+SC-0092,Generator output,min,2,MW,1600.0,kW,DEVIATES,1.6e+06 < 2e+06 W,1,1
+SC-0093,Short-circuit withstand,min,25,kA,31.5,kA,COMPLIES,31500 >= 25000 A,1,1
+SC-0094,Ambient temperature rating,min,50,C,45.0,C,DEVIATES,45 < 50 C,0,1
+SC-0095,Rated voltage,min,15,kV,17550.0,V,COMPLIES,17550 >= 15000 V,1,1
+SC-0096,Generator output,min,2,MW,2000.0,kW,COMPLIES,2e+06 >= 2e+06 W,1,1
+SC-0097,Enclosure ingress protection,one_of_or_better,IP4X,,IP54,,COMPLIES,IP54 rank 5 vs required IP4X rank 4,1,1
+SC-0098,Main bus continuous current,min,1200,A,1512.0,A,COMPLIES,1512 >= 1200 A,1,1
+SC-0099,Generator output,min,2,MW,2200.0,kW,COMPLIES,2.2e+06 >= 2e+06 W,1,1
+SC-0100,Enclosure ingress protection,one_of_or_better,IP4X,,IP4X,,COMPLIES,IP4X rank 4 vs required IP4X rank 4,0,1
+SC-0101,Main bus continuous current,min,1200,A,1200.0,A,COMPLIES,1200 >= 1200 A,0,1
+SC-0102,Short-circuit withstand,min,25,kA,27.5,kA,COMPLIES,27500 >= 25000 A,1,1
+SC-0103,Shipping weight,max,8000,kg,8.0,t,COMPLIES,8000 <= 8000 kg,1,1
+SC-0104,Generator output,min,2,MW,2.0,MW,COMPLIES,2e+06 >= 2e+06 W,0,1
+SC-0105,Warranty,min,5,years,60.0,months,COMPLIES,60 >= 60 months,1,1
+SC-0106,Type-test standard,equals_or_approved_equal,IEC 62271-200,,IEEE C37.20.2,,NEEDS_REVIEW,different standard; 'or approved equal' requires engineer judgement,1,1
+SC-0107,Rated voltage,min,15,kV,13.5,kV,DEVIATES,13500 < 15000 V,0,1
+SC-0108,Generator output,min,2,MW,1600.0,kW,DEVIATES,1.6e+06 < 2e+06 W,1,1
+SC-0109,Generator output,min,2,MW,1.6,MW,DEVIATES,1.6e+06 < 2e+06 W,0,1
+SC-0110,Warranty,min,5,years,66.0,months,COMPLIES,66 >= 60 months,1,1
+SC-0111,Generator output,min,2,MW,1.6,MW,DEVIATES,1.6e+06 < 2e+06 W,0,1
+SC-0112,Ambient temperature rating,min,50,C,113.0,F,DEVIATES,45 < 50 C,1,1
+SC-0113,Short-circuit withstand,min,25,kA,31.5,kA,COMPLIES,31500 >= 25000 A,1,1
+SC-0114,Ambient temperature rating,min,50,C,167.0,F,COMPLIES,75 >= 50 C,1,1
+SC-0115,Efficiency at 50% load,min,98.5,%,98.5,%,COMPLIES,98.5 >= 98.5 %,0,1
+SC-0116,Ambient temperature rating,min,50,C,58.5,C,COMPLIES,58.5 >= 50 C,1,1
+SC-0117,Rated voltage,min,15,kV,12.0,kV,DEVIATES,12000 < 15000 V,0,1
+SC-0118,Efficiency at 50% load,min,98.5,%,147.75,%,COMPLIES,147.75 >= 98.5 %,1,1
+SC-0119,Main bus continuous current,min,1200,A,1.8,kA,COMPLIES,1800 >= 1200 A,1,1
+SC-0120,Main bus continuous current,min,1200,A,1200.0,A,COMPLIES,1200 >= 1200 A,0,1
+SC-0121,Type-test standard,equals_or_approved_equal,IEC 62271-200,,IEEE C37.20.2,,NEEDS_REVIEW,different standard; 'or approved equal' requires engineer judgement,1,1
+SC-0122,Ambient temperature rating,min,50,C,75.0,C,COMPLIES,75 >= 50 C,1,1
+SC-0123,Ambient temperature rating,min,50,C,75.0,C,COMPLIES,75 >= 50 C,1,1
+SC-0124,Type-test standard,equals_or_approved_equal,IEC 62271-200,,IEC 61439-2,,NEEDS_REVIEW,different standard; 'or approved equal' requires engineer judgement,1,1
+SC-0125,Efficiency at 50% load,min,98.5,%,124.11,%,COMPLIES,124.11 >= 98.5 %,1,1
+SC-0126,Short-circuit withstand,min,25,kA,,,MISSING,value not found in submittal,0,1
+SC-0127,Short-circuit withstand,min,25,kA,37.5,kA,COMPLIES,37500 >= 25000 A,1,1
+SC-0128,Type-test standard,equals_or_approved_equal,IEC 62271-200,,IEC 61439-2,,NEEDS_REVIEW,different standard; 'or approved equal' requires engineer judgement,1,1
+SC-0129,Rated voltage,min,15,kV,12.0,kV,DEVIATES,12000 < 15000 V,0,1
+SC-0130,Panel depth,max,2400,mm,75.5906,in,COMPLIES,1.92 <= 2.4 m,1,1
+SC-0131,Type-test standard,equals_or_approved_equal,IEC 62271-200,,IEC 61439-2,,NEEDS_REVIEW,different standard; 'or approved equal' requires engineer judgement,1,1
+SC-0132,Generator output,min,2,MW,1600.0,kW,DEVIATES,1.6e+06 < 2e+06 W,1,1
+SC-0133,Transformer rating,min,2500,kVA,2.5,MVA,COMPLIES,2.5e+06 >= 2.5e+06 VA,1,1
+SC-0134,Main bus continuous current,min,1200,A,1200.0,A,COMPLIES,1200 >= 1200 A,0,1
+SC-0135,Enclosure ingress protection,one_of_or_better,IP4X,,IP2X,,DEVIATES,IP2X rank 2 vs required IP4X rank 4,1,1
+SC-0136,Type-test standard,equals_or_approved_equal,IEC 62271-200,,IEEE C37.20.2,,NEEDS_REVIEW,different standard; 'or approved equal' requires engineer judgement,1,1
+SC-0137,Ambient temperature rating,min,50,C,122.0,F,COMPLIES,50 >= 50 C,1,1
+SC-0138,Short-circuit withstand,min,25,kA,27.5,kA,COMPLIES,27500 >= 25000 A,1,1
+SC-0139,Warranty,min,5,years,4.5,years,DEVIATES,54 < 60 months,0,1
+SC-0140,Generator output,min,2,MW,1800.0,kW,DEVIATES,1.8e+06 < 2e+06 W,1,1
+SC-0141,Efficiency at 50% load,min,98.5,%,98.5,%,COMPLIES,98.5 >= 98.5 %,0,1
+SC-0142,Short-circuit withstand,min,25,kA,29.25,kA,COMPLIES,29250 >= 25000 A,1,1
+SC-0143,Type-test standard,equals_or_approved_equal,IEC 62271-200,,none stated,,MISSING,no standard stated,1,1
+SC-0144,Generator output,min,2,MW,3000.0,kW,COMPLIES,3e+06 >= 2e+06 W,1,1
+SC-0145,Short-circuit withstand,min,25,kA,37.5,kA,COMPLIES,37500 >= 25000 A,1,1
+SC-0146,Enclosure ingress protection,one_of_or_better,IP4X,,IP31,,DEVIATES,IP31 rank 3 vs required IP4X rank 4,1,1
+SC-0147,Generator output,min,2,MW,2000.0,kW,COMPLIES,2e+06 >= 2e+06 W,1,1
+SC-0148,Type-test standard,equals_or_approved_equal,IEC 62271-200,,IEC 61439-2,,NEEDS_REVIEW,different standard; 'or approved equal' requires engineer judgement,1,1
+SC-0149,Enclosure ingress protection,one_of_or_better,IP4X,,IP42,,COMPLIES,IP42 rank 4 vs required IP4X rank 4,1,1
+SC-0150,Type-test standard,equals_or_approved_equal,IEC 62271-200,,IEC 61439-2,,NEEDS_REVIEW,different standard; 'or approved equal' requires engineer judgement,1,1
+SC-0151,Noise level at 1 m,max,75,dBA,75.0,dBA,COMPLIES,75 <= 75 dBA,0,1
+SC-0152,Noise level at 1 m,max,75,dBA,90.0,dBA,DEVIATES,90 > 75 dBA,0,1
+SC-0153,Ambient temperature rating,min,50,C,40.0,C,DEVIATES,40 < 50 C,0,1
+SC-0154,Shipping weight,max,8000,kg,8.0,t,COMPLIES,8000 <= 8000 kg,1,1
+SC-0155,Type-test standard,equals_or_approved_equal,IEC 62271-200,,IEEE C37.20.2,,NEEDS_REVIEW,different standard; 'or approved equal' requires engineer judgement,1,1
+SC-0156,Transformer rating,min,2500,kVA,2.0,MVA,DEVIATES,2e+06 < 2.5e+06 VA,1,1
+SC-0157,Type-test standard,equals_or_approved_equal,IEC 62271-200,,none stated,,MISSING,no standard stated,1,1
+SC-0158,Shipping weight,max,8000,kg,8400.0,kg,DEVIATES,8400 > 8000 kg,0,1
+SC-0159,Generator output,min,2,MW,2000.0,kW,COMPLIES,2e+06 >= 2e+06 W,1,1
+SC-0160,Shipping weight,max,8000,kg,8000.0,kg,COMPLIES,8000 <= 8000 kg,0,1
+SC-0161,Efficiency at 50% load,min,98.5,%,78.8,%,DEVIATES,78.8 < 98.5 %,0,1
+SC-0162,Type-test standard,equals_or_approved_equal,IEC 62271-200,,none stated,,MISSING,no standard stated,1,1
+SC-0163,Warranty,min,5,years,4.0,years,DEVIATES,48 < 60 months,0,1
+SC-0164,Noise level at 1 m,max,75,dBA,67.5,dBA,COMPLIES,67.5 <= 75 dBA,0,1
+SC-0165,Short-circuit withstand,min,25,kA,25.0,kA,COMPLIES,25000 >= 25000 A,0,1
+SC-0166,Transformer rating,min,2500,kVA,2750.0,kVA,COMPLIES,2.75e+06 >= 2.5e+06 VA,1,1
+SC-0167,Panel depth,max,2400,mm,113.3858,in,DEVIATES,2.88 > 2.4 m,1,1
+SC-0168,Rated voltage,min,15,kV,15.0,kV,COMPLIES,15000 >= 15000 V,0,1
+SC-0169,Short-circuit withstand,min,25,kA,20.0,kA,DEVIATES,20000 < 25000 A,0,1
+SC-0170,Warranty,min,5,years,70.2,months,COMPLIES,70.2 >= 60 months,1,1
+SC-0171,Short-circuit withstand,min,25,kA,29.25,kA,COMPLIES,29250 >= 25000 A,1,1
+SC-0172,Ambient temperature rating,min,50,C,50.0,C,COMPLIES,50 >= 50 C,0,1
+SC-0173,Short-circuit withstand,min,25,kA,20.0,kA,DEVIATES,20000 < 25000 A,0,1
+SC-0174,Type-test standard,equals_or_approved_equal,IEC 62271-200,,none stated,,MISSING,no standard stated,1,1
+SC-0175,Panel depth,max,2400,mm,,,MISSING,value not found in submittal,0,1
+SC-0176,Enclosure ingress protection,one_of_or_better,IP4X,,IP4X,,COMPLIES,IP4X rank 4 vs required IP4X rank 4,0,1
+SC-0177,Shipping weight,max,8000,kg,7.2,t,COMPLIES,7200 <= 8000 kg,1,1
+SC-0178,Shipping weight,max,8000,kg,9600.0,kg,DEVIATES,9600 > 8000 kg,0,1
+SC-0179,Panel depth,max,2400,mm,94.4882,in,DEVIATES,2.4 > 2.4 m,1,1
+SC-0180,Type-test standard,equals_or_approved_equal,IEC 62271-200,,none stated,,MISSING,no standard stated,1,1
+SC-0181,Efficiency at 50% load,min,98.5,%,115.245,%,COMPLIES,115.245 >= 98.5 %,1,1
+SC-0182,Enclosure ingress protection,one_of_or_better,IP4X,,IP4X,,COMPLIES,IP4X rank 4 vs required IP4X rank 4,0,1
+SC-0183,Efficiency at 50% load,min,98.5,%,98.5,%,COMPLIES,98.5 >= 98.5 %,0,1
+SC-0184,Warranty,min,5,years,4.5,years,DEVIATES,54 < 60 months,0,1
+SC-0185,Efficiency at 50% load,min,98.5,%,98.5,%,COMPLIES,98.5 >= 98.5 %,0,1
+SC-0186,Efficiency at 50% load,min,98.5,%,98.5,%,COMPLIES,98.5 >= 98.5 %,0,1
+SC-0187,Transformer rating,min,2500,kVA,2925.0,kVA,COMPLIES,2.925e+06 >= 2.5e+06 VA,1,1
+SC-0188,Type-test standard,equals_or_approved_equal,IEC 62271-200,,IEC 61439-2,,NEEDS_REVIEW,different standard; 'or approved equal' requires engineer judgement,1,1
+SC-0189,Ambient temperature rating,min,50,C,122.0,F,COMPLIES,50 >= 50 C,1,1
+SC-0190,Short-circuit withstand,min,25,kA,25.0,kA,COMPLIES,25000 >= 25000 A,0,1
+SC-0191,Type-test standard,equals_or_approved_equal,IEC 62271-200,,IEC 61439-2,,NEEDS_REVIEW,different standard; 'or approved equal' requires engineer judgement,1,1
+SC-0192,Short-circuit withstand,min,25,kA,37.5,kA,COMPLIES,37500 >= 25000 A,1,1
+SC-0193,Rated voltage,min,15,kV,22.5,kV,COMPLIES,22500 >= 15000 V,1,1
+SC-0194,Enclosure ingress protection,one_of_or_better,IP4X,,IP2X,,DEVIATES,IP2X rank 2 vs required IP4X rank 4,1,1
+SC-0195,Noise level at 1 m,max,75,dBA,60.0,dBA,COMPLIES,60 <= 75 dBA,0,1
+SC-0196,Shipping weight,max,8000,kg,6400.0,kg,COMPLIES,6400 <= 8000 kg,0,1
+SC-0197,Shipping weight,max,8000,kg,9.6,t,DEVIATES,9600 > 8000 kg,1,1
+SC-0198,Rated voltage,min,15,kV,12000.0,V,DEVIATES,12000 < 15000 V,1,1
+SC-0199,Short-circuit withstand,min,25,kA,29.25,kA,COMPLIES,29250 >= 25000 A,1,1
+SC-0200,Panel depth,max,2400,mm,2520.0,mm,DEVIATES,2.52 > 2.4 m,0,1
+SC-0201,Warranty,min,5,years,,,MISSING,value not found in submittal,0,1
+SC-0202,Panel depth,max,2400,mm,1920.0,mm,COMPLIES,1.92 <= 2.4 m,0,1
+SC-0203,Generator output,min,2,MW,3.0,MW,COMPLIES,3e+06 >= 2e+06 W,1,1
+SC-0204,Noise level at 1 m,max,75,dBA,,,MISSING,value not found in submittal,0,1
+SC-0205,Generator output,min,2,MW,,,MISSING,value not found in submittal,1,1
+SC-0206,Main bus continuous current,min,1200,A,1.512,kA,COMPLIES,1512 >= 1200 A,1,1
+SC-0207,Transformer rating,min,2500,kVA,2750.0,kVA,COMPLIES,2.75e+06 >= 2.5e+06 VA,1,1
+SC-0208,Rated voltage,min,15,kV,,,MISSING,value not found in submittal,0,1
+SC-0209,Enclosure ingress protection,one_of_or_better,IP4X,,IP4X,,COMPLIES,IP4X rank 4 vs required IP4X rank 4,0,1
+SC-0210,Main bus continuous current,min,1200,A,1.512,kA,COMPLIES,1512 >= 1200 A,1,1
+SC-0211,Shipping weight,max,8000,kg,8.0,t,COMPLIES,8000 <= 8000 kg,1,1
+SC-0212,Noise level at 1 m,max,75,dBA,60.0,dBA,COMPLIES,60 <= 75 dBA,0,1
+SC-0213,Shipping weight,max,8000,kg,8.4,t,DEVIATES,8400 > 8000 kg,1,1
+SC-0214,Warranty,min,5,years,6.3,years,COMPLIES,75.6 >= 60 months,1,1
+SC-0215,Rated voltage,min,15,kV,22.5,kV,COMPLIES,22500 >= 15000 V,1,1
+SC-0216,Main bus continuous current,min,1200,A,1200.0,A,COMPLIES,1200 >= 1200 A,0,1
+SC-0217,Generator output,min,2,MW,,,MISSING,value not found in submittal,0,1
+SC-0218,Noise level at 1 m,max,75,dBA,78.75,dBA,DEVIATES,78.75 > 75 dBA,0,1
+SC-0219,Efficiency at 50% load,min,98.5,%,124.11,%,COMPLIES,124.11 >= 98.5 %,1,1
+SC-0220,Panel depth,max,2400,mm,113.3858,in,DEVIATES,2.88 > 2.4 m,1,1
+SC-0221,Panel depth,max,2400,mm,2880.0,mm,DEVIATES,2.88 > 2.4 m,0,1
+SC-0222,Enclosure ingress protection,one_of_or_better,IP4X,,IP54,,COMPLIES,IP54 rank 5 vs required IP4X rank 4,1,1
+SC-0223,Noise level at 1 m,max,75,dBA,67.5,dBA,COMPLIES,67.5 <= 75 dBA,0,1
+SC-0224,Generator output,min,2,MW,2200.0,kW,COMPLIES,2.2e+06 >= 2e+06 W,1,1
+SC-0225,Enclosure ingress protection,one_of_or_better,IP4X,,IP2X,,DEVIATES,IP2X rank 2 vs required IP4X rank 4,1,1
+SC-0226,Type-test standard,equals_or_approved_equal,IEC 62271-200,,IEC 61439-2,,NEEDS_REVIEW,different standard; 'or approved equal' requires engineer judgement,1,1
+SC-0227,Transformer rating,min,2500,kVA,3750.0,kVA,COMPLIES,3.75e+06 >= 2.5e+06 VA,1,1
+SC-0228,Shipping weight,max,8000,kg,,,MISSING,value not found in submittal,0,1
+SC-0229,Transformer rating,min,2500,kVA,2000.0,kVA,DEVIATES,2e+06 < 2.5e+06 VA,0,1
+SC-0230,Warranty,min,5,years,,,MISSING,value not found in submittal,0,1
+SC-0231,Rated voltage,min,15,kV,13500.0,V,DEVIATES,13500 < 15000 V,1,1
+SC-0232,Short-circuit withstand,min,25,kA,25.0,kA,COMPLIES,25000 >= 25000 A,0,1
+SC-0233,Transformer rating,min,2500,kVA,2250.0,kVA,DEVIATES,2.25e+06 < 2.5e+06 VA,0,1
+SC-0234,Short-circuit withstand,min,25,kA,25.0,kA,COMPLIES,25000 >= 25000 A,0,1
+SC-0235,Ambient temperature rating,min,50,C,145.4,F,COMPLIES,63 >= 50 C,1,1
+SC-0236,Ambient temperature rating,min,50,C,122.0,F,COMPLIES,50 >= 50 C,1,1
+SC-0237,Ambient temperature rating,min,50,C,122.0,F,COMPLIES,50 >= 50 C,1,1
+SC-0238,Transformer rating,min,2500,kVA,3.15,MVA,COMPLIES,3.15e+06 >= 2.5e+06 VA,1,1
+SC-0239,Warranty,min,5,years,48.0,months,DEVIATES,48 < 60 months,1,1
+SC-0240,Efficiency at 50% load,min,98.5,%,78.8,%,DEVIATES,78.8 < 98.5 %,0,1
+SC-0241,Noise level at 1 m,max,75,dBA,60.0,dBA,COMPLIES,60 <= 75 dBA,0,1
+SC-0242,Warranty,min,5,years,5.0,years,COMPLIES,60 >= 60 months,0,1
+SC-0243,Type-test standard,equals_or_approved_equal,IEC 62271-200,,IEC 61439-2,,NEEDS_REVIEW,different standard; 'or approved equal' requires engineer judgement,1,1
+SC-0244,Noise level at 1 m,max,75,dBA,78.75,dBA,DEVIATES,78.75 > 75 dBA,0,1
+SC-0245,Noise level at 1 m,max,75,dBA,60.0,dBA,COMPLIES,60 <= 75 dBA,0,1
+SC-0246,Efficiency at 50% load,min,98.5,%,,,MISSING,value not found in submittal,0,1
+SC-0247,Warranty,min,5,years,5.5,years,COMPLIES,66 >= 60 months,1,1
+SC-0248,Shipping weight,max,8000,kg,6.4,t,COMPLIES,6400 <= 8000 kg,1,1
+SC-0249,Main bus continuous current,min,1200,A,1.2,kA,COMPLIES,1200 >= 1200 A,1,1
+SC-0250,Ambient temperature rating,min,50,C,122.0,F,COMPLIES,50 >= 50 C,1,1
+SC-0251,Panel depth,max,2400,mm,94.4882,in,DEVIATES,2.4 > 2.4 m,1,1
+SC-0252,Enclosure ingress protection,one_of_or_better,IP4X,,IP42,,COMPLIES,IP42 rank 4 vs required IP4X rank 4,1,1
+SC-0253,Main bus continuous current,min,1200,A,960.0,A,DEVIATES,960 < 1200 A,0,1
+SC-0254,Efficiency at 50% load,min,98.5,%,88.65,%,DEVIATES,88.65 < 98.5 %,0,1
+SC-0255,Rated voltage,min,15,kV,22500.0,V,COMPLIES,22500 >= 15000 V,1,1
+SC-0256,Type-test standard,equals_or_approved_equal,IEC 62271-200,,none stated,,MISSING,no standard stated,1,1
+SC-0257,Enclosure ingress protection,one_of_or_better,IP4X,,IP31,,DEVIATES,IP31 rank 3 vs required IP4X rank 4,1,1
+SC-0258,Generator output,min,2,MW,,,MISSING,value not found in submittal,1,1
+SC-0259,Ambient temperature rating,min,50,C,50.0,C,COMPLIES,50 >= 50 C,0,1
+SC-0260,Type-test standard,equals_or_approved_equal,IEC 62271-200,,IEC 62271-200,,COMPLIES,exact standard,0,1
+SC-0261,Warranty,min,5,years,60.0,months,COMPLIES,60 >= 60 months,1,1
+SC-0262,Transformer rating,min,2500,kVA,2925.0,kVA,COMPLIES,2.925e+06 >= 2.5e+06 VA,1,1
+SC-0263,Generator output,min,2,MW,2.0,MW,COMPLIES,2e+06 >= 2e+06 W,0,1
+SC-0264,Main bus continuous current,min,1200,A,1.8,kA,COMPLIES,1800 >= 1200 A,1,1
+SC-0265,Panel depth,max,2400,mm,2520.0,mm,DEVIATES,2.52 > 2.4 m,0,1
+SC-0266,Warranty,min,5,years,6.3,years,COMPLIES,75.6 >= 60 months,1,1
+SC-0267,Type-test standard,equals_or_approved_equal,IEC 62271-200,,IEEE C37.20.2,,NEEDS_REVIEW,different standard; 'or approved equal' requires engineer judgement,1,1
+SC-0268,Noise level at 1 m,max,75,dBA,90.0,dBA,DEVIATES,90 > 75 dBA,0,1
+SC-0269,Noise level at 1 m,max,75,dBA,90.0,dBA,DEVIATES,90 > 75 dBA,0,1
+SC-0270,Transformer rating,min,2500,kVA,3.75,MVA,COMPLIES,3.75e+06 >= 2.5e+06 VA,1,1
+SC-0271,Main bus continuous current,min,1200,A,1.8,kA,COMPLIES,1800 >= 1200 A,1,1
+SC-0272,Shipping weight,max,8000,kg,,,MISSING,value not found in submittal,1,1
+SC-0273,Shipping weight,max,8000,kg,9.6,t,DEVIATES,9600 > 8000 kg,1,1
+SC-0274,Ambient temperature rating,min,50,C,122.0,F,COMPLIES,50 >= 50 C,1,1
+SC-0275,Generator output,min,2,MW,2.34,MW,COMPLIES,2.34e+06 >= 2e+06 W,1,1
+SC-0276,Rated voltage,min,15,kV,,,MISSING,value not found in submittal,1,1
+SC-0277,Generator output,min,2,MW,1600.0,kW,DEVIATES,1.6e+06 < 2e+06 W,1,1
+SC-0278,Rated voltage,min,15,kV,15000.0,V,COMPLIES,15000 >= 15000 V,1,1
+SC-0279,Shipping weight,max,8000,kg,8400.0,kg,DEVIATES,8400 > 8000 kg,0,1
+SC-0280,Transformer rating,min,2500,kVA,2000.0,kVA,DEVIATES,2e+06 < 2.5e+06 VA,0,1
+SC-0281,Transformer rating,min,2500,kVA,2.5,MVA,COMPLIES,2.5e+06 >= 2.5e+06 VA,1,1
+SC-0282,Rated voltage,min,15,kV,13.5,kV,DEVIATES,13500 < 15000 V,0,1
+SC-0283,Panel depth,max,2400,mm,2400.0,mm,COMPLIES,2.4 <= 2.4 m,0,1
+SC-0284,Generator output,min,2,MW,3000.0,kW,COMPLIES,3e+06 >= 2e+06 W,1,1
+SC-0285,Ambient temperature rating,min,50,C,137.3,F,COMPLIES,58.5 >= 50 C,1,1
+SC-0286,Type-test standard,equals_or_approved_equal,IEC 62271-200,,IEC 62271-200,,COMPLIES,exact standard,0,1
+SC-0287,Enclosure ingress protection,one_of_or_better,IP4X,,IP31,,DEVIATES,IP31 rank 3 vs required IP4X rank 4,1,1
+SC-0288,Warranty,min,5,years,75.6,months,COMPLIES,75.6 >= 60 months,1,1
+SC-0289,Main bus continuous current,min,1200,A,,,MISSING,value not found in submittal,0,1
+SC-0290,Rated voltage,min,15,kV,,,MISSING,value not found in submittal,1,1
+SC-0291,Efficiency at 50% load,min,98.5,%,,,MISSING,value not found in submittal,0,1
+SC-0292,Short-circuit withstand,min,25,kA,37.5,kA,COMPLIES,37500 >= 25000 A,1,1
+SC-0293,Efficiency at 50% load,min,98.5,%,98.5,%,COMPLIES,98.5 >= 98.5 %,0,1
+SC-0294,Transformer rating,min,2500,kVA,2.25,MVA,DEVIATES,2.25e+06 < 2.5e+06 VA,1,1
+SC-0295,Efficiency at 50% load,min,98.5,%,98.5,%,COMPLIES,98.5 >= 98.5 %,0,1
+SC-0296,Transformer rating,min,2500,kVA,2750.0,kVA,COMPLIES,2.75e+06 >= 2.5e+06 VA,1,1
+SC-0297,Transformer rating,min,2500,kVA,2500.0,kVA,COMPLIES,2.5e+06 >= 2.5e+06 VA,0,1
+SC-0298,Generator output,min,2,MW,2.34,MW,COMPLIES,2.34e+06 >= 2e+06 W,1,1
+SC-0299,Transformer rating,min,2500,kVA,2250.0,kVA,DEVIATES,2.25e+06 < 2.5e+06 VA,0,1
+SC-0300,Shipping weight,max,8000,kg,7.2,t,COMPLIES,7200 <= 8000 kg,1,1
+SC-0301,Transformer rating,min,2500,kVA,3.75,MVA,COMPLIES,3.75e+06 >= 2.5e+06 VA,1,1
+SC-0302,Shipping weight,max,8000,kg,6400.0,kg,COMPLIES,6400 <= 8000 kg,0,1
+SC-0303,Panel depth,max,2400,mm,2880.0,mm,DEVIATES,2.88 > 2.4 m,0,1
+SC-0304,Warranty,min,5,years,60.0,months,COMPLIES,60 >= 60 months,1,1
+SC-0305,Transformer rating,min,2500,kVA,3150.0,kVA,COMPLIES,3.15e+06 >= 2.5e+06 VA,1,1
+SC-0306,Panel depth,max,2400,mm,2880.0,mm,DEVIATES,2.88 > 2.4 m,0,1
+SC-0307,Noise level at 1 m,max,75,dBA,67.5,dBA,COMPLIES,67.5 <= 75 dBA,0,1
+SC-0308,Main bus continuous current,min,1200,A,1320.0,A,COMPLIES,1320 >= 1200 A,1,1
+SC-0309,Type-test standard,equals_or_approved_equal,IEC 62271-200,,IEEE C37.20.2,,NEEDS_REVIEW,different standard; 'or approved equal' requires engineer judgement,1,1
+SC-0310,Main bus continuous current,min,1200,A,1200.0,A,COMPLIES,1200 >= 1200 A,0,1
+SC-0311,Transformer rating,min,2500,kVA,2250.0,kVA,DEVIATES,2.25e+06 < 2.5e+06 VA,0,1
+SC-0312,Warranty,min,5,years,60.0,months,COMPLIES,60 >= 60 months,1,1
+SC-0313,Enclosure ingress protection,one_of_or_better,IP4X,,IP2X,,DEVIATES,IP2X rank 2 vs required IP4X rank 4,1,1
+SC-0314,Generator output,min,2,MW,3.0,MW,COMPLIES,3e+06 >= 2e+06 W,1,1
+SC-0315,Type-test standard,equals_or_approved_equal,IEC 62271-200,,IEEE C37.20.2,,NEEDS_REVIEW,different standard; 'or approved equal' requires engineer judgement,1,1
+SC-0316,Rated voltage,min,15,kV,15.0,kV,COMPLIES,15000 >= 15000 V,0,1
+SC-0317,Ambient temperature rating,min,50,C,122.0,F,COMPLIES,50 >= 50 C,1,1
+SC-0318,Main bus continuous current,min,1200,A,1.32,kA,COMPLIES,1320 >= 1200 A,1,1
+SC-0319,Type-test standard,equals_or_approved_equal,IEC 62271-200,,none stated,,MISSING,no standard stated,1,1
+SC-0320,Ambient temperature rating,min,50,C,45.0,C,DEVIATES,45 < 50 C,0,1
+SC-0321,Efficiency at 50% load,min,98.5,%,78.8,%,DEVIATES,78.8 < 98.5 %,0,1
+SC-0322,Rated voltage,min,15,kV,16500.0,V,COMPLIES,16500 >= 15000 V,1,1
+SC-0323,Generator output,min,2,MW,3000.0,kW,COMPLIES,3e+06 >= 2e+06 W,1,1
+SC-0324,Main bus continuous current,min,1200,A,,,MISSING,value not found in submittal,0,1
+SC-0325,Rated voltage,min,15,kV,15000.0,V,COMPLIES,15000 >= 15000 V,1,1
+SC-0326,Efficiency at 50% load,min,98.5,%,88.65,%,DEVIATES,88.65 < 98.5 %,0,1
+SC-0327,Generator output,min,2,MW,2.52,MW,COMPLIES,2.52e+06 >= 2e+06 W,1,1
+SC-0328,Enclosure ingress protection,one_of_or_better,IP4X,,IP2X,,DEVIATES,IP2X rank 2 vs required IP4X rank 4,1,1
+SC-0329,Main bus continuous current,min,1200,A,1.2,kA,COMPLIES,1200 >= 1200 A,1,1
+SC-0330,Shipping weight,max,8000,kg,8400.0,kg,DEVIATES,8400 > 8000 kg,0,1
+SC-0331,Short-circuit withstand,min,25,kA,37.5,kA,COMPLIES,37500 >= 25000 A,1,1
+SC-0332,Transformer rating,min,2500,kVA,,,MISSING,value not found in submittal,0,1
+SC-0333,Warranty,min,5,years,54.0,months,DEVIATES,54 < 60 months,1,1
+SC-0334,Ambient temperature rating,min,50,C,104.0,F,DEVIATES,40 < 50 C,1,1
+SC-0335,Main bus continuous current,min,1200,A,1.8,kA,COMPLIES,1800 >= 1200 A,1,1
+SC-0336,Enclosure ingress protection,one_of_or_better,IP4X,,IP2X,,DEVIATES,IP2X rank 2 vs required IP4X rank 4,1,1
+SC-0337,Type-test standard,equals_or_approved_equal,IEC 62271-200,,IEC 62271-200,,COMPLIES,exact standard,0,1
+SC-0338,Type-test standard,equals_or_approved_equal,IEC 62271-200,,none stated,,MISSING,no standard stated,1,1
+SC-0339,Shipping weight,max,8000,kg,8.0,t,COMPLIES,8000 <= 8000 kg,1,1
+SC-0340,Ambient temperature rating,min,50,C,63.0,C,COMPLIES,63 >= 50 C,1,1
+SC-0341,Transformer rating,min,2500,kVA,2.0,MVA,DEVIATES,2e+06 < 2.5e+06 VA,1,1
+SC-0342,Rated voltage,min,15,kV,16500.0,V,COMPLIES,16500 >= 15000 V,1,1
+SC-0343,Rated voltage,min,15,kV,12000.0,V,DEVIATES,12000 < 15000 V,1,1
+SC-0344,Noise level at 1 m,max,75,dBA,67.5,dBA,COMPLIES,67.5 <= 75 dBA,0,1
+SC-0345,Ambient temperature rating,min,50,C,137.3,F,COMPLIES,58.5 >= 50 C,1,1
+SC-0346,Transformer rating,min,2500,kVA,2925.0,kVA,COMPLIES,2.925e+06 >= 2.5e+06 VA,1,1
+SC-0347,Panel depth,max,2400,mm,2400.0,mm,COMPLIES,2.4 <= 2.4 m,0,1
+SC-0348,Enclosure ingress protection,one_of_or_better,IP4X,,IP4X,,COMPLIES,IP4X rank 4 vs required IP4X rank 4,0,1
+SC-0349,Short-circuit withstand,min,25,kA,27.5,kA,COMPLIES,27500 >= 25000 A,1,1
+SC-0350,Warranty,min,5,years,5.5,years,COMPLIES,66 >= 60 months,1,1
+SC-0351,Warranty,min,5,years,7.5,years,COMPLIES,90 >= 60 months,1,1
+SC-0352,Warranty,min,5,years,4.0,years,DEVIATES,48 < 60 months,0,1
+SC-0353,Short-circuit withstand,min,25,kA,,,MISSING,value not found in submittal,0,1
+SC-0354,Main bus continuous current,min,1200,A,960.0,A,DEVIATES,960 < 1200 A,0,1
+SC-0355,Type-test standard,equals_or_approved_equal,IEC 62271-200,,IEEE C37.20.2,,NEEDS_REVIEW,different standard; 'or approved equal' requires engineer judgement,1,1
+SC-0356,Generator output,min,2,MW,2340.0,kW,COMPLIES,2.34e+06 >= 2e+06 W,1,1
+SC-0357,Main bus continuous current,min,1200,A,1.404,kA,COMPLIES,1404 >= 1200 A,1,1
+SC-0358,Enclosure ingress protection,one_of_or_better,IP4X,,IP2X,,DEVIATES,IP2X rank 2 vs required IP4X rank 4,1,1
+SC-0359,Ambient temperature rating,min,50,C,137.3,F,COMPLIES,58.5 >= 50 C,1,1
+SC-0360,Transformer rating,min,2500,kVA,2.75,MVA,COMPLIES,2.75e+06 >= 2.5e+06 VA,1,1

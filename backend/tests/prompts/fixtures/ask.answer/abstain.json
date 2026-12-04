@@ -1,0 +1,5 @@
+{"version": "1.0",
+ "variables": {"question": "What is Vendor C's bank account number?", "summary": "", "turns": [{"role": "user", "text": "Why is Vendor C recommended?"}]},
+ "sources": [{"id": "S1", "text": "Recommended vendor: Vendor C Power Systems (synthetic) at INR 4.00 Cr.", "file": "decision record A3_bid_leveling"}],
+ "response": {"answer": "", "claims": [], "abstain": true, "abstain_reason": "The sources do not state a bank account number.", "follow_ups": []},
+ "expect": {"abstain": true}}

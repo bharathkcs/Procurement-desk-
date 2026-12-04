@@ -1,0 +1,91 @@
+{
+  "task": "delivery range (P10/P50/P90 of log(actual/quote), CQR-widened)",
+  "data_hash": "8b63fae1683f53f4",
+  "features": [
+    "category",
+    "rating_class",
+    "manufacturer_region",
+    "customization",
+    "order_quarter",
+    "quantity",
+    "market_tightness_index",
+    "tariff_exposure",
+    "expedite_requested",
+    "vendor_on_time_rate",
+    "vendor_quoted_weeks"
+  ],
+  "baseline": "trust the vendor quote",
+  "algorithm": "LightGBM quantile regression (alpha 0.1/0.5/0.9) + CQR",
+  "metrics": {
+    "coverage_p10_p90": 0.76,
+    "p50_within_20pct": 0.8,
+    "mae_weeks": 7.907789389050904,
+    "mae_quote_weeks": 8.848888888888888,
+    "median_bias": 0.011550213277388657,
+    "quote_median_bias": -0.06675392670157079,
+    "quote_within_20pct": 0.8266666666666667,
+    "n_test": 225
+  },
+  "gates": {
+    "coverage in [0.75,0.88]": true,
+    "P50 within 20% >= 0.80": true,
+    "MAE beats vendor quote": true,
+    "|median bias| <= 0.03": true
+  },
+  "passed_gate": true,
+  "qhat": 0.009922803168930912,
+  "hyperparameters": {
+    "chosen": {
+      "0.1": {
+        "num_leaves": 7,
+        "learning_rate": 0.03,
+        "n_estimators": 200,
+        "min_child_samples": 40
+      },
+      "0.5": {
+        "num_leaves": 15,
+        "learning_rate": 0.03,
+        "n_estimators": 200,
+        "min_child_samples": 40
+      },
+      "0.9": {
+        "num_leaves": 7,
+        "learning_rate": 0.03,
+        "n_estimators": 200,
+        "min_child_samples": 40
+      }
+    },
+    "val_pinball": {
+      "0.1": 0.027059476892355196,
+      "0.5": 0.05887504289069132,
+      "0.9": 0.026260745656942617
+    }
+  },
+  "category_counts": {
+    "MV switchgear": 169,
+    "HV circuit breaker": 114,
+    "Diesel generator": 98,
+    "LV switchboard": 98,
+    "Power transformer": 89,
+    "Chiller": 84,
+    "Pad-mount transformer": 84,
+    "Busway": 82,
+    "GSU transformer": 81,
+    "UPS": 77,
+    "MV cable": 74
+  },
+  "drivers": "SHAP values (pred_contrib) on the P50 model",
+  "limitations": "Synthetic history. Does not beat a good vendor quote on +/-20% alone (P50 within 20%: model 0.800 vs quote 0.827); its value is de-biasing, a lower average error and a calibrated range. Hyper-parameters and the CQR margin both use the val split. The P50-within-20% gate passes at its boundary (0.800 vs 0.80).",
+  "name": "lead_time",
+  "version": "2.0.0",
+  "trained_at": "2026-12-04T06:39:32+00:00",
+  "library_versions": {
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.3",
+    "lightgbm": "4.7.0"
+  },
+  "seed": 42,
+  "artifact_key": "lead_time/2.0.0/model.pkl",
+  "gate_enforced": true,
+  "active": true
+}

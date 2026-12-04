@@ -1,0 +1,25 @@
+event_id,headline,summary,location,category,severity,should_alert
+RB-01,Hormuz blocked to all shipping after naval standoff,Authorities say no merchant ship may pass through the strait until further notice.,Strait of Hormuz,chokepoint_closure,10,1
+RB-02,Suez transits frozen indefinitely after major accident,Canal operator says traffic will not move for the foreseeable future.,Suez Canal,chokepoint_closure,10,1
+RB-03,Merchant vessel hit by rocket near Bab-el-Mandeb; lines divert,Main carriers say they will avoid the strait after a vessel was hit.,Bab-el-Mandeb Strait,armed_attack_shipping,9,1
+RB-04,Armed boarding of container ship off Hormuz; insurers pull cover,Gunmen boarded a vessel; war-risk cover for the strait withdrawn.,Strait of Hormuz,armed_attack_shipping,9,1
+RB-05,Singapore port stops all cargo handling after oil spill,Port authority has halted operations at every terminal.,Port of Singapore,port_closure,8,1
+RB-06,Nhava Sheva terminals closed after flooding,All terminals at the port are shut while water is pumped out.,Nhava Sheva (JNPT),port_closure,8,1
+RB-07,Cyclone makes landfall at Chennai; port shut,The cyclone hit the coast with very strong winds overnight.,Chennai Port,cyclone_landfall,8,1
+RB-08,Typhoon comes ashore near Shanghai port,Landfall brought heavy damage; terminals closed for safety.,Port of Shanghai,cyclone_landfall,8,1
+RB-09,Fire destroys switchgear assembly plant in Pune,The manufacturer's main plant burned overnight; production stopped.,Pune,factory_fire,8,1
+RB-10,Blaze at Houston generator factory halts shipments,A large fire damaged the generator factory; deliveries suspended.,Houston,factory_fire,8,1
+RB-11,Fewer sailings through Malacca as patrols increase,A few carriers have reduced calls; traffic continues.,Strait of Malacca,partial_disruption,7,0
+RB-12,Some ships delayed a day at Suez due to slower convoys,Transits continue at reduced pace.,Suez Canal,partial_disruption,7,0
+RB-13,Port workers at Chennai announce two-day strike,Union says dock labour will stop work from Tuesday.,Chennai Port,strike_announced,6,0
+RB-14,Hamburg dockers plan warning strike,Union calls a short warning strike next week.,Port of Hamburg,strike_announced,6,0
+RB-15,Strong wind warning for Mundra over the weekend,Forecasters warn of gusts that may pause crane operations.,Mundra Port,weather_warning,6,0
+RB-16,Heavy rain alert issued for Nhava Sheva,Met department expects very heavy rain for two days.,Nhava Sheva (JNPT),weather_warning,6,0
+RB-17,Long queues of ships outside Jebel Ali,Berth waiting times have climbed to several days.,Jebel Ali,congestion,5,0
+RB-18,Yard congestion at Busan slows container pick-ups,Terminals report high yard occupancy and slower deliveries.,Port of Busan,congestion,5,0
+RB-19,New customs form for switchgear imports announced,Importers must submit an additional declaration from next month.,Houston,customs_change,4,0
+RB-20,HS code changes for cables take effect next quarter,Customs brokers prepare for revised codes.,Hamburg,customs_change,4,0
+RB-21,Brief system outage at Jebel Ali gate fixed within hours,Truck processing resumed the same day.,Jebel Ali,minor_delay,3,0
+RB-22,Minor crane breakdown at Nhava Sheva resolved,One crane was out for a few hours.,Nhava Sheva (JNPT),minor_delay,3,0
+RB-23,Busan hosts international film festival,Visitors flock to the city for the annual festival.,Port of Busan,irrelevant,1,0
+RB-24,Shanghai port opens new visitor centre,A new centre explains the history of the port.,Port of Shanghai,irrelevant,1,0

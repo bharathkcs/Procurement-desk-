@@ -1,0 +1,207 @@
+{
+ "_note": "Synthetic test emails for AC-A1.1 built around the sample package.",
+ "open_packages": [
+  "SWG-01",
+  "TX-02",
+  "CH-03"
+ ],
+ "invites": [
+  {
+   "vendor": "Vendor A Switchgear Pvt Ltd (synthetic)",
+   "email": "bids@vendor-a.example",
+   "package_code": "SWG-01"
+  },
+  {
+   "vendor": "Vendor B Electricals (synthetic)",
+   "email": "vendorb.sales@gmail.com",
+   "package_code": "SWG-01"
+  },
+  {
+   "vendor": "Vendor C Power Systems (synthetic)",
+   "email": "tenders@vendor-c.example",
+   "package_code": "SWG-01"
+  },
+  {
+   "vendor": "Vendor T Transformers (synthetic)",
+   "email": "quotes@vendor-t.example",
+   "package_code": "TX-02"
+  },
+  {
+   "vendor": "Vendor H Cooling (synthetic)",
+   "email": "sales@vendor-h.example",
+   "package_code": "CH-03"
+  },
+  {
+   "vendor": "Vendor M Multi (synthetic)",
+   "email": "rfq@vendor-m.example",
+   "package_code": "SWG-01"
+  },
+  {
+   "vendor": "Vendor M Multi (synthetic)",
+   "email": "rfq@vendor-m.example",
+   "package_code": "TX-02"
+  }
+ ],
+ "emails": [
+  {
+   "sender": "bids@vendor-a.example",
+   "subject": "Quotation for RFQ-SWG-01",
+   "body": "Please find our offer attached.",
+   "has_attachments": true,
+   "expected": "SWG-01",
+   "expected_vendor": null
+  },
+  {
+   "sender": "tenders@vendor-c.example",
+   "subject": "Re: Request for quotation RFQ-SWG-01: MV Switchgear 15 kV",
+   "body": "Our proposal is attached.",
+   "has_attachments": true,
+   "expected": "SWG-01",
+   "expected_vendor": null
+  },
+  {
+   "sender": "vendorb.sales@gmail.com",
+   "subject": "Offer for switchgear",
+   "body": "Dear sir, offer attached for your switchgear enquiry.",
+   "has_attachments": true,
+   "expected": "SWG-01",
+   "expected_vendor": null
+  },
+  {
+   "sender": "quotes@vendor-t.example",
+   "subject": "Transformer quotation",
+   "body": "Attached is our bid for the pad-mount transformer.",
+   "has_attachments": true,
+   "expected": "TX-02",
+   "expected_vendor": null
+  },
+  {
+   "sender": "sales@vendor-h.example",
+   "subject": "Chiller offer",
+   "body": "Please see attached chiller quotation.",
+   "has_attachments": true,
+   "expected": "CH-03",
+   "expected_vendor": null
+  },
+  {
+   "sender": "estimating@vendor-c.example",
+   "subject": "Revised price",
+   "body": "Revised offer attached, total INR 3,98,00,000.",
+   "has_attachments": true,
+   "expected": "SWG-01",
+   "expected_vendor": null
+  },
+  {
+   "sender": "rfq@vendor-m.example",
+   "subject": "Our bid RFQ-TX-02",
+   "body": "Bid attached.",
+   "has_attachments": true,
+   "expected": "TX-02",
+   "expected_vendor": null
+  },
+  {
+   "sender": "rfq@vendor-m.example",
+   "subject": "Our quotation",
+   "body": "Quotation attached.",
+   "has_attachments": true,
+   "expected": "needs_user",
+   "expected_vendor": null
+  },
+  {
+   "sender": "unknown@newco.example",
+   "subject": "Quotation",
+   "body": "Please find attached our quotation for your project.",
+   "has_attachments": true,
+   "expected": "needs_user",
+   "expected_vendor": null
+  },
+  {
+   "sender": "unknown@newco.example",
+   "subject": "Bid for RFQ-CH-03",
+   "body": "Our chiller bid is attached.",
+   "has_attachments": true,
+   "expected": "CH-03",
+   "expected_vendor": null
+  },
+  {
+   "sender": "bids@vendor-a.example",
+   "subject": "Question about delivery terms",
+   "body": "Can you confirm the site address?",
+   "has_attachments": false,
+   "expected": "correspondence",
+   "expected_vendor": null
+  },
+  {
+   "sender": "tenders@vendor-c.example",
+   "subject": "Meeting request",
+   "body": "Could we schedule a call next week?",
+   "has_attachments": false,
+   "expected": "correspondence",
+   "expected_vendor": null
+  },
+  {
+   "sender": "quotes@vendor-t.example",
+   "subject": "Price for RFQ-TX-02",
+   "body": "Our price is INR 1,10,00,000 for the transformer.",
+   "has_attachments": false,
+   "expected": "TX-02",
+   "expected_vendor": null
+  },
+  {
+   "sender": "sales@vendor-h.example",
+   "subject": "Re: RFQ-CH-03 clarification",
+   "body": "Thanks, noted.",
+   "has_attachments": false,
+   "expected": "correspondence",
+   "expected_vendor": null
+  },
+  {
+   "sender": "bids@vendor-a.example",
+   "subject": "Updated offer RFQ-SWG-01 rev 1",
+   "body": "Updated quotation attached.",
+   "has_attachments": true,
+   "expected": "SWG-01",
+   "expected_vendor": null
+  },
+  {
+   "sender": "newsletter@trade.example",
+   "subject": "Industry newsletter December",
+   "body": "Read our latest market report.",
+   "has_attachments": false,
+   "expected": "correspondence",
+   "expected_vendor": null
+  },
+  {
+   "sender": "sales@vendor-h.example",
+   "subject": "Quote rfq-ch-03",
+   "body": "lower-case reference, quotation attached",
+   "has_attachments": true,
+   "expected": "CH-03",
+   "expected_vendor": null
+  },
+  {
+   "sender": "quotes@vendor-t.example",
+   "subject": "Bid for RFQ-XYZ-99",
+   "body": "Our bid attached.",
+   "has_attachments": true,
+   "expected": "TX-02",
+   "expected_vendor": null
+  },
+  {
+   "sender": "someone@random.example",
+   "subject": "Offer",
+   "body": "Attached offer, INR 45,00,000.",
+   "has_attachments": true,
+   "expected": "needs_user",
+   "expected_vendor": null
+  },
+  {
+   "sender": "vendorb.sales@gmail.com",
+   "subject": "Commissioning price",
+   "body": "Commissioning can be offered at Rs 12,00,000.",
+   "has_attachments": false,
+   "expected": "SWG-01",
+   "expected_vendor": null
+  }
+ ]
+}

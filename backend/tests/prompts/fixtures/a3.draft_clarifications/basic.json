@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "variables": {
+    "rfq_ref": "SWG-01",
+    "vendor": "Beta Switchgear",
+    "questions": [
+      "please confirm whether 'Spares' is included in your price (not mentioned in your offer)."
+    ]
+  },
+  "sources": [],
+  "response": {
+    "subject": "SWG-01: clarification on your offer",
+    "body": "Dear Beta Switchgear team,\n\nThank you for your offer for SWG-01. Please confirm whether 'Spares' is included in your price, as it is not mentioned in your offer.\n\nRegards"
+  },
+  "expect": {
+    "subject": "SWG-01: clarification on your offer"
+  }
+}

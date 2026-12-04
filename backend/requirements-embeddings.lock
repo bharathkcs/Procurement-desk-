@@ -1,0 +1,3 @@
+# optional: local bge-m3 embeddings + bge-reranker-v2-m3 (pip install -r requirements-embeddings.lock)
+sentence-transformers==6.3.0
+torch==2.15.0

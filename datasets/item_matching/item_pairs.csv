@@ -1,0 +1,701 @@
+pair_id,name_a,name_b,is_match,canonical_a,canonical_b,pair_type,source_a,source_b,is_synthetic,split
+PR-0001,2.5 MVA Padmount XFMR,Pad-mount Transformer 2500kVA,1,TX-2500,TX-2500,same_item,schedule,purchase_order,1,val
+PR-0002,1500 kW DG Set,Diesel Generator 1.5MW,1,GEN-1.5MW,GEN-1.5MW,same_item,schedule,schedule,1,train
+PR-0003,2.0 MVA Padmount XFMR,Transformer TX-01 2000kVA,1,TX-2000,TX-2000,same_item,schedule,purchase_order,1,val
+PR-0004,Centrifugal Chiller 500 TR,500 TR Chiller,1,CH-500,CH-500,same_item,bid,schedule,1,train
+PR-0005,2.0 MVA Padmount XFMR,PMT 2000 kVA,1,TX-2000,TX-2000,same_item,purchase_order,purchase_order,1,train
+PR-0006,Standby Genset 2 MW,2000 kW DG Set,1,GEN-2MW,GEN-2MW,same_item,purchase_order,schedule,1,train
+PR-0007,MV SWGR 15kV,MV Switchgear 15kV,1,SWG-15KV,SWG-15KV,same_item,purchase_order,purchase_order,1,val
+PR-0008,Sandwich Busway 4000A,4000 A Bus Duct,1,BUS-4000,BUS-4000,same_item,schedule,bid,1,test
+PR-0009,Medium Voltage Switchgear 38 kV,MV Switchgear 38kV,1,SWG-38KV,SWG-38KV,same_item,purchase_order,bid,1,train
+PR-0010,MV Switchgear 38kV,MV SWGR 38kV,1,SWG-38KV,SWG-38KV,same_item,purchase_order,schedule,1,train
+PR-0011,Transformer TX-02 2500kVA,PMT 2500 kVA,1,TX-2500,TX-2500,same_item,schedule,purchase_order,1,train
+PR-0012,MV Switchgear 15kV,Elec Gear Delivery - SWGR 15kV,1,SWG-15KV,SWG-15KV,same_item,schedule,purchase_order,1,train
+PR-0013,4000 A Bus Duct,Busway 4000A,1,BUS-4000,BUS-4000,same_item,purchase_order,purchase_order,1,train
+PR-0014,Sandwich Busway 4000A,Busduct 4000 Amp,1,BUS-4000,BUS-4000,same_item,schedule,bid,1,train
+PR-0015,1500 kW DG Set,Diesel Generator 1.5MW,1,GEN-1.5MW,GEN-1.5MW,same_item,bid,bid,1,train
+PR-0016,Diesel Generator 1.5MW,1500 kW DG Set,1,GEN-1.5MW,GEN-1.5MW,same_item,bid,purchase_order,1,train
+PR-0017,Busway 2500A,2500 A Bus Duct,1,BUS-2500,BUS-2500,same_item,bid,bid,1,train
+PR-0018,UPS System 0.5 MVA,Static UPS 500kVA,1,UPS-500,UPS-500,same_item,bid,purchase_order,1,train
+PR-0019,Transformer TX-02 2500kVA,PMT 2500 kVA,1,TX-2500,TX-2500,same_item,schedule,purchase_order,1,train
+PR-0020,Sandwich Busway 4000A,4000 A Bus Duct,1,BUS-4000,BUS-4000,same_item,bid,purchase_order,1,train
+PR-0021,2.0 MVA Padmount XFMR,Transformer TX-01 2000kVA,1,TX-2000,TX-2000,same_item,schedule,schedule,1,val
+PR-0022,2.0 MVA Padmount XFMR,Transformer TX-01 2000kVA,1,TX-2000,TX-2000,same_item,bid,schedule,1,train
+PR-0023,Medium Voltage Switchgear 38 kV,38 kV Switchgear Lineup,1,SWG-38KV,SWG-38KV,same_item,bid,bid,1,train
+PR-0024,CH-03 Chiller 500 ton,Water-cooled Chiller 500TR,1,CH-500,CH-500,same_item,purchase_order,purchase_order,1,train
+PR-0025,MV SWGR 15kV,MV Switchgear 15kV,1,SWG-15KV,SWG-15KV,same_item,bid,purchase_order,1,train
+PR-0026,500 TR Chiller,Centrifugal Chiller 500 TR,1,CH-500,CH-500,same_item,bid,schedule,1,train
+PR-0027,PMT 2500 kVA,Transformer TX-02 2500kVA,1,TX-2500,TX-2500,same_item,schedule,purchase_order,1,train
+PR-0028,Busway 2500A,Busduct 2500 Amp,1,BUS-2500,BUS-2500,same_item,purchase_order,bid,1,train
+PR-0029,Water-cooled Chiller 500TR,Centrifugal Chiller 500 TR,1,CH-500,CH-500,same_item,purchase_order,purchase_order,1,train
+PR-0030,Diesel Generator 1.5MW,Standby Genset 1.5 MW,1,GEN-1.5MW,GEN-1.5MW,same_item,schedule,schedule,1,train
+PR-0031,Diesel Generator 1.5MW,Standby Genset 1.5 MW,1,GEN-1.5MW,GEN-1.5MW,same_item,schedule,schedule,1,train
+PR-0032,UPS 500kVA,500 kVA UPS Module,1,UPS-500,UPS-500,same_item,bid,schedule,1,train
+PR-0033,Diesel Generator 1.5MW,1500 kW DG Set,1,GEN-1.5MW,GEN-1.5MW,same_item,purchase_order,schedule,1,train
+PR-0034,38 kV Switchgear Lineup,MV Switchgear 38kV,1,SWG-38KV,SWG-38KV,same_item,purchase_order,purchase_order,1,train
+PR-0035,UPS System 0.5 MVA,UPS 500kVA,1,UPS-500,UPS-500,same_item,bid,bid,1,train
+PR-0036,Standby Genset 2 MW,Diesel Generator 2MW,1,GEN-2MW,GEN-2MW,same_item,bid,schedule,1,train
+PR-0037,MV SWGR 38kV,Medium Voltage Switchgear 38 kV,1,SWG-38KV,SWG-38KV,same_item,schedule,purchase_order,1,train
+PR-0038,Switchgear-Main 15kV,15 kV Metal-Clad Switchgear,1,SWG-15KV,SWG-15KV,same_item,schedule,schedule,1,train
+PR-0039,Switchgear-Main 15kV,Medium Voltage Switchgear (15 kV class),1,SWG-15KV,SWG-15KV,same_item,schedule,schedule,1,train
+PR-0040,Busway 4000A,Busduct 4000 Amp,1,BUS-4000,BUS-4000,same_item,bid,bid,1,train
+PR-0041,MV SWGR 15kV,Medium Voltage Switchgear (15 kV class),1,SWG-15KV,SWG-15KV,same_item,purchase_order,purchase_order,1,train
+PR-0042,Elec Gear Delivery - SWGR 15kV,Medium Voltage Switchgear (15 kV class),1,SWG-15KV,SWG-15KV,same_item,bid,schedule,1,train
+PR-0043,Diesel Generator 1.5MW,1500 kW DG Set,1,GEN-1.5MW,GEN-1.5MW,same_item,bid,purchase_order,1,train
+PR-0044,Sandwich Busway 4000A,Busduct 4000 Amp,1,BUS-4000,BUS-4000,same_item,schedule,purchase_order,1,train
+PR-0045,GEN-02 Diesel 2MW,Standby Genset 2 MW,1,GEN-2MW,GEN-2MW,same_item,bid,purchase_order,1,train
+PR-0046,Standby Genset 2 MW,2000 kW DG Set,1,GEN-2MW,GEN-2MW,same_item,schedule,bid,1,train
+PR-0047,38 kV Switchgear Lineup,MV SWGR 38kV,1,SWG-38KV,SWG-38KV,same_item,bid,bid,1,test
+PR-0048,PMT 2500 kVA,Pad-mount Transformer 2500kVA,1,TX-2500,TX-2500,same_item,purchase_order,purchase_order,1,train
+PR-0049,Standby Genset 2 MW,2000 kW DG Set,1,GEN-2MW,GEN-2MW,same_item,purchase_order,purchase_order,1,train
+PR-0050,PMT 2000 kVA,Transformer TX-01 2000kVA,1,TX-2000,TX-2000,same_item,schedule,bid,1,train
+PR-0051,Pad-mount Transformer 2000kVA,Transformer TX-01 2000kVA,1,TX-2000,TX-2000,same_item,schedule,bid,1,train
+PR-0052,Medium Voltage Switchgear 38 kV,38 kV Switchgear Lineup,1,SWG-38KV,SWG-38KV,same_item,purchase_order,bid,1,train
+PR-0053,38 kV Switchgear Lineup,MV Switchgear 38kV,1,SWG-38KV,SWG-38KV,same_item,schedule,schedule,1,train
+PR-0054,MV SWGR 38kV,MV Switchgear 38kV,1,SWG-38KV,SWG-38KV,same_item,bid,schedule,1,train
+PR-0055,Transformer TX-02 2500kVA,Pad-mount Transformer 2500kVA,1,TX-2500,TX-2500,same_item,schedule,schedule,1,train
+PR-0056,PMT 2500 kVA,2.5 MVA Padmount XFMR,1,TX-2500,TX-2500,same_item,purchase_order,schedule,1,test
+PR-0057,Diesel Generator 2MW,2000 kW DG Set,1,GEN-2MW,GEN-2MW,same_item,schedule,schedule,1,train
+PR-0058,Elec Gear Delivery - SWGR 15kV,MV SWGR 15kV,1,SWG-15KV,SWG-15KV,same_item,schedule,schedule,1,train
+PR-0059,UPS 500kVA,500 kVA UPS Module,1,UPS-500,UPS-500,same_item,purchase_order,bid,1,test
+PR-0060,Diesel Generator 1.5MW,1500 kW DG Set,1,GEN-1.5MW,GEN-1.5MW,same_item,schedule,purchase_order,1,test
+PR-0061,Standby Genset 2 MW,Diesel Generator 2MW,1,GEN-2MW,GEN-2MW,same_item,schedule,schedule,1,val
+PR-0062,500 kVA UPS Module,UPS 500kVA,1,UPS-500,UPS-500,same_item,purchase_order,purchase_order,1,train
+PR-0063,500 TR Chiller,Water-cooled Chiller 500TR,1,CH-500,CH-500,same_item,bid,bid,1,test
+PR-0064,Static UPS 500kVA,500 kVA UPS Module,1,UPS-500,UPS-500,same_item,purchase_order,bid,1,train
+PR-0065,UPS 500kVA,500 kVA UPS Module,1,UPS-500,UPS-500,same_item,bid,purchase_order,1,train
+PR-0066,2.0 MVA Padmount XFMR,PMT 2000 kVA,1,TX-2000,TX-2000,same_item,schedule,purchase_order,1,train
+PR-0067,2000 kW DG Set,Diesel Generator 2MW,1,GEN-2MW,GEN-2MW,same_item,purchase_order,schedule,1,train
+PR-0068,CH-03 Chiller 500 ton,Water-cooled Chiller 500TR,1,CH-500,CH-500,same_item,schedule,schedule,1,test
+PR-0069,1500 kW DG Set,Standby Genset 1.5 MW,1,GEN-1.5MW,GEN-1.5MW,same_item,purchase_order,bid,1,train
+PR-0070,Pad-mount Transformer 2500kVA,2.5 MVA Padmount XFMR,1,TX-2500,TX-2500,same_item,bid,purchase_order,1,train
+PR-0071,2.5 MVA Padmount XFMR,Transformer TX-02 2500kVA,1,TX-2500,TX-2500,same_item,schedule,schedule,1,train
+PR-0072,MV Switchgear 15kV,MV SWGR 15kV,1,SWG-15KV,SWG-15KV,same_item,purchase_order,purchase_order,1,train
+PR-0073,PMT 2500 kVA,Transformer TX-02 2500kVA,1,TX-2500,TX-2500,same_item,schedule,schedule,1,train
+PR-0074,Busduct 2500 Amp,Busway 2500A,1,BUS-2500,BUS-2500,same_item,bid,bid,1,train
+PR-0075,38 kV Switchgear Lineup,MV SWGR 38kV,1,SWG-38KV,SWG-38KV,same_item,purchase_order,bid,1,train
+PR-0076,MV Switchgear 15kV,Elec Gear Delivery - SWGR 15kV,1,SWG-15KV,SWG-15KV,same_item,purchase_order,schedule,1,train
+PR-0077,Transformer TX-01 2000kVA,Pad-mount Transformer 2000kVA,1,TX-2000,TX-2000,same_item,schedule,schedule,1,train
+PR-0078,2000 kW DG Set,Standby Genset 2 MW,1,GEN-2MW,GEN-2MW,same_item,schedule,bid,1,train
+PR-0079,Busway 2500A,Busduct 2500 Amp,1,BUS-2500,BUS-2500,same_item,schedule,schedule,1,train
+PR-0080,Busduct 2500 Amp,Busway 2500A,1,BUS-2500,BUS-2500,same_item,bid,purchase_order,1,train
+PR-0081,MV SWGR 38kV,Medium Voltage Switchgear 38 kV,1,SWG-38KV,SWG-38KV,same_item,purchase_order,schedule,1,val
+PR-0082,Standby Genset 1.5 MW,1500 kW DG Set,1,GEN-1.5MW,GEN-1.5MW,same_item,purchase_order,bid,1,test
+PR-0083,1500 kW DG Set,Diesel Generator 1.5MW,1,GEN-1.5MW,GEN-1.5MW,same_item,bid,purchase_order,1,train
+PR-0084,Transformer TX-02 2500kVA,2.5 MVA Padmount XFMR,1,TX-2500,TX-2500,same_item,bid,bid,1,train
+PR-0085,CH-03 Chiller 500 ton,500 TR Chiller,1,CH-500,CH-500,same_item,schedule,purchase_order,1,train
+PR-0086,UPS 500kVA,Static UPS 500kVA,1,UPS-500,UPS-500,same_item,bid,purchase_order,1,val
+PR-0087,Busway 4000A,Busduct 4000 Amp,1,BUS-4000,BUS-4000,same_item,purchase_order,schedule,1,train
+PR-0088,4000 A Bus Duct,Busduct 4000 Amp,1,BUS-4000,BUS-4000,same_item,schedule,purchase_order,1,train
+PR-0089,Standby Genset 2 MW,GEN-02 Diesel 2MW,1,GEN-2MW,GEN-2MW,same_item,schedule,bid,1,train
+PR-0090,UPS 500kVA,UPS System 0.5 MVA,1,UPS-500,UPS-500,same_item,purchase_order,purchase_order,1,train
+PR-0091,UPS System 0.5 MVA,Static UPS 500kVA,1,UPS-500,UPS-500,same_item,schedule,purchase_order,1,train
+PR-0092,Busduct 4000 Amp,Sandwich Busway 4000A,1,BUS-4000,BUS-4000,same_item,schedule,bid,1,val
+PR-0093,MV SWGR 38kV,MV Switchgear 38kV,1,SWG-38KV,SWG-38KV,same_item,bid,bid,1,train
+PR-0094,MV SWGR 38kV,MV Switchgear 38kV,1,SWG-38KV,SWG-38KV,same_item,schedule,schedule,1,train
+PR-0095,Busway 4000A,Busduct 4000 Amp,1,BUS-4000,BUS-4000,same_item,schedule,purchase_order,1,val
+PR-0096,Sandwich Busway 4000A,Busduct 4000 Amp,1,BUS-4000,BUS-4000,same_item,schedule,schedule,1,val
+PR-0097,Standby Genset 1.5 MW,1500 kW DG Set,1,GEN-1.5MW,GEN-1.5MW,same_item,purchase_order,bid,1,train
+PR-0098,15 kV Metal-Clad Switchgear,Medium Voltage Switchgear (15 kV class),1,SWG-15KV,SWG-15KV,same_item,bid,schedule,1,test
+PR-0099,Pad-mount Transformer 2500kVA,Transformer TX-02 2500kVA,1,TX-2500,TX-2500,same_item,bid,schedule,1,val
+PR-0100,500 TR Chiller,CH-03 Chiller 500 ton,1,CH-500,CH-500,same_item,purchase_order,bid,1,test
+PR-0101,Diesel Generator 2MW,GEN-02 Diesel 2MW,1,GEN-2MW,GEN-2MW,same_item,bid,schedule,1,test
+PR-0102,Transformer TX-01 2000kVA,Pad-mount Transformer 2000kVA,1,TX-2000,TX-2000,same_item,purchase_order,schedule,1,val
+PR-0103,4000 A Bus Duct,Busduct 4000 Amp,1,BUS-4000,BUS-4000,same_item,purchase_order,schedule,1,val
+PR-0104,500 kVA UPS Module,UPS 500kVA,1,UPS-500,UPS-500,same_item,schedule,schedule,1,val
+PR-0105,15 kV Metal-Clad Switchgear,Elec Gear Delivery - SWGR 15kV,1,SWG-15KV,SWG-15KV,same_item,purchase_order,schedule,1,train
+PR-0106,15 kV Metal-Clad Switchgear,MV SWGR 15kV,1,SWG-15KV,SWG-15KV,same_item,purchase_order,purchase_order,1,train
+PR-0107,1500 kW DG Set,Standby Genset 1.5 MW,1,GEN-1.5MW,GEN-1.5MW,same_item,purchase_order,bid,1,train
+PR-0108,4000 A Bus Duct,Busway 4000A,1,BUS-4000,BUS-4000,same_item,bid,bid,1,train
+PR-0109,Water-cooled Chiller 500TR,500 TR Chiller,1,CH-500,CH-500,same_item,schedule,bid,1,train
+PR-0110,UPS System 0.5 MVA,500 kVA UPS Module,1,UPS-500,UPS-500,same_item,purchase_order,bid,1,val
+PR-0111,Diesel Generator 1.5MW,Standby Genset 1.5 MW,1,GEN-1.5MW,GEN-1.5MW,same_item,bid,schedule,1,train
+PR-0112,500 kVA UPS Module,Static UPS 500kVA,1,UPS-500,UPS-500,same_item,schedule,schedule,1,val
+PR-0113,Busduct 4000 Amp,Busway 4000A,1,BUS-4000,BUS-4000,same_item,bid,bid,1,test
+PR-0114,Busway 2500A,Busduct 2500 Amp,1,BUS-2500,BUS-2500,same_item,bid,purchase_order,1,val
+PR-0115,500 kVA UPS Module,Static UPS 500kVA,1,UPS-500,UPS-500,same_item,bid,schedule,1,train
+PR-0116,Centrifugal Chiller 500 TR,CH-03 Chiller 500 ton,1,CH-500,CH-500,same_item,purchase_order,schedule,1,val
+PR-0117,CH-03 Chiller 500 ton,Centrifugal Chiller 500 TR,1,CH-500,CH-500,same_item,schedule,schedule,1,train
+PR-0118,MV Switchgear 38kV,38 kV Switchgear Lineup,1,SWG-38KV,SWG-38KV,same_item,schedule,schedule,1,val
+PR-0119,1500 kW DG Set,Diesel Generator 1.5MW,1,GEN-1.5MW,GEN-1.5MW,same_item,bid,schedule,1,train
+PR-0120,38 kV Switchgear Lineup,MV SWGR 38kV,1,SWG-38KV,SWG-38KV,same_item,bid,schedule,1,test
+PR-0121,Water-cooled Chiller 500TR,Centrifugal Chiller 500 TR,1,CH-500,CH-500,same_item,schedule,schedule,1,val
+PR-0122,15 kV Metal-Clad Switchgear,MV SWGR 15kV,1,SWG-15KV,SWG-15KV,same_item,purchase_order,purchase_order,1,train
+PR-0123,Centrifugal Chiller 500 TR,CH-03 Chiller 500 ton,1,CH-500,CH-500,same_item,purchase_order,bid,1,train
+PR-0124,Diesel Generator 2MW,GEN-02 Diesel 2MW,1,GEN-2MW,GEN-2MW,same_item,schedule,schedule,1,train
+PR-0125,Busway 4000A,Busduct 4000 Amp,1,BUS-4000,BUS-4000,same_item,bid,bid,1,test
+PR-0126,500 TR Chiller,CH-03 Chiller 500 ton,1,CH-500,CH-500,same_item,bid,bid,1,test
+PR-0127,Busduct 2500 Amp,Busway 2500A,1,BUS-2500,BUS-2500,same_item,purchase_order,bid,1,train
+PR-0128,Medium Voltage Switchgear (15 kV class),15 kV Metal-Clad Switchgear,1,SWG-15KV,SWG-15KV,same_item,bid,schedule,1,train
+PR-0129,38 kV Switchgear Lineup,MV SWGR 38kV,1,SWG-38KV,SWG-38KV,same_item,bid,schedule,1,val
+PR-0130,Pad-mount Transformer 2000kVA,PMT 2000 kVA,1,TX-2000,TX-2000,same_item,purchase_order,purchase_order,1,train
+PR-0131,UPS 500kVA,Static UPS 500kVA,1,UPS-500,UPS-500,same_item,bid,bid,1,train
+PR-0132,Diesel Generator 2MW,GEN-02 Diesel 2MW,1,GEN-2MW,GEN-2MW,same_item,purchase_order,bid,1,val
+PR-0133,Standby Genset 2 MW,GEN-02 Diesel 2MW,1,GEN-2MW,GEN-2MW,same_item,purchase_order,purchase_order,1,train
+PR-0134,Static UPS 500kVA,500 kVA UPS Module,1,UPS-500,UPS-500,same_item,schedule,purchase_order,1,train
+PR-0135,Standby Genset 1.5 MW,1500 kW DG Set,1,GEN-1.5MW,GEN-1.5MW,same_item,schedule,schedule,1,val
+PR-0136,15 kV Metal-Clad Switchgear,MV Switchgear 15kV,1,SWG-15KV,SWG-15KV,same_item,purchase_order,schedule,1,val
+PR-0137,Diesel Generator 2MW,Standby Genset 2 MW,1,GEN-2MW,GEN-2MW,same_item,bid,purchase_order,1,train
+PR-0138,Pad-mount Transformer 2500kVA,Transformer TX-02 2500kVA,1,TX-2500,TX-2500,same_item,purchase_order,purchase_order,1,train
+PR-0139,Centrifugal Chiller 500 TR,500 TR Chiller,1,CH-500,CH-500,same_item,purchase_order,bid,1,train
+PR-0140,Busduct 4000 Amp,4000 A Bus Duct,1,BUS-4000,BUS-4000,same_item,purchase_order,bid,1,train
+PR-0141,500 TR Chiller,Water-cooled Chiller 500TR,1,CH-500,CH-500,same_item,purchase_order,purchase_order,1,train
+PR-0142,Elec Gear Delivery - SWGR 15kV,MV SWGR 15kV,1,SWG-15KV,SWG-15KV,same_item,bid,bid,1,train
+PR-0143,MV Switchgear 38kV,MV SWGR 38kV,1,SWG-38KV,SWG-38KV,same_item,bid,bid,1,train
+PR-0144,CH-03 Chiller 500 ton,Water-cooled Chiller 500TR,1,CH-500,CH-500,same_item,purchase_order,schedule,1,train
+PR-0145,1500 kW DG Set,Standby Genset 1.5 MW,1,GEN-1.5MW,GEN-1.5MW,same_item,bid,bid,1,train
+PR-0146,Medium Voltage Switchgear (15 kV class),MV Switchgear 15kV,1,SWG-15KV,SWG-15KV,same_item,bid,bid,1,train
+PR-0147,MV Switchgear 15kV,15 kV Metal-Clad Switchgear,1,SWG-15KV,SWG-15KV,same_item,purchase_order,schedule,1,train
+PR-0148,2500 A Bus Duct,Busway 2500A,1,BUS-2500,BUS-2500,same_item,schedule,bid,1,test
+PR-0149,Busduct 4000 Amp,4000 A Bus Duct,1,BUS-4000,BUS-4000,same_item,bid,bid,1,test
+PR-0150,4000 A Bus Duct,Busway 4000A,1,BUS-4000,BUS-4000,same_item,bid,schedule,1,train
+PR-0151,Diesel Generator 1.5MW,Standby Genset 1.5 MW,1,GEN-1.5MW,GEN-1.5MW,same_item,purchase_order,bid,1,test
+PR-0152,Elec Gear Delivery - SWGR 15kV,MV Switchgear 15kV,1,SWG-15KV,SWG-15KV,same_item,bid,bid,1,train
+PR-0153,UPS 500kVA,Static UPS 500kVA,1,UPS-500,UPS-500,same_item,schedule,purchase_order,1,test
+PR-0154,UPS System 0.5 MVA,Static UPS 500kVA,1,UPS-500,UPS-500,same_item,schedule,bid,1,val
+PR-0155,2000 kW DG Set,Diesel Generator 2MW,1,GEN-2MW,GEN-2MW,same_item,bid,purchase_order,1,train
+PR-0156,UPS System 0.5 MVA,Static UPS 500kVA,1,UPS-500,UPS-500,same_item,bid,purchase_order,1,train
+PR-0157,2.5 MVA Padmount XFMR,Transformer TX-02 2500kVA,1,TX-2500,TX-2500,same_item,purchase_order,bid,1,train
+PR-0158,Medium Voltage Switchgear 38 kV,38 kV Switchgear Lineup,1,SWG-38KV,SWG-38KV,same_item,purchase_order,purchase_order,1,train
+PR-0159,Pad-mount Transformer 2500kVA,PMT 2500 kVA,1,TX-2500,TX-2500,same_item,schedule,bid,1,train
+PR-0160,UPS System 0.5 MVA,Static UPS 500kVA,1,UPS-500,UPS-500,same_item,schedule,purchase_order,1,train
+PR-0161,GEN-02 Diesel 2MW,Diesel Generator 2MW,1,GEN-2MW,GEN-2MW,same_item,purchase_order,purchase_order,1,train
+PR-0162,Water-cooled Chiller 500TR,Centrifugal Chiller 500 TR,1,CH-500,CH-500,same_item,schedule,bid,1,val
+PR-0163,2.0 MVA Padmount XFMR,PMT 2000 kVA,1,TX-2000,TX-2000,same_item,bid,schedule,1,train
+PR-0164,38 kV Switchgear Lineup,MV Switchgear 38kV,1,SWG-38KV,SWG-38KV,same_item,bid,purchase_order,1,train
+PR-0165,MV Switchgear 38kV,Medium Voltage Switchgear 38 kV,1,SWG-38KV,SWG-38KV,same_item,schedule,bid,1,test
+PR-0166,Pad-mount Transformer 2000kVA,2.0 MVA Padmount XFMR,1,TX-2000,TX-2000,same_item,bid,purchase_order,1,test
+PR-0167,Water-cooled Chiller 500TR,Centrifugal Chiller 500 TR,1,CH-500,CH-500,same_item,bid,schedule,1,train
+PR-0168,Busduct 2500 Amp,Busway 2500A,1,BUS-2500,BUS-2500,same_item,purchase_order,purchase_order,1,train
+PR-0169,Busway 4000A,4000 A Bus Duct,1,BUS-4000,BUS-4000,same_item,purchase_order,purchase_order,1,train
+PR-0170,1500 kW DG Set,Diesel Generator 1.5MW,1,GEN-1.5MW,GEN-1.5MW,same_item,purchase_order,bid,1,train
+PR-0171,Busduct 2500 Amp,Busway 2500A,1,BUS-2500,BUS-2500,same_item,bid,bid,1,train
+PR-0172,Diesel Generator 1.5MW,Standby Genset 1.5 MW,1,GEN-1.5MW,GEN-1.5MW,same_item,bid,bid,1,train
+PR-0173,4000 A Bus Duct,Busway 4000A,1,BUS-4000,BUS-4000,same_item,schedule,bid,1,test
+PR-0174,Busduct 4000 Amp,Sandwich Busway 4000A,1,BUS-4000,BUS-4000,same_item,bid,purchase_order,1,train
+PR-0175,MV SWGR 38kV,Medium Voltage Switchgear 38 kV,1,SWG-38KV,SWG-38KV,same_item,bid,purchase_order,1,train
+PR-0176,2.0 MVA Padmount XFMR,PMT 2000 kVA,1,TX-2000,TX-2000,same_item,schedule,bid,1,train
+PR-0177,PMT 2500 kVA,2.5 MVA Padmount XFMR,1,TX-2500,TX-2500,same_item,purchase_order,purchase_order,1,train
+PR-0178,PMT 2000 kVA,Pad-mount Transformer 2000kVA,1,TX-2000,TX-2000,same_item,purchase_order,schedule,1,train
+PR-0179,500 kVA UPS Module,UPS 500kVA,1,UPS-500,UPS-500,same_item,schedule,schedule,1,train
+PR-0180,MV Switchgear 15kV,Medium Voltage Switchgear (15 kV class),1,SWG-15KV,SWG-15KV,same_item,schedule,schedule,1,train
+PR-0181,Transformer TX-02 2500kVA,2.5 MVA Padmount XFMR,1,TX-2500,TX-2500,same_item,schedule,purchase_order,1,val
+PR-0182,Transformer TX-01 2000kVA,PMT 2000 kVA,1,TX-2000,TX-2000,same_item,bid,purchase_order,1,train
+PR-0183,Busway 2500A,2500 A Bus Duct,1,BUS-2500,BUS-2500,same_item,bid,bid,1,train
+PR-0184,Standby Genset 1.5 MW,1500 kW DG Set,1,GEN-1.5MW,GEN-1.5MW,same_item,purchase_order,schedule,1,test
+PR-0185,Water-cooled Chiller 500TR,500 TR Chiller,1,CH-500,CH-500,same_item,schedule,purchase_order,1,train
+PR-0186,UPS 500kVA,UPS System 0.5 MVA,1,UPS-500,UPS-500,same_item,purchase_order,purchase_order,1,test
+PR-0187,UPS 500kVA,UPS System 0.5 MVA,1,UPS-500,UPS-500,same_item,schedule,bid,1,val
+PR-0188,Static UPS 500kVA,500 kVA UPS Module,1,UPS-500,UPS-500,same_item,bid,bid,1,train
+PR-0189,Transformer TX-02 2500kVA,2.5 MVA Padmount XFMR,1,TX-2500,TX-2500,same_item,purchase_order,schedule,1,train
+PR-0190,MV SWGR 38kV,Medium Voltage Switchgear 38 kV,1,SWG-38KV,SWG-38KV,same_item,purchase_order,purchase_order,1,train
+PR-0191,Pad-mount Transformer 2000kVA,PMT 2000 kVA,1,TX-2000,TX-2000,same_item,purchase_order,purchase_order,1,train
+PR-0192,4000 A Bus Duct,Sandwich Busway 4000A,1,BUS-4000,BUS-4000,same_item,bid,schedule,1,test
+PR-0193,Medium Voltage Switchgear 38 kV,MV SWGR 38kV,1,SWG-38KV,SWG-38KV,same_item,purchase_order,bid,1,train
+PR-0194,Transformer TX-02 2500kVA,Pad-mount Transformer 2500kVA,1,TX-2500,TX-2500,same_item,schedule,bid,1,train
+PR-0195,1500 kW DG Set,Standby Genset 1.5 MW,1,GEN-1.5MW,GEN-1.5MW,same_item,purchase_order,schedule,1,train
+PR-0196,2500 A Bus Duct,Busduct 2500 Amp,1,BUS-2500,BUS-2500,same_item,schedule,purchase_order,1,train
+PR-0197,Static UPS 500kVA,UPS 500kVA,1,UPS-500,UPS-500,same_item,schedule,purchase_order,1,train
+PR-0198,Pad-mount Transformer 2500kVA,PMT 2500 kVA,1,TX-2500,TX-2500,same_item,bid,purchase_order,1,train
+PR-0199,UPS System 0.5 MVA,Static UPS 500kVA,1,UPS-500,UPS-500,same_item,bid,schedule,1,val
+PR-0200,MV Switchgear 38kV,38 kV Switchgear Lineup,1,SWG-38KV,SWG-38KV,same_item,purchase_order,bid,1,test
+PR-0201,Elec Gear Delivery - SWGR 15kV,15 kV Metal-Clad Switchgear,1,SWG-15KV,SWG-15KV,same_item,purchase_order,schedule,1,train
+PR-0202,Pad-mount Transformer 2000kVA,2.0 MVA Padmount XFMR,1,TX-2000,TX-2000,same_item,schedule,purchase_order,1,test
+PR-0203,Diesel Generator 1.5MW,1500 kW DG Set,1,GEN-1.5MW,GEN-1.5MW,same_item,bid,schedule,1,val
+PR-0204,PMT 2000 kVA,2.0 MVA Padmount XFMR,1,TX-2000,TX-2000,same_item,purchase_order,schedule,1,train
+PR-0205,Pad-mount Transformer 2500kVA,PMT 2500 kVA,1,TX-2500,TX-2500,same_item,bid,bid,1,train
+PR-0206,Busway 2500A,Busduct 2500 Amp,1,BUS-2500,BUS-2500,same_item,purchase_order,bid,1,train
+PR-0207,PMT 2500 kVA,Pad-mount Transformer 2500kVA,1,TX-2500,TX-2500,same_item,purchase_order,bid,1,val
+PR-0208,Standby Genset 1.5 MW,Diesel Generator 1.5MW,1,GEN-1.5MW,GEN-1.5MW,same_item,schedule,bid,1,train
+PR-0209,15 kV Metal-Clad Switchgear,Medium Voltage Switchgear (15 kV class),1,SWG-15KV,SWG-15KV,same_item,schedule,purchase_order,1,train
+PR-0210,Diesel Generator 2MW,GEN-02 Diesel 2MW,1,GEN-2MW,GEN-2MW,same_item,bid,bid,1,train
+PR-0211,Standby Genset 1.5 MW,1500 kW DG Set,1,GEN-1.5MW,GEN-1.5MW,same_item,schedule,schedule,1,train
+PR-0212,Medium Voltage Switchgear 38 kV,MV Switchgear 38kV,1,SWG-38KV,SWG-38KV,same_item,schedule,schedule,1,train
+PR-0213,Transformer TX-02 2500kVA,PMT 2500 kVA,1,TX-2500,TX-2500,same_item,bid,purchase_order,1,val
+PR-0214,Medium Voltage Switchgear (15 kV class),MV Switchgear 15kV,1,SWG-15KV,SWG-15KV,same_item,bid,purchase_order,1,train
+PR-0215,Pad-mount Transformer 2000kVA,PMT 2000 kVA,1,TX-2000,TX-2000,same_item,schedule,bid,1,val
+PR-0216,2500 A Bus Duct,Busway 2500A,1,BUS-2500,BUS-2500,same_item,schedule,purchase_order,1,train
+PR-0217,Busduct 2500 Amp,2500 A Bus Duct,1,BUS-2500,BUS-2500,same_item,bid,bid,1,train
+PR-0218,2500 A Bus Duct,Busduct 2500 Amp,1,BUS-2500,BUS-2500,same_item,purchase_order,schedule,1,train
+PR-0219,2000 kW DG Set,GEN-02 Diesel 2MW,1,GEN-2MW,GEN-2MW,same_item,schedule,bid,1,train
+PR-0220,1500 kW DG Set,Standby Genset 1.5 MW,1,GEN-1.5MW,GEN-1.5MW,same_item,bid,schedule,1,test
+PR-0221,4000 A Bus Duct,Busduct 4000 Amp,1,BUS-4000,BUS-4000,same_item,purchase_order,schedule,1,train
+PR-0222,1500 kW DG Set,Diesel Generator 1.5MW,1,GEN-1.5MW,GEN-1.5MW,same_item,schedule,bid,1,train
+PR-0223,CH-03 Chiller 500 ton,Centrifugal Chiller 500 TR,1,CH-500,CH-500,same_item,bid,purchase_order,1,test
+PR-0224,Water-cooled Chiller 500TR,500 TR Chiller,1,CH-500,CH-500,same_item,purchase_order,schedule,1,train
+PR-0225,2500 A Bus Duct,Busduct 2500 Amp,1,BUS-2500,BUS-2500,same_item,purchase_order,schedule,1,train
+PR-0226,PMT 2500 kVA,Pad-mount Transformer 2500kVA,1,TX-2500,TX-2500,same_item,bid,purchase_order,1,train
+PR-0227,Switchgear-Main 15kV,15 kV Metal-Clad Switchgear,1,SWG-15KV,SWG-15KV,same_item,purchase_order,purchase_order,1,train
+PR-0228,MV SWGR 15kV,MV Switchgear 15kV,1,SWG-15KV,SWG-15KV,same_item,schedule,bid,1,train
+PR-0229,Elec Gear Delivery - SWGR 15kV,MV SWGR 15kV,1,SWG-15KV,SWG-15KV,same_item,bid,bid,1,train
+PR-0230,Busway 2500A,2500 A Bus Duct,1,BUS-2500,BUS-2500,same_item,purchase_order,bid,1,val
+PR-0231,15 kV Metal-Clad Switchgear,Switchgear-Main 15kV,1,SWG-15KV,SWG-15KV,same_item,purchase_order,bid,1,train
+PR-0232,CH-03 Chiller 500 ton,500 TR Chiller,1,CH-500,CH-500,same_item,bid,purchase_order,1,train
+PR-0233,PMT 2000 kVA,Transformer TX-01 2000kVA,1,TX-2000,TX-2000,same_item,bid,schedule,1,test
+PR-0234,38 kV Switchgear Lineup,MV Switchgear 38kV,1,SWG-38KV,SWG-38KV,same_item,purchase_order,schedule,1,train
+PR-0235,Busway 2500A,2500 A Bus Duct,1,BUS-2500,BUS-2500,same_item,purchase_order,purchase_order,1,train
+PR-0236,38 kV Switchgear Lineup,MV Switchgear 38kV,1,SWG-38KV,SWG-38KV,same_item,schedule,purchase_order,1,val
+PR-0237,UPS 500kVA,Static UPS 500kVA,1,UPS-500,UPS-500,same_item,schedule,schedule,1,train
+PR-0238,2.0 MVA Padmount XFMR,PMT 2000 kVA,1,TX-2000,TX-2000,same_item,bid,purchase_order,1,train
+PR-0239,Transformer TX-02 2500kVA,2.5 MVA Padmount XFMR,1,TX-2500,TX-2500,same_item,schedule,purchase_order,1,val
+PR-0240,38 kV Switchgear Lineup,MV Switchgear 38kV,1,SWG-38KV,SWG-38KV,same_item,schedule,bid,1,train
+PR-0241,Elec Gear Delivery - SWGR 15kV,Medium Voltage Switchgear (15 kV class),1,SWG-15KV,SWG-15KV,same_item,purchase_order,purchase_order,1,train
+PR-0242,Centrifugal Chiller 500 TR,Water-cooled Chiller 500TR,1,CH-500,CH-500,same_item,purchase_order,bid,1,train
+PR-0243,MV Switchgear 38kV,MV SWGR 38kV,1,SWG-38KV,SWG-38KV,same_item,bid,purchase_order,1,train
+PR-0244,500 kVA UPS Module,UPS 500kVA,1,UPS-500,UPS-500,same_item,bid,schedule,1,train
+PR-0245,MV SWGR 38kV,38 kV Switchgear Lineup,1,SWG-38KV,SWG-38KV,same_item,bid,schedule,1,val
+PR-0246,2.5 MVA Padmount XFMR,Pad-mount Transformer 2500kVA,1,TX-2500,TX-2500,same_item,schedule,schedule,1,train
+PR-0247,Transformer TX-01 2000kVA,PMT 2000 kVA,1,TX-2000,TX-2000,same_item,purchase_order,purchase_order,1,train
+PR-0248,Pad-mount Transformer 2000kVA,2.0 MVA Padmount XFMR,1,TX-2000,TX-2000,same_item,purchase_order,purchase_order,1,train
+PR-0249,MV SWGR 38kV,MV Switchgear 38kV,1,SWG-38KV,SWG-38KV,same_item,purchase_order,purchase_order,1,train
+PR-0250,1500 kW DG Set,Standby Genset 1.5 MW,1,GEN-1.5MW,GEN-1.5MW,same_item,schedule,bid,1,train
+PR-0251,Diesel Generator 1.5MW,1500 kW DG Set,1,GEN-1.5MW,GEN-1.5MW,same_item,schedule,schedule,1,train
+PR-0252,2000 kW DG Set,GEN-02 Diesel 2MW,1,GEN-2MW,GEN-2MW,same_item,purchase_order,bid,1,train
+PR-0253,Busduct 4000 Amp,4000 A Bus Duct,1,BUS-4000,BUS-4000,same_item,purchase_order,schedule,1,val
+PR-0254,Water-cooled Chiller 500TR,CH-03 Chiller 500 ton,1,CH-500,CH-500,same_item,bid,schedule,1,train
+PR-0255,MV SWGR 15kV,Elec Gear Delivery - SWGR 15kV,1,SWG-15KV,SWG-15KV,same_item,purchase_order,schedule,1,val
+PR-0256,Static UPS 500kVA,UPS System 0.5 MVA,1,UPS-500,UPS-500,same_item,bid,bid,1,train
+PR-0257,500 TR Chiller,CH-03 Chiller 500 ton,1,CH-500,CH-500,same_item,schedule,schedule,1,test
+PR-0258,Medium Voltage Switchgear (15 kV class),MV Switchgear 15kV,1,SWG-15KV,SWG-15KV,same_item,purchase_order,bid,1,train
+PR-0259,Medium Voltage Switchgear (15 kV class),Elec Gear Delivery - SWGR 15kV,1,SWG-15KV,SWG-15KV,same_item,bid,bid,1,train
+PR-0260,MV Switchgear 38kV,38 kV Switchgear Lineup,1,SWG-38KV,SWG-38KV,same_item,purchase_order,schedule,1,test
+PR-0261,1500 kW DG Set,Diesel Generator 1.5MW,1,GEN-1.5MW,GEN-1.5MW,same_item,purchase_order,purchase_order,1,test
+PR-0262,Elec Gear Delivery - SWGR 15kV,15 kV Metal-Clad Switchgear,1,SWG-15KV,SWG-15KV,same_item,schedule,schedule,1,train
+PR-0263,Static UPS 500kVA,500 kVA UPS Module,1,UPS-500,UPS-500,same_item,bid,purchase_order,1,train
+PR-0264,1500 kW DG Set,Standby Genset 1.5 MW,1,GEN-1.5MW,GEN-1.5MW,same_item,schedule,bid,1,train
+PR-0265,MV Switchgear 38kV,38 kV Switchgear Lineup,1,SWG-38KV,SWG-38KV,same_item,bid,bid,1,train
+PR-0266,Water-cooled Chiller 500TR,Centrifugal Chiller 500 TR,1,CH-500,CH-500,same_item,schedule,schedule,1,val
+PR-0267,2000 kW DG Set,Standby Genset 2 MW,1,GEN-2MW,GEN-2MW,same_item,purchase_order,purchase_order,1,train
+PR-0268,Standby Genset 1.5 MW,1500 kW DG Set,1,GEN-1.5MW,GEN-1.5MW,same_item,purchase_order,bid,1,val
+PR-0269,500 kVA UPS Module,Static UPS 500kVA,1,UPS-500,UPS-500,same_item,schedule,bid,1,val
+PR-0270,Elec Gear Delivery - SWGR 15kV,Medium Voltage Switchgear (15 kV class),1,SWG-15KV,SWG-15KV,same_item,bid,schedule,1,train
+PR-0271,CH-03 Chiller 500 ton,Water-cooled Chiller 500TR,1,CH-500,CH-500,same_item,schedule,bid,1,test
+PR-0272,Diesel Generator 1.5MW,1500 kW DG Set,1,GEN-1.5MW,GEN-1.5MW,same_item,schedule,bid,1,train
+PR-0273,GEN-02 Diesel 2MW,Standby Genset 2 MW,1,GEN-2MW,GEN-2MW,same_item,bid,purchase_order,1,train
+PR-0274,Pad-mount Transformer 2000kVA,Transformer TX-01 2000kVA,1,TX-2000,TX-2000,same_item,bid,schedule,1,train
+PR-0275,UPS 500kVA,500 kVA UPS Module,1,UPS-500,UPS-500,same_item,schedule,bid,1,test
+PR-0276,UPS System 0.5 MVA,UPS 500kVA,1,UPS-500,UPS-500,same_item,bid,schedule,1,train
+PR-0277,1500 kW DG Set,Diesel Generator 1.5MW,1,GEN-1.5MW,GEN-1.5MW,same_item,purchase_order,purchase_order,1,train
+PR-0278,Static UPS 500kVA,UPS System 0.5 MVA,1,UPS-500,UPS-500,same_item,bid,schedule,1,test
+PR-0279,Diesel Generator 2MW,GEN-02 Diesel 2MW,1,GEN-2MW,GEN-2MW,same_item,schedule,purchase_order,1,train
+PR-0280,2.0 MVA Padmount XFMR,Transformer TX-01 2000kVA,1,TX-2000,TX-2000,same_item,schedule,purchase_order,1,train
+PR-0281,UPS 500kVA,Static UPS 500kVA,1,UPS-500,UPS-500,same_item,schedule,bid,1,train
+PR-0282,Centrifugal Chiller 500 TR,CH-03 Chiller 500 ton,1,CH-500,CH-500,same_item,schedule,schedule,1,train
+PR-0283,Water-cooled Chiller 500TR,Centrifugal Chiller 500 TR,1,CH-500,CH-500,same_item,purchase_order,bid,1,test
+PR-0284,PMT 2500 kVA,Transformer TX-02 2500kVA,1,TX-2500,TX-2500,same_item,bid,purchase_order,1,train
+PR-0285,Switchgear-Main 15kV,MV SWGR 15kV,1,SWG-15KV,SWG-15KV,same_item,schedule,bid,1,test
+PR-0286,Busduct 2500 Amp,2500 A Bus Duct,1,BUS-2500,BUS-2500,same_item,schedule,purchase_order,1,test
+PR-0287,MV SWGR 38kV,Medium Voltage Switchgear 38 kV,1,SWG-38KV,SWG-38KV,same_item,bid,schedule,1,val
+PR-0288,Transformer TX-01 2000kVA,Pad-mount Transformer 2000kVA,1,TX-2000,TX-2000,same_item,schedule,bid,1,train
+PR-0289,1500 kW DG Set,Diesel Generator 1.5MW,1,GEN-1.5MW,GEN-1.5MW,same_item,bid,bid,1,train
+PR-0290,MV SWGR 15kV,Switchgear-Main 15kV,1,SWG-15KV,SWG-15KV,same_item,purchase_order,schedule,1,train
+PR-0291,Standby Genset 2 MW,Diesel Generator 2MW,1,GEN-2MW,GEN-2MW,same_item,bid,schedule,1,val
+PR-0292,Standby Genset 1.5 MW,Diesel Generator 1.5MW,1,GEN-1.5MW,GEN-1.5MW,same_item,bid,purchase_order,1,train
+PR-0293,Elec Gear Delivery - SWGR 15kV,MV SWGR 15kV,1,SWG-15KV,SWG-15KV,same_item,bid,bid,1,train
+PR-0294,Standby Genset 1.5 MW,1500 kW DG Set,1,GEN-1.5MW,GEN-1.5MW,same_item,bid,purchase_order,1,train
+PR-0295,Diesel Generator 1.5MW,1500 kW DG Set,1,GEN-1.5MW,GEN-1.5MW,same_item,purchase_order,bid,1,train
+PR-0296,Elec Gear Delivery - SWGR 15kV,MV Switchgear 15kV,1,SWG-15KV,SWG-15KV,same_item,bid,purchase_order,1,train
+PR-0297,Busduct 2500 Amp,2500 A Bus Duct,1,BUS-2500,BUS-2500,same_item,purchase_order,purchase_order,1,train
+PR-0298,Static UPS 500kVA,UPS 500kVA,1,UPS-500,UPS-500,same_item,purchase_order,schedule,1,val
+PR-0299,500 kVA UPS Module,UPS System 0.5 MVA,1,UPS-500,UPS-500,same_item,purchase_order,purchase_order,1,val
+PR-0300,MV Switchgear 15kV,15 kV Metal-Clad Switchgear,1,SWG-15KV,SWG-15KV,same_item,purchase_order,purchase_order,1,train
+PR-0301,4000 A Bus Duct,Sandwich Busway 4000A,1,BUS-4000,BUS-4000,same_item,purchase_order,bid,1,train
+PR-0302,Static UPS 500kVA,500 kVA UPS Module,1,UPS-500,UPS-500,same_item,bid,purchase_order,1,val
+PR-0303,Static UPS 500kVA,UPS 500kVA,1,UPS-500,UPS-500,same_item,bid,schedule,1,train
+PR-0304,PMT 2500 kVA,Transformer TX-02 2500kVA,1,TX-2500,TX-2500,same_item,bid,purchase_order,1,train
+PR-0305,Diesel Generator 1.5MW,1500 kW DG Set,1,GEN-1.5MW,GEN-1.5MW,same_item,bid,purchase_order,1,train
+PR-0306,500 TR Chiller,CH-03 Chiller 500 ton,1,CH-500,CH-500,same_item,purchase_order,purchase_order,1,train
+PR-0307,38 kV Switchgear Lineup,MV Switchgear 38kV,1,SWG-38KV,SWG-38KV,same_item,purchase_order,bid,1,train
+PR-0308,CH-03 Chiller 500 ton,Centrifugal Chiller 500 TR,1,CH-500,CH-500,same_item,schedule,purchase_order,1,test
+PR-0309,4000 A Bus Duct,Busway 4000A,1,BUS-4000,BUS-4000,same_item,bid,bid,1,train
+PR-0310,1500 kW DG Set,Standby Genset 1.5 MW,1,GEN-1.5MW,GEN-1.5MW,same_item,bid,schedule,1,train
+PR-0311,PMT 2500 kVA,Pad-mount Transformer 2500kVA,1,TX-2500,TX-2500,same_item,schedule,bid,1,train
+PR-0312,Standby Genset 2 MW,GEN-02 Diesel 2MW,1,GEN-2MW,GEN-2MW,same_item,schedule,schedule,1,train
+PR-0313,MV SWGR 15kV,Switchgear-Main 15kV,1,SWG-15KV,SWG-15KV,same_item,bid,purchase_order,1,train
+PR-0314,PMT 2000 kVA,2.0 MVA Padmount XFMR,1,TX-2000,TX-2000,same_item,schedule,purchase_order,1,val
+PR-0315,Medium Voltage Switchgear 38 kV,38 kV Switchgear Lineup,1,SWG-38KV,SWG-38KV,same_item,purchase_order,purchase_order,1,test
+PR-0316,1500 kW DG Set,Diesel Generator 1.5MW,1,GEN-1.5MW,GEN-1.5MW,same_item,schedule,bid,1,train
+PR-0317,Pad-mount Transformer 2000kVA,PMT 2000 kVA,1,TX-2000,TX-2000,same_item,purchase_order,purchase_order,1,train
+PR-0318,Busway 2500A,Busduct 2500 Amp,1,BUS-2500,BUS-2500,same_item,purchase_order,purchase_order,1,train
+PR-0319,Centrifugal Chiller 500 TR,500 TR Chiller,1,CH-500,CH-500,same_item,purchase_order,schedule,1,train
+PR-0320,Transformer TX-02 2500kVA,Pad-mount Transformer 2500kVA,1,TX-2500,TX-2500,same_item,schedule,schedule,1,train
+PR-0321,CH-03 Chiller 500 ton,Water-cooled Chiller 500TR,1,CH-500,CH-500,same_item,schedule,schedule,1,train
+PR-0322,Medium Voltage Switchgear (15 kV class),MV SWGR 15kV,1,SWG-15KV,SWG-15KV,same_item,schedule,schedule,1,train
+PR-0323,2.5 MVA Padmount XFMR,PMT 2500 kVA,1,TX-2500,TX-2500,same_item,bid,schedule,1,test
+PR-0324,2500 A Bus Duct,Busduct 2500 Amp,1,BUS-2500,BUS-2500,same_item,schedule,bid,1,test
+PR-0325,2.0 MVA Padmount XFMR,Pad-mount Transformer 2000kVA,1,TX-2000,TX-2000,same_item,schedule,bid,1,train
+PR-0326,Pad-mount Transformer 2000kVA,PMT 2000 kVA,1,TX-2000,TX-2000,same_item,bid,schedule,1,train
+PR-0327,Transformer TX-01 2000kVA,Pad-mount Transformer 2000kVA,1,TX-2000,TX-2000,same_item,schedule,schedule,1,test
+PR-0328,Standby Genset 1.5 MW,Diesel Generator 1.5MW,1,GEN-1.5MW,GEN-1.5MW,same_item,bid,bid,1,train
+PR-0329,PMT 2500 kVA,Pad-mount Transformer 2500kVA,1,TX-2500,TX-2500,same_item,bid,purchase_order,1,test
+PR-0330,Medium Voltage Switchgear (15 kV class),MV Switchgear 15kV,1,SWG-15KV,SWG-15KV,same_item,bid,schedule,1,val
+PR-0331,Diesel Generator 1.5MW,1500 kW DG Set,1,GEN-1.5MW,GEN-1.5MW,same_item,purchase_order,schedule,1,train
+PR-0332,500 kVA UPS Module,UPS 500kVA,1,UPS-500,UPS-500,same_item,bid,schedule,1,train
+PR-0333,15 kV Metal-Clad Switchgear,Switchgear-Main 15kV,1,SWG-15KV,SWG-15KV,same_item,purchase_order,purchase_order,1,train
+PR-0334,Medium Voltage Switchgear 38 kV,MV Switchgear 38kV,1,SWG-38KV,SWG-38KV,same_item,schedule,purchase_order,1,train
+PR-0335,Busway 2500A,Busduct 2500 Amp,1,BUS-2500,BUS-2500,same_item,purchase_order,purchase_order,1,train
+PR-0336,38 kV Switchgear Lineup,Medium Voltage Switchgear 38 kV,1,SWG-38KV,SWG-38KV,same_item,bid,schedule,1,train
+PR-0337,Medium Voltage Switchgear (15 kV class),Elec Gear Delivery - SWGR 15kV,1,SWG-15KV,SWG-15KV,same_item,purchase_order,schedule,1,train
+PR-0338,Diesel Generator 2MW,Standby Genset 2 MW,1,GEN-2MW,GEN-2MW,same_item,schedule,purchase_order,1,train
+PR-0339,CH-03 Chiller 500 ton,Water-cooled Chiller 500TR,1,CH-500,CH-500,same_item,purchase_order,schedule,1,train
+PR-0340,Busduct 2500 Amp,Busway 2500A,1,BUS-2500,BUS-2500,same_item,purchase_order,purchase_order,1,train
+PR-0341,Busduct 2500 Amp,Busway 2500A,1,BUS-2500,BUS-2500,same_item,schedule,purchase_order,1,train
+PR-0342,MV SWGR 38kV,MV Switchgear 38kV,1,SWG-38KV,SWG-38KV,same_item,purchase_order,schedule,1,train
+PR-0343,2.0 MVA Padmount XFMR,PMT 2000 kVA,1,TX-2000,TX-2000,same_item,purchase_order,schedule,1,train
+PR-0344,Centrifugal Chiller 500 TR,Water-cooled Chiller 500TR,1,CH-500,CH-500,same_item,bid,bid,1,test
+PR-0345,Standby Genset 1.5 MW,1500 kW DG Set,1,GEN-1.5MW,GEN-1.5MW,same_item,schedule,bid,1,train
+PR-0346,PMT 2000 kVA,Transformer TX-01 2000kVA,1,TX-2000,TX-2000,same_item,bid,bid,1,train
+PR-0347,2500 A Bus Duct,Busduct 2500 Amp,1,BUS-2500,BUS-2500,same_item,purchase_order,bid,1,train
+PR-0348,2.0 MVA Padmount XFMR,Pad-mount Transformer 2000kVA,1,TX-2000,TX-2000,same_item,bid,bid,1,train
+PR-0349,PMT 2500 kVA,Pad-mount Transformer 2500kVA,1,TX-2500,TX-2500,same_item,schedule,schedule,1,test
+PR-0350,Medium Voltage Switchgear 38 kV,MV SWGR 38kV,1,SWG-38KV,SWG-38KV,same_item,schedule,purchase_order,1,train
+PR-0351,Medium Voltage Switchgear 38 kV,MV Switchgear 15kV,0,SWG-38KV,SWG-15KV,hard_negative_same_family,schedule,bid,1,test
+PR-0352,Diesel Generator 1.5MW,Transformer TX-01 2000kVA,0,GEN-1.5MW,TX-2000,easy_negative,bid,schedule,1,val
+PR-0353,2500 A Bus Duct,Sandwich Busway 4000A,0,BUS-2500,BUS-4000,hard_negative_same_family,bid,schedule,1,train
+PR-0354,Static UPS 500kVA,Transformer TX-01 2000kVA,0,UPS-500,TX-2000,easy_negative,bid,schedule,1,train
+PR-0355,Diesel Generator 2MW,Diesel Generator 1.5MW,0,GEN-2MW,GEN-1.5MW,hard_negative_same_family,purchase_order,schedule,1,test
+PR-0356,Pad-mount Transformer 2500kVA,Centrifugal Chiller 500 TR,0,TX-2500,CH-500,easy_negative,bid,schedule,1,val
+PR-0357,Pad-mount Transformer 2000kVA,Pad-mount Transformer 2500kVA,0,TX-2000,TX-2500,hard_negative_same_family,bid,schedule,1,test
+PR-0358,Transformer TX-01 2000kVA,2.5 MVA Padmount XFMR,0,TX-2000,TX-2500,hard_negative_same_family,purchase_order,schedule,1,test
+PR-0359,Diesel Generator 2MW,Elec Gear Delivery - SWGR 15kV,0,GEN-2MW,SWG-15KV,easy_negative,bid,schedule,1,train
+PR-0360,38 kV Switchgear Lineup,MV Switchgear 15kV,0,SWG-38KV,SWG-15KV,hard_negative_same_family,purchase_order,schedule,1,train
+PR-0361,UPS 500kVA,Busway 4000A,0,UPS-500,BUS-4000,hard_negative_same_family,schedule,bid,1,val
+PR-0362,Medium Voltage Switchgear 38 kV,UPS System 0.5 MVA,0,SWG-38KV,UPS-500,easy_negative,schedule,schedule,1,train
+PR-0363,Pad-mount Transformer 2500kVA,Pad-mount Transformer 2000kVA,0,TX-2500,TX-2000,hard_negative_same_family,schedule,bid,1,train
+PR-0364,Diesel Generator 1.5MW,GEN-02 Diesel 2MW,0,GEN-1.5MW,GEN-2MW,hard_negative_same_family,bid,bid,1,val
+PR-0365,Standby Genset 2 MW,Diesel Generator 1.5MW,0,GEN-2MW,GEN-1.5MW,hard_negative_same_family,purchase_order,schedule,1,train
+PR-0366,2500 A Bus Duct,38 kV Switchgear Lineup,0,BUS-2500,SWG-38KV,easy_negative,bid,schedule,1,train
+PR-0367,Busduct 2500 Amp,Busduct 4000 Amp,0,BUS-2500,BUS-4000,hard_negative_same_family,bid,schedule,1,train
+PR-0368,Pad-mount Transformer 2000kVA,Elec Gear Delivery - SWGR 15kV,0,TX-2000,SWG-15KV,easy_negative,schedule,bid,1,train
+PR-0369,500 kVA UPS Module,Sandwich Busway 4000A,0,UPS-500,BUS-4000,hard_negative_same_family,bid,schedule,1,train
+PR-0370,Diesel Generator 1.5MW,Standby Genset 2 MW,0,GEN-1.5MW,GEN-2MW,hard_negative_same_family,bid,bid,1,train
+PR-0371,Busway 2500A,Sandwich Busway 4000A,0,BUS-2500,BUS-4000,hard_negative_same_family,purchase_order,purchase_order,1,train
+PR-0372,MV SWGR 15kV,MV Switchgear 38kV,0,SWG-15KV,SWG-38KV,hard_negative_same_family,bid,bid,1,val
+PR-0373,Standby Genset 1.5 MW,Busduct 4000 Amp,0,GEN-1.5MW,BUS-4000,easy_negative,schedule,purchase_order,1,train
+PR-0374,Standby Genset 1.5 MW,CH-03 Chiller 500 ton,0,GEN-1.5MW,CH-500,easy_negative,schedule,bid,1,train
+PR-0375,38 kV Switchgear Lineup,Busduct 2500 Amp,0,SWG-38KV,BUS-2500,easy_negative,purchase_order,bid,1,train
+PR-0376,Pad-mount Transformer 2500kVA,Medium Voltage Switchgear 38 kV,0,TX-2500,SWG-38KV,easy_negative,purchase_order,schedule,1,train
+PR-0377,Busduct 2500 Amp,1500 kW DG Set,0,BUS-2500,GEN-1.5MW,easy_negative,schedule,purchase_order,1,train
+PR-0378,1500 kW DG Set,2000 kW DG Set,0,GEN-1.5MW,GEN-2MW,hard_negative_same_family,purchase_order,purchase_order,1,train
+PR-0379,2.5 MVA Padmount XFMR,2000 kW DG Set,0,TX-2500,GEN-2MW,easy_negative,purchase_order,purchase_order,1,train
+PR-0380,Busduct 2500 Amp,2000 kW DG Set,0,BUS-2500,GEN-2MW,easy_negative,schedule,schedule,1,test
+PR-0381,Standby Genset 1.5 MW,Standby Genset 2 MW,0,GEN-1.5MW,GEN-2MW,hard_negative_same_family,purchase_order,schedule,1,test
+PR-0382,MV SWGR 15kV,38 kV Switchgear Lineup,0,SWG-15KV,SWG-38KV,hard_negative_same_family,bid,purchase_order,1,train
+PR-0383,Elec Gear Delivery - SWGR 15kV,38 kV Switchgear Lineup,0,SWG-15KV,SWG-38KV,hard_negative_same_family,bid,bid,1,test
+PR-0384,15 kV Metal-Clad Switchgear,CH-03 Chiller 500 ton,0,SWG-15KV,CH-500,easy_negative,bid,schedule,1,test
+PR-0385,Standby Genset 1.5 MW,GEN-02 Diesel 2MW,0,GEN-1.5MW,GEN-2MW,hard_negative_same_family,schedule,bid,1,test
+PR-0386,Medium Voltage Switchgear 38 kV,Elec Gear Delivery - SWGR 15kV,0,SWG-38KV,SWG-15KV,hard_negative_same_family,bid,bid,1,train
+PR-0387,Transformer TX-02 2500kVA,Diesel Generator 2MW,0,TX-2500,GEN-2MW,easy_negative,schedule,purchase_order,1,train
+PR-0388,1500 kW DG Set,PMT 2500 kVA,0,GEN-1.5MW,TX-2500,easy_negative,bid,schedule,1,test
+PR-0389,2.5 MVA Padmount XFMR,CH-03 Chiller 500 ton,0,TX-2500,CH-500,easy_negative,schedule,bid,1,train
+PR-0390,Centrifugal Chiller 500 TR,500 kVA UPS Module,0,CH-500,UPS-500,hard_negative_same_family,purchase_order,bid,1,train
+PR-0391,Busway 4000A,Busduct 2500 Amp,0,BUS-4000,BUS-2500,hard_negative_same_family,schedule,purchase_order,1,train
+PR-0392,MV Switchgear 38kV,MV Switchgear 15kV,0,SWG-38KV,SWG-15KV,hard_negative_same_family,schedule,schedule,1,train
+PR-0393,CH-03 Chiller 500 ton,UPS 500kVA,0,CH-500,UPS-500,hard_negative_same_family,purchase_order,purchase_order,1,train
+PR-0394,Standby Genset 1.5 MW,GEN-02 Diesel 2MW,0,GEN-1.5MW,GEN-2MW,hard_negative_same_family,schedule,schedule,1,train
+PR-0395,4000 A Bus Duct,2500 A Bus Duct,0,BUS-4000,BUS-2500,hard_negative_same_family,schedule,bid,1,val
+PR-0396,38 kV Switchgear Lineup,Elec Gear Delivery - SWGR 15kV,0,SWG-38KV,SWG-15KV,hard_negative_same_family,schedule,schedule,1,val
+PR-0397,2000 kW DG Set,Diesel Generator 1.5MW,0,GEN-2MW,GEN-1.5MW,hard_negative_same_family,purchase_order,schedule,1,train
+PR-0398,MV Switchgear 15kV,2000 kW DG Set,0,SWG-15KV,GEN-2MW,easy_negative,schedule,schedule,1,train
+PR-0399,Pad-mount Transformer 2500kVA,Centrifugal Chiller 500 TR,0,TX-2500,CH-500,easy_negative,schedule,schedule,1,val
+PR-0400,Busway 2500A,Sandwich Busway 4000A,0,BUS-2500,BUS-4000,hard_negative_same_family,purchase_order,bid,1,test
+PR-0401,4000 A Bus Duct,Busduct 2500 Amp,0,BUS-4000,BUS-2500,hard_negative_same_family,bid,bid,1,train
+PR-0402,PMT 2500 kVA,38 kV Switchgear Lineup,0,TX-2500,SWG-38KV,easy_negative,bid,purchase_order,1,val
+PR-0403,MV Switchgear 15kV,MV SWGR 38kV,0,SWG-15KV,SWG-38KV,hard_negative_same_family,schedule,purchase_order,1,train
+PR-0404,Standby Genset 1.5 MW,GEN-02 Diesel 2MW,0,GEN-1.5MW,GEN-2MW,easy_negative,bid,bid,1,test
+PR-0405,PMT 2000 kVA,Transformer TX-02 2500kVA,0,TX-2000,TX-2500,hard_negative_same_family,bid,bid,1,train
+PR-0406,2.0 MVA Padmount XFMR,Water-cooled Chiller 500TR,0,TX-2000,CH-500,easy_negative,purchase_order,purchase_order,1,train
+PR-0407,Water-cooled Chiller 500TR,UPS System 0.5 MVA,0,CH-500,UPS-500,hard_negative_same_family,schedule,schedule,1,train
+PR-0408,Static UPS 500kVA,Busway 4000A,0,UPS-500,BUS-4000,hard_negative_same_family,bid,bid,1,train
+PR-0409,Sandwich Busway 4000A,MV SWGR 15kV,0,BUS-4000,SWG-15KV,easy_negative,purchase_order,schedule,1,train
+PR-0410,2.0 MVA Padmount XFMR,PMT 2500 kVA,0,TX-2000,TX-2500,hard_negative_same_family,bid,schedule,1,train
+PR-0411,2.0 MVA Padmount XFMR,Pad-mount Transformer 2500kVA,0,TX-2000,TX-2500,hard_negative_same_family,schedule,bid,1,val
+PR-0412,Busway 4000A,Busduct 2500 Amp,0,BUS-4000,BUS-2500,hard_negative_same_family,schedule,schedule,1,train
+PR-0413,Medium Voltage Switchgear (15 kV class),MV Switchgear 38kV,0,SWG-15KV,SWG-38KV,hard_negative_same_family,purchase_order,schedule,1,train
+PR-0414,4000 A Bus Duct,Switchgear-Main 15kV,0,BUS-4000,SWG-15KV,easy_negative,bid,schedule,1,train
+PR-0415,Pad-mount Transformer 2000kVA,Busduct 4000 Amp,0,TX-2000,BUS-4000,easy_negative,bid,schedule,1,test
+PR-0416,Transformer TX-02 2500kVA,Pad-mount Transformer 2000kVA,0,TX-2500,TX-2000,hard_negative_same_family,schedule,schedule,1,val
+PR-0417,500 TR Chiller,Static UPS 500kVA,0,CH-500,UPS-500,hard_negative_same_family,bid,purchase_order,1,val
+PR-0418,Busway 2500A,38 kV Switchgear Lineup,0,BUS-2500,SWG-38KV,easy_negative,bid,purchase_order,1,train
+PR-0419,1500 kW DG Set,UPS System 0.5 MVA,0,GEN-1.5MW,UPS-500,easy_negative,schedule,purchase_order,1,train
+PR-0420,Diesel Generator 1.5MW,Standby Genset 2 MW,0,GEN-1.5MW,GEN-2MW,hard_negative_same_family,purchase_order,bid,1,val
+PR-0421,Water-cooled Chiller 500TR,500 kVA UPS Module,0,CH-500,UPS-500,hard_negative_same_family,purchase_order,bid,1,train
+PR-0422,500 TR Chiller,500 kVA UPS Module,0,CH-500,UPS-500,easy_negative,schedule,schedule,1,train
+PR-0423,MV SWGR 38kV,4000 A Bus Duct,0,SWG-38KV,BUS-4000,easy_negative,purchase_order,bid,1,train
+PR-0424,2500 A Bus Duct,UPS 500kVA,0,BUS-2500,UPS-500,easy_negative,bid,bid,1,train
+PR-0425,500 TR Chiller,Sandwich Busway 4000A,0,CH-500,BUS-4000,easy_negative,purchase_order,bid,1,train
+PR-0426,MV Switchgear 15kV,Pad-mount Transformer 2000kVA,0,SWG-15KV,TX-2000,easy_negative,bid,purchase_order,1,test
+PR-0427,2500 A Bus Duct,4000 A Bus Duct,0,BUS-2500,BUS-4000,hard_negative_same_family,bid,purchase_order,1,train
+PR-0428,Transformer TX-01 2000kVA,Transformer TX-02 2500kVA,0,TX-2000,TX-2500,hard_negative_same_family,purchase_order,schedule,1,test
+PR-0429,MV SWGR 15kV,Medium Voltage Switchgear 38 kV,0,SWG-15KV,SWG-38KV,hard_negative_same_family,schedule,purchase_order,1,val
+PR-0430,Medium Voltage Switchgear 38 kV,Medium Voltage Switchgear (15 kV class),0,SWG-38KV,SWG-15KV,hard_negative_same_family,purchase_order,purchase_order,1,train
+PR-0431,UPS 500kVA,2000 kW DG Set,0,UPS-500,GEN-2MW,easy_negative,schedule,schedule,1,train
+PR-0432,Pad-mount Transformer 2500kVA,1500 kW DG Set,0,TX-2500,GEN-1.5MW,easy_negative,bid,bid,1,train
+PR-0433,Standby Genset 1.5 MW,Standby Genset 2 MW,0,GEN-1.5MW,GEN-2MW,hard_negative_same_family,bid,bid,1,train
+PR-0434,Diesel Generator 2MW,1500 kW DG Set,0,GEN-2MW,GEN-1.5MW,hard_negative_same_family,purchase_order,bid,1,train
+PR-0435,MV Switchgear 15kV,Transformer TX-02 2500kVA,0,SWG-15KV,TX-2500,easy_negative,schedule,schedule,1,train
+PR-0436,Diesel Generator 2MW,Diesel Generator 1.5MW,0,GEN-2MW,GEN-1.5MW,hard_negative_same_family,bid,schedule,1,val
+PR-0437,Busduct 2500 Amp,Busduct 4000 Amp,0,BUS-2500,BUS-4000,hard_negative_same_family,schedule,bid,1,train
+PR-0438,Water-cooled Chiller 500TR,UPS System 0.5 MVA,0,CH-500,UPS-500,hard_negative_same_family,bid,bid,1,train
+PR-0439,Transformer TX-01 2000kVA,PMT 2500 kVA,0,TX-2000,TX-2500,hard_negative_same_family,schedule,schedule,1,test
+PR-0440,UPS System 0.5 MVA,Standby Genset 1.5 MW,0,UPS-500,GEN-1.5MW,easy_negative,schedule,purchase_order,1,test
+PR-0441,2500 A Bus Duct,UPS 500kVA,0,BUS-2500,UPS-500,easy_negative,purchase_order,purchase_order,1,test
+PR-0442,Transformer TX-02 2500kVA,Busduct 2500 Amp,0,TX-2500,BUS-2500,easy_negative,bid,purchase_order,1,train
+PR-0443,MV Switchgear 15kV,MV Switchgear 38kV,0,SWG-15KV,SWG-38KV,hard_negative_same_family,bid,purchase_order,1,train
+PR-0444,2.5 MVA Padmount XFMR,PMT 2000 kVA,0,TX-2500,TX-2000,hard_negative_same_family,purchase_order,schedule,1,train
+PR-0445,2.0 MVA Padmount XFMR,Switchgear-Main 15kV,0,TX-2000,SWG-15KV,easy_negative,schedule,bid,1,train
+PR-0446,PMT 2000 kVA,Diesel Generator 1.5MW,0,TX-2000,GEN-1.5MW,easy_negative,schedule,schedule,1,val
+PR-0447,UPS System 0.5 MVA,PMT 2000 kVA,0,UPS-500,TX-2000,easy_negative,purchase_order,bid,1,train
+PR-0448,2.0 MVA Padmount XFMR,Transformer TX-02 2500kVA,0,TX-2000,TX-2500,hard_negative_same_family,schedule,bid,1,train
+PR-0449,Busduct 2500 Amp,Busway 4000A,0,BUS-2500,BUS-4000,hard_negative_same_family,bid,purchase_order,1,train
+PR-0450,Transformer TX-01 2000kVA,Busway 2500A,0,TX-2000,BUS-2500,easy_negative,bid,schedule,1,train
+PR-0451,Medium Voltage Switchgear (15 kV class),38 kV Switchgear Lineup,0,SWG-15KV,SWG-38KV,hard_negative_same_family,purchase_order,bid,1,train
+PR-0452,4000 A Bus Duct,Standby Genset 1.5 MW,0,BUS-4000,GEN-1.5MW,easy_negative,purchase_order,bid,1,train
+PR-0453,Busway 2500A,UPS System 0.5 MVA,0,BUS-2500,UPS-500,easy_negative,bid,purchase_order,1,train
+PR-0454,Static UPS 500kVA,Busway 2500A,0,UPS-500,BUS-2500,easy_negative,purchase_order,bid,1,test
+PR-0455,PMT 2500 kVA,Transformer TX-01 2000kVA,0,TX-2500,TX-2000,hard_negative_same_family,bid,purchase_order,1,train
+PR-0456,500 kVA UPS Module,4000 A Bus Duct,0,UPS-500,BUS-4000,hard_negative_same_family,bid,purchase_order,1,train
+PR-0457,1500 kW DG Set,Diesel Generator 2MW,0,GEN-1.5MW,GEN-2MW,hard_negative_same_family,schedule,purchase_order,1,train
+PR-0458,Busway 4000A,2500 A Bus Duct,0,BUS-4000,BUS-2500,hard_negative_same_family,bid,bid,1,train
+PR-0459,Busduct 4000 Amp,Busway 2500A,0,BUS-4000,BUS-2500,hard_negative_same_family,purchase_order,purchase_order,1,train
+PR-0460,500 kVA UPS Module,Diesel Generator 1.5MW,0,UPS-500,GEN-1.5MW,easy_negative,schedule,schedule,1,val
+PR-0461,Transformer TX-01 2000kVA,PMT 2500 kVA,0,TX-2000,TX-2500,easy_negative,schedule,purchase_order,1,test
+PR-0462,1500 kW DG Set,Standby Genset 2 MW,0,GEN-1.5MW,GEN-2MW,hard_negative_same_family,purchase_order,schedule,1,val
+PR-0463,Busway 4000A,Busduct 2500 Amp,0,BUS-4000,BUS-2500,hard_negative_same_family,bid,bid,1,train
+PR-0464,Centrifugal Chiller 500 TR,Busway 2500A,0,CH-500,BUS-2500,easy_negative,bid,schedule,1,train
+PR-0465,Static UPS 500kVA,Sandwich Busway 4000A,0,UPS-500,BUS-4000,hard_negative_same_family,bid,purchase_order,1,train
+PR-0466,Medium Voltage Switchgear 38 kV,MV SWGR 15kV,0,SWG-38KV,SWG-15KV,hard_negative_same_family,purchase_order,bid,1,train
+PR-0467,MV SWGR 15kV,Busduct 2500 Amp,0,SWG-15KV,BUS-2500,easy_negative,purchase_order,schedule,1,train
+PR-0468,Busduct 2500 Amp,UPS System 0.5 MVA,0,BUS-2500,UPS-500,easy_negative,purchase_order,schedule,1,train
+PR-0469,Pad-mount Transformer 2500kVA,PMT 2000 kVA,0,TX-2500,TX-2000,hard_negative_same_family,bid,purchase_order,1,test
+PR-0470,Standby Genset 1.5 MW,PMT 2500 kVA,0,GEN-1.5MW,TX-2500,easy_negative,bid,purchase_order,1,train
+PR-0471,Busway 2500A,MV SWGR 38kV,0,BUS-2500,SWG-38KV,easy_negative,bid,schedule,1,train
+PR-0472,2.5 MVA Padmount XFMR,PMT 2000 kVA,0,TX-2500,TX-2000,hard_negative_same_family,bid,bid,1,val
+PR-0473,1500 kW DG Set,GEN-02 Diesel 2MW,0,GEN-1.5MW,GEN-2MW,hard_negative_same_family,schedule,bid,1,test
+PR-0474,Diesel Generator 2MW,Transformer TX-01 2000kVA,0,GEN-2MW,TX-2000,easy_negative,bid,schedule,1,train
+PR-0475,Centrifugal Chiller 500 TR,Static UPS 500kVA,0,CH-500,UPS-500,hard_negative_same_family,bid,bid,1,val
+PR-0476,Busduct 2500 Amp,Sandwich Busway 4000A,0,BUS-2500,BUS-4000,hard_negative_same_family,purchase_order,schedule,1,val
+PR-0477,500 kVA UPS Module,GEN-02 Diesel 2MW,0,UPS-500,GEN-2MW,easy_negative,bid,schedule,1,train
+PR-0478,4000 A Bus Duct,Diesel Generator 1.5MW,0,BUS-4000,GEN-1.5MW,easy_negative,purchase_order,schedule,1,train
+PR-0479,2.0 MVA Padmount XFMR,Transformer TX-02 2500kVA,0,TX-2000,TX-2500,hard_negative_same_family,schedule,schedule,1,test
+PR-0480,Transformer TX-02 2500kVA,Sandwich Busway 4000A,0,TX-2500,BUS-4000,easy_negative,bid,schedule,1,val
+PR-0481,MV SWGR 38kV,Sandwich Busway 4000A,0,SWG-38KV,BUS-4000,easy_negative,schedule,purchase_order,1,train
+PR-0482,500 TR Chiller,Static UPS 500kVA,0,CH-500,UPS-500,easy_negative,purchase_order,bid,1,train
+PR-0483,Diesel Generator 1.5MW,2000 kW DG Set,0,GEN-1.5MW,GEN-2MW,hard_negative_same_family,schedule,bid,1,train
+PR-0484,1500 kW DG Set,GEN-02 Diesel 2MW,0,GEN-1.5MW,GEN-2MW,hard_negative_same_family,schedule,schedule,1,train
+PR-0485,Pad-mount Transformer 2500kVA,Pad-mount Transformer 2000kVA,0,TX-2500,TX-2000,hard_negative_same_family,schedule,bid,1,train
+PR-0486,2.5 MVA Padmount XFMR,2.0 MVA Padmount XFMR,0,TX-2500,TX-2000,hard_negative_same_family,purchase_order,schedule,1,train
+PR-0487,MV SWGR 38kV,Medium Voltage Switchgear (15 kV class),0,SWG-38KV,SWG-15KV,easy_negative,bid,schedule,1,train
+PR-0488,Busduct 2500 Amp,Diesel Generator 2MW,0,BUS-2500,GEN-2MW,easy_negative,bid,schedule,1,test
+PR-0489,CH-03 Chiller 500 ton,UPS 500kVA,0,CH-500,UPS-500,hard_negative_same_family,bid,bid,1,train
+PR-0490,Static UPS 500kVA,2500 A Bus Duct,0,UPS-500,BUS-2500,easy_negative,bid,bid,1,val
+PR-0491,PMT 2000 kVA,Transformer TX-02 2500kVA,0,TX-2000,TX-2500,hard_negative_same_family,schedule,schedule,1,train
+PR-0492,Medium Voltage Switchgear 38 kV,MV SWGR 15kV,0,SWG-38KV,SWG-15KV,hard_negative_same_family,schedule,purchase_order,1,train
+PR-0493,Elec Gear Delivery - SWGR 15kV,GEN-02 Diesel 2MW,0,SWG-15KV,GEN-2MW,easy_negative,purchase_order,purchase_order,1,train
+PR-0494,UPS System 0.5 MVA,Busway 4000A,0,UPS-500,BUS-4000,hard_negative_same_family,bid,bid,1,train
+PR-0495,Standby Genset 2 MW,1500 kW DG Set,0,GEN-2MW,GEN-1.5MW,easy_negative,schedule,purchase_order,1,test
+PR-0496,2500 A Bus Duct,Busway 4000A,0,BUS-2500,BUS-4000,hard_negative_same_family,bid,bid,1,train
+PR-0497,4000 A Bus Duct,Busway 2500A,0,BUS-4000,BUS-2500,hard_negative_same_family,schedule,bid,1,train
+PR-0498,Transformer TX-01 2000kVA,2.5 MVA Padmount XFMR,0,TX-2000,TX-2500,hard_negative_same_family,schedule,schedule,1,train
+PR-0499,MV SWGR 38kV,Diesel Generator 2MW,0,SWG-38KV,GEN-2MW,easy_negative,purchase_order,schedule,1,test
+PR-0500,Transformer TX-01 2000kVA,Busway 4000A,0,TX-2000,BUS-4000,easy_negative,schedule,schedule,1,train
+PR-0501,UPS 500kVA,4000 A Bus Duct,0,UPS-500,BUS-4000,hard_negative_same_family,purchase_order,schedule,1,train
+PR-0502,Medium Voltage Switchgear (15 kV class),UPS System 0.5 MVA,0,SWG-15KV,UPS-500,easy_negative,schedule,schedule,1,val
+PR-0503,Medium Voltage Switchgear 38 kV,Medium Voltage Switchgear (15 kV class),0,SWG-38KV,SWG-15KV,hard_negative_same_family,purchase_order,purchase_order,1,val
+PR-0504,2500 A Bus Duct,Busway 4000A,0,BUS-2500,BUS-4000,hard_negative_same_family,purchase_order,bid,1,train
+PR-0505,Diesel Generator 2MW,Diesel Generator 1.5MW,0,GEN-2MW,GEN-1.5MW,hard_negative_same_family,bid,schedule,1,train
+PR-0506,UPS System 0.5 MVA,Busway 2500A,0,UPS-500,BUS-2500,easy_negative,schedule,purchase_order,1,test
+PR-0507,Busduct 2500 Amp,4000 A Bus Duct,0,BUS-2500,BUS-4000,hard_negative_same_family,schedule,purchase_order,1,train
+PR-0508,Medium Voltage Switchgear 38 kV,Centrifugal Chiller 500 TR,0,SWG-38KV,CH-500,easy_negative,bid,purchase_order,1,val
+PR-0509,Diesel Generator 2MW,Standby Genset 1.5 MW,0,GEN-2MW,GEN-1.5MW,hard_negative_same_family,purchase_order,bid,1,train
+PR-0510,Busduct 2500 Amp,Sandwich Busway 4000A,0,BUS-2500,BUS-4000,hard_negative_same_family,schedule,purchase_order,1,train
+PR-0511,Busduct 2500 Amp,Busway 4000A,0,BUS-2500,BUS-4000,hard_negative_same_family,schedule,schedule,1,train
+PR-0512,Sandwich Busway 4000A,Diesel Generator 1.5MW,0,BUS-4000,GEN-1.5MW,easy_negative,bid,purchase_order,1,train
+PR-0513,Diesel Generator 2MW,Diesel Generator 1.5MW,0,GEN-2MW,GEN-1.5MW,hard_negative_same_family,bid,purchase_order,1,train
+PR-0514,2000 kW DG Set,Medium Voltage Switchgear 38 kV,0,GEN-2MW,SWG-38KV,easy_negative,schedule,schedule,1,test
+PR-0515,Pad-mount Transformer 2000kVA,Medium Voltage Switchgear (15 kV class),0,TX-2000,SWG-15KV,easy_negative,purchase_order,schedule,1,val
+PR-0516,PMT 2500 kVA,PMT 2000 kVA,0,TX-2500,TX-2000,hard_negative_same_family,schedule,schedule,1,train
+PR-0517,MV SWGR 15kV,Medium Voltage Switchgear 38 kV,0,SWG-15KV,SWG-38KV,hard_negative_same_family,purchase_order,bid,1,train
+PR-0518,2.5 MVA Padmount XFMR,2.0 MVA Padmount XFMR,0,TX-2500,TX-2000,hard_negative_same_family,schedule,schedule,1,test
+PR-0519,UPS System 0.5 MVA,15 kV Metal-Clad Switchgear,0,UPS-500,SWG-15KV,easy_negative,bid,bid,1,train
+PR-0520,Sandwich Busway 4000A,Busduct 2500 Amp,0,BUS-4000,BUS-2500,hard_negative_same_family,purchase_order,bid,1,train
+PR-0521,Water-cooled Chiller 500TR,GEN-02 Diesel 2MW,0,CH-500,GEN-2MW,easy_negative,purchase_order,purchase_order,1,train
+PR-0522,Diesel Generator 2MW,Standby Genset 1.5 MW,0,GEN-2MW,GEN-1.5MW,hard_negative_same_family,bid,purchase_order,1,test
+PR-0523,Busway 2500A,Busway 4000A,0,BUS-2500,BUS-4000,hard_negative_same_family,schedule,bid,1,val
+PR-0524,Busduct 2500 Amp,38 kV Switchgear Lineup,0,BUS-2500,SWG-38KV,easy_negative,purchase_order,purchase_order,1,train
+PR-0525,UPS System 0.5 MVA,4000 A Bus Duct,0,UPS-500,BUS-4000,hard_negative_same_family,purchase_order,schedule,1,train
+PR-0526,2.0 MVA Padmount XFMR,500 kVA UPS Module,0,TX-2000,UPS-500,easy_negative,bid,purchase_order,1,val
+PR-0527,4000 A Bus Duct,Busway 2500A,0,BUS-4000,BUS-2500,hard_negative_same_family,bid,schedule,1,train
+PR-0528,Standby Genset 1.5 MW,Diesel Generator 2MW,0,GEN-1.5MW,GEN-2MW,hard_negative_same_family,schedule,schedule,1,test
+PR-0529,500 TR Chiller,UPS 500kVA,0,CH-500,UPS-500,hard_negative_same_family,schedule,schedule,1,val
+PR-0530,Water-cooled Chiller 500TR,500 kVA UPS Module,0,CH-500,UPS-500,hard_negative_same_family,bid,bid,1,train
+PR-0531,15 kV Metal-Clad Switchgear,2.5 MVA Padmount XFMR,0,SWG-15KV,TX-2500,easy_negative,bid,purchase_order,1,train
+PR-0532,Centrifugal Chiller 500 TR,500 kVA UPS Module,0,CH-500,UPS-500,hard_negative_same_family,bid,bid,1,train
+PR-0533,500 kVA UPS Module,Busduct 4000 Amp,0,UPS-500,BUS-4000,hard_negative_same_family,bid,schedule,1,train
+PR-0534,Standby Genset 1.5 MW,2000 kW DG Set,0,GEN-1.5MW,GEN-2MW,hard_negative_same_family,bid,schedule,1,train
+PR-0535,PMT 2000 kVA,PMT 2500 kVA,0,TX-2000,TX-2500,hard_negative_same_family,schedule,bid,1,test
+PR-0536,Transformer TX-02 2500kVA,Transformer TX-01 2000kVA,0,TX-2500,TX-2000,hard_negative_same_family,schedule,purchase_order,1,train
+PR-0537,UPS System 0.5 MVA,4000 A Bus Duct,0,UPS-500,BUS-4000,hard_negative_same_family,purchase_order,bid,1,train
+PR-0538,PMT 2000 kVA,Pad-mount Transformer 2500kVA,0,TX-2000,TX-2500,hard_negative_same_family,purchase_order,purchase_order,1,train
+PR-0539,38 kV Switchgear Lineup,MV SWGR 15kV,0,SWG-38KV,SWG-15KV,hard_negative_same_family,bid,purchase_order,1,val
+PR-0540,Busduct 2500 Amp,Busduct 4000 Amp,0,BUS-2500,BUS-4000,hard_negative_same_family,purchase_order,schedule,1,train
+PR-0541,38 kV Switchgear Lineup,MV SWGR 15kV,0,SWG-38KV,SWG-15KV,hard_negative_same_family,schedule,bid,1,train
+PR-0542,2000 kW DG Set,1500 kW DG Set,0,GEN-2MW,GEN-1.5MW,hard_negative_same_family,bid,schedule,1,train
+PR-0543,MV SWGR 15kV,Medium Voltage Switchgear 38 kV,0,SWG-15KV,SWG-38KV,hard_negative_same_family,purchase_order,purchase_order,1,train
+PR-0544,PMT 2000 kVA,Diesel Generator 1.5MW,0,TX-2000,GEN-1.5MW,easy_negative,purchase_order,schedule,1,train
+PR-0545,Water-cooled Chiller 500TR,Pad-mount Transformer 2000kVA,0,CH-500,TX-2000,easy_negative,purchase_order,schedule,1,train
+PR-0546,2.5 MVA Padmount XFMR,Transformer TX-01 2000kVA,0,TX-2500,TX-2000,hard_negative_same_family,purchase_order,bid,1,train
+PR-0547,Elec Gear Delivery - SWGR 15kV,MV SWGR 38kV,0,SWG-15KV,SWG-38KV,hard_negative_same_family,bid,bid,1,train
+PR-0548,38 kV Switchgear Lineup,Medium Voltage Switchgear (15 kV class),0,SWG-38KV,SWG-15KV,hard_negative_same_family,bid,purchase_order,1,train
+PR-0549,Pad-mount Transformer 2000kVA,Transformer TX-02 2500kVA,0,TX-2000,TX-2500,hard_negative_same_family,bid,bid,1,train
+PR-0550,CH-03 Chiller 500 ton,500 kVA UPS Module,0,CH-500,UPS-500,hard_negative_same_family,schedule,purchase_order,1,train
+PR-0551,Pad-mount Transformer 2500kVA,Busduct 4000 Amp,0,TX-2500,BUS-4000,easy_negative,schedule,purchase_order,1,test
+PR-0552,Busway 2500A,Busway 4000A,0,BUS-2500,BUS-4000,easy_negative,purchase_order,purchase_order,1,train
+PR-0553,Sandwich Busway 4000A,Busway 2500A,0,BUS-4000,BUS-2500,hard_negative_same_family,purchase_order,bid,1,test
+PR-0554,Pad-mount Transformer 2000kVA,2500 A Bus Duct,0,TX-2000,BUS-2500,easy_negative,schedule,purchase_order,1,train
+PR-0555,UPS System 0.5 MVA,Busduct 4000 Amp,0,UPS-500,BUS-4000,hard_negative_same_family,schedule,schedule,1,val
+PR-0556,UPS System 0.5 MVA,Transformer TX-01 2000kVA,0,UPS-500,TX-2000,easy_negative,bid,bid,1,train
+PR-0557,GEN-02 Diesel 2MW,Standby Genset 1.5 MW,0,GEN-2MW,GEN-1.5MW,hard_negative_same_family,schedule,purchase_order,1,val
+PR-0558,Diesel Generator 2MW,2.5 MVA Padmount XFMR,0,GEN-2MW,TX-2500,easy_negative,purchase_order,purchase_order,1,train
+PR-0559,UPS 500kVA,4000 A Bus Duct,0,UPS-500,BUS-4000,hard_negative_same_family,schedule,purchase_order,1,train
+PR-0560,Diesel Generator 1.5MW,2000 kW DG Set,0,GEN-1.5MW,GEN-2MW,hard_negative_same_family,schedule,purchase_order,1,train
+PR-0561,Transformer TX-02 2500kVA,Transformer TX-01 2000kVA,0,TX-2500,TX-2000,hard_negative_same_family,bid,bid,1,train
+PR-0562,CH-03 Chiller 500 ton,Static UPS 500kVA,0,CH-500,UPS-500,hard_negative_same_family,schedule,purchase_order,1,train
+PR-0563,Diesel Generator 1.5MW,2000 kW DG Set,0,GEN-1.5MW,GEN-2MW,easy_negative,bid,bid,1,test
+PR-0564,Busduct 4000 Amp,Busduct 2500 Amp,0,BUS-4000,BUS-2500,hard_negative_same_family,purchase_order,bid,1,test
+PR-0565,Standby Genset 2 MW,1500 kW DG Set,0,GEN-2MW,GEN-1.5MW,hard_negative_same_family,schedule,purchase_order,1,val
+PR-0566,2000 kW DG Set,Transformer TX-01 2000kVA,0,GEN-2MW,TX-2000,easy_negative,bid,schedule,1,train
+PR-0567,CH-03 Chiller 500 ton,Static UPS 500kVA,0,CH-500,UPS-500,hard_negative_same_family,bid,schedule,1,train
+PR-0568,GEN-02 Diesel 2MW,Diesel Generator 1.5MW,0,GEN-2MW,GEN-1.5MW,hard_negative_same_family,purchase_order,purchase_order,1,train
+PR-0569,MV Switchgear 15kV,Pad-mount Transformer 2000kVA,0,SWG-15KV,TX-2000,easy_negative,purchase_order,purchase_order,1,train
+PR-0570,2000 kW DG Set,1500 kW DG Set,0,GEN-2MW,GEN-1.5MW,hard_negative_same_family,purchase_order,purchase_order,1,train
+PR-0571,Medium Voltage Switchgear (15 kV class),MV Switchgear 38kV,0,SWG-15KV,SWG-38KV,hard_negative_same_family,schedule,bid,1,val
+PR-0572,GEN-02 Diesel 2MW,Diesel Generator 1.5MW,0,GEN-2MW,GEN-1.5MW,hard_negative_same_family,bid,purchase_order,1,train
+PR-0573,MV SWGR 38kV,Centrifugal Chiller 500 TR,0,SWG-38KV,CH-500,easy_negative,schedule,bid,1,train
+PR-0574,4000 A Bus Duct,Busway 2500A,0,BUS-4000,BUS-2500,hard_negative_same_family,bid,schedule,1,test
+PR-0575,Diesel Generator 2MW,Standby Genset 1.5 MW,0,GEN-2MW,GEN-1.5MW,hard_negative_same_family,purchase_order,purchase_order,1,val
+PR-0576,500 TR Chiller,UPS 500kVA,0,CH-500,UPS-500,easy_negative,purchase_order,purchase_order,1,train
+PR-0577,Standby Genset 1.5 MW,Busway 2500A,0,GEN-1.5MW,BUS-2500,easy_negative,purchase_order,purchase_order,1,test
+PR-0578,1500 kW DG Set,2.0 MVA Padmount XFMR,0,GEN-1.5MW,TX-2000,easy_negative,bid,bid,1,train
+PR-0579,MV Switchgear 15kV,Medium Voltage Switchgear 38 kV,0,SWG-15KV,SWG-38KV,hard_negative_same_family,bid,bid,1,train
+PR-0580,Standby Genset 1.5 MW,MV Switchgear 15kV,0,GEN-1.5MW,SWG-15KV,easy_negative,schedule,bid,1,test
+PR-0581,2500 A Bus Duct,Sandwich Busway 4000A,0,BUS-2500,BUS-4000,hard_negative_same_family,schedule,schedule,1,train
+PR-0582,Pad-mount Transformer 2500kVA,2.0 MVA Padmount XFMR,0,TX-2500,TX-2000,hard_negative_same_family,bid,bid,1,val
+PR-0583,2500 A Bus Duct,MV Switchgear 15kV,0,BUS-2500,SWG-15KV,easy_negative,bid,bid,1,train
+PR-0584,MV Switchgear 38kV,Elec Gear Delivery - SWGR 15kV,0,SWG-38KV,SWG-15KV,hard_negative_same_family,schedule,bid,1,train
+PR-0585,500 kVA UPS Module,Busway 4000A,0,UPS-500,BUS-4000,hard_negative_same_family,bid,purchase_order,1,train
+PR-0586,Busduct 4000 Amp,2500 A Bus Duct,0,BUS-4000,BUS-2500,hard_negative_same_family,purchase_order,purchase_order,1,test
+PR-0587,MV SWGR 15kV,MV SWGR 38kV,0,SWG-15KV,SWG-38KV,hard_negative_same_family,bid,purchase_order,1,train
+PR-0588,PMT 2500 kVA,PMT 2000 kVA,0,TX-2500,TX-2000,hard_negative_same_family,schedule,purchase_order,1,train
+PR-0589,4000 A Bus Duct,2500 A Bus Duct,0,BUS-4000,BUS-2500,hard_negative_same_family,schedule,purchase_order,1,val
+PR-0590,Sandwich Busway 4000A,2500 A Bus Duct,0,BUS-4000,BUS-2500,hard_negative_same_family,schedule,bid,1,train
+PR-0591,2500 A Bus Duct,Sandwich Busway 4000A,0,BUS-2500,BUS-4000,hard_negative_same_family,bid,bid,1,train
+PR-0592,2.0 MVA Padmount XFMR,Pad-mount Transformer 2500kVA,0,TX-2000,TX-2500,easy_negative,bid,schedule,1,train
+PR-0593,Diesel Generator 1.5MW,GEN-02 Diesel 2MW,0,GEN-1.5MW,GEN-2MW,hard_negative_same_family,schedule,schedule,1,train
+PR-0594,2500 A Bus Duct,4000 A Bus Duct,0,BUS-2500,BUS-4000,hard_negative_same_family,bid,bid,1,train
+PR-0595,2000 kW DG Set,CH-03 Chiller 500 ton,0,GEN-2MW,CH-500,easy_negative,purchase_order,schedule,1,train
+PR-0596,Busway 2500A,Diesel Generator 2MW,0,BUS-2500,GEN-2MW,easy_negative,bid,schedule,1,train
+PR-0597,PMT 2000 kVA,2.5 MVA Padmount XFMR,0,TX-2000,TX-2500,easy_negative,bid,schedule,1,train
+PR-0598,Diesel Generator 2MW,1500 kW DG Set,0,GEN-2MW,GEN-1.5MW,hard_negative_same_family,schedule,purchase_order,1,test
+PR-0599,Standby Genset 2 MW,Pad-mount Transformer 2500kVA,0,GEN-2MW,TX-2500,easy_negative,bid,purchase_order,1,train
+PR-0600,MV SWGR 15kV,38 kV Switchgear Lineup,0,SWG-15KV,SWG-38KV,hard_negative_same_family,bid,purchase_order,1,val
+PR-0601,1500 kW DG Set,Diesel Generator 2MW,0,GEN-1.5MW,GEN-2MW,hard_negative_same_family,schedule,bid,1,test
+PR-0602,Busduct 2500 Amp,Static UPS 500kVA,0,BUS-2500,UPS-500,easy_negative,schedule,bid,1,train
+PR-0603,1500 kW DG Set,2000 kW DG Set,0,GEN-1.5MW,GEN-2MW,hard_negative_same_family,bid,purchase_order,1,train
+PR-0604,Static UPS 500kVA,2500 A Bus Duct,0,UPS-500,BUS-2500,easy_negative,schedule,purchase_order,1,train
+PR-0605,PMT 2000 kVA,Pad-mount Transformer 2500kVA,0,TX-2000,TX-2500,hard_negative_same_family,schedule,bid,1,test
+PR-0606,Medium Voltage Switchgear (15 kV class),2500 A Bus Duct,0,SWG-15KV,BUS-2500,easy_negative,purchase_order,purchase_order,1,train
+PR-0607,4000 A Bus Duct,Busway 2500A,0,BUS-4000,BUS-2500,easy_negative,purchase_order,schedule,1,train
+PR-0608,Static UPS 500kVA,Transformer TX-01 2000kVA,0,UPS-500,TX-2000,easy_negative,purchase_order,schedule,1,train
+PR-0609,MV SWGR 38kV,MV SWGR 15kV,0,SWG-38KV,SWG-15KV,hard_negative_same_family,bid,schedule,1,test
+PR-0610,Medium Voltage Switchgear 38 kV,Static UPS 500kVA,0,SWG-38KV,UPS-500,easy_negative,schedule,bid,1,train
+PR-0611,MV SWGR 15kV,MV Switchgear 38kV,0,SWG-15KV,SWG-38KV,hard_negative_same_family,bid,purchase_order,1,train
+PR-0612,Diesel Generator 1.5MW,Busduct 2500 Amp,0,GEN-1.5MW,BUS-2500,easy_negative,schedule,purchase_order,1,train
+PR-0613,Diesel Generator 1.5MW,MV SWGR 38kV,0,GEN-1.5MW,SWG-38KV,easy_negative,purchase_order,purchase_order,1,test
+PR-0614,UPS System 0.5 MVA,4000 A Bus Duct,0,UPS-500,BUS-4000,easy_negative,bid,schedule,1,val
+PR-0615,2500 A Bus Duct,4000 A Bus Duct,0,BUS-2500,BUS-4000,easy_negative,purchase_order,bid,1,val
+PR-0616,2000 kW DG Set,Diesel Generator 1.5MW,0,GEN-2MW,GEN-1.5MW,hard_negative_same_family,bid,purchase_order,1,train
+PR-0617,CH-03 Chiller 500 ton,UPS System 0.5 MVA,0,CH-500,UPS-500,hard_negative_same_family,schedule,schedule,1,val
+PR-0618,Transformer TX-01 2000kVA,38 kV Switchgear Lineup,0,TX-2000,SWG-38KV,easy_negative,purchase_order,purchase_order,1,train
+PR-0619,PMT 2500 kVA,Transformer TX-01 2000kVA,0,TX-2500,TX-2000,hard_negative_same_family,purchase_order,purchase_order,1,val
+PR-0620,Standby Genset 1.5 MW,GEN-02 Diesel 2MW,0,GEN-1.5MW,GEN-2MW,hard_negative_same_family,bid,schedule,1,train
+PR-0621,UPS 500kVA,Water-cooled Chiller 500TR,0,UPS-500,CH-500,easy_negative,bid,bid,1,train
+PR-0622,PMT 2000 kVA,2.5 MVA Padmount XFMR,0,TX-2000,TX-2500,hard_negative_same_family,purchase_order,purchase_order,1,val
+PR-0623,Standby Genset 1.5 MW,Diesel Generator 2MW,0,GEN-1.5MW,GEN-2MW,hard_negative_same_family,purchase_order,purchase_order,1,train
+PR-0624,MV SWGR 15kV,Medium Voltage Switchgear 38 kV,0,SWG-15KV,SWG-38KV,hard_negative_same_family,schedule,bid,1,train
+PR-0625,MV SWGR 38kV,Medium Voltage Switchgear (15 kV class),0,SWG-38KV,SWG-15KV,hard_negative_same_family,purchase_order,purchase_order,1,train
+PR-0626,MV SWGR 38kV,Diesel Generator 1.5MW,0,SWG-38KV,GEN-1.5MW,easy_negative,purchase_order,schedule,1,train
+PR-0627,Centrifugal Chiller 500 TR,MV Switchgear 15kV,0,CH-500,SWG-15KV,easy_negative,purchase_order,schedule,1,train
+PR-0628,Switchgear-Main 15kV,4000 A Bus Duct,0,SWG-15KV,BUS-4000,easy_negative,bid,bid,1,train
+PR-0629,Pad-mount Transformer 2000kVA,UPS System 0.5 MVA,0,TX-2000,UPS-500,easy_negative,purchase_order,schedule,1,train
+PR-0630,Static UPS 500kVA,Busduct 4000 Amp,0,UPS-500,BUS-4000,hard_negative_same_family,bid,schedule,1,train
+PR-0631,1500 kW DG Set,2000 kW DG Set,0,GEN-1.5MW,GEN-2MW,hard_negative_same_family,bid,schedule,1,val
+PR-0632,Standby Genset 2 MW,Standby Genset 1.5 MW,0,GEN-2MW,GEN-1.5MW,hard_negative_same_family,schedule,bid,1,test
+PR-0633,Busway 4000A,Medium Voltage Switchgear (15 kV class),0,BUS-4000,SWG-15KV,easy_negative,bid,schedule,1,val
+PR-0634,PMT 2500 kVA,Pad-mount Transformer 2000kVA,0,TX-2500,TX-2000,hard_negative_same_family,bid,bid,1,test
+PR-0635,Water-cooled Chiller 500TR,MV Switchgear 15kV,0,CH-500,SWG-15KV,easy_negative,purchase_order,bid,1,val
+PR-0636,Diesel Generator 2MW,Diesel Generator 1.5MW,0,GEN-2MW,GEN-1.5MW,hard_negative_same_family,bid,purchase_order,1,test
+PR-0637,Elec Gear Delivery - SWGR 15kV,GEN-02 Diesel 2MW,0,SWG-15KV,GEN-2MW,easy_negative,schedule,schedule,1,train
+PR-0638,Transformer TX-01 2000kVA,Transformer TX-02 2500kVA,0,TX-2000,TX-2500,hard_negative_same_family,purchase_order,schedule,1,train
+PR-0639,CH-03 Chiller 500 ton,500 kVA UPS Module,0,CH-500,UPS-500,hard_negative_same_family,bid,purchase_order,1,test
+PR-0640,2.0 MVA Padmount XFMR,Pad-mount Transformer 2500kVA,0,TX-2000,TX-2500,hard_negative_same_family,purchase_order,bid,1,test
+PR-0641,500 TR Chiller,2000 kW DG Set,0,CH-500,GEN-2MW,easy_negative,schedule,schedule,1,train
+PR-0642,Busway 2500A,Centrifugal Chiller 500 TR,0,BUS-2500,CH-500,easy_negative,purchase_order,bid,1,train
+PR-0643,PMT 2000 kVA,Pad-mount Transformer 2500kVA,0,TX-2000,TX-2500,hard_negative_same_family,schedule,schedule,1,train
+PR-0644,UPS 500kVA,GEN-02 Diesel 2MW,0,UPS-500,GEN-2MW,easy_negative,purchase_order,bid,1,train
+PR-0645,Busduct 4000 Amp,2000 kW DG Set,0,BUS-4000,GEN-2MW,easy_negative,purchase_order,purchase_order,1,val
+PR-0646,38 kV Switchgear Lineup,Transformer TX-02 2500kVA,0,SWG-38KV,TX-2500,easy_negative,purchase_order,bid,1,train
+PR-0647,Transformer TX-01 2000kVA,PMT 2500 kVA,0,TX-2000,TX-2500,hard_negative_same_family,purchase_order,schedule,1,train
+PR-0648,PMT 2000 kVA,2.5 MVA Padmount XFMR,0,TX-2000,TX-2500,hard_negative_same_family,bid,bid,1,train
+PR-0649,Pad-mount Transformer 2000kVA,2.5 MVA Padmount XFMR,0,TX-2000,TX-2500,hard_negative_same_family,purchase_order,schedule,1,train
+PR-0650,15 kV Metal-Clad Switchgear,MV Switchgear 38kV,0,SWG-15KV,SWG-38KV,hard_negative_same_family,purchase_order,schedule,1,train
+PR-0651,2.0 MVA Padmount XFMR,Transformer TX-02 2500kVA,0,TX-2000,TX-2500,hard_negative_same_family,schedule,bid,1,train
+PR-0652,1500 kW DG Set,Diesel Generator 2MW,0,GEN-1.5MW,GEN-2MW,easy_negative,schedule,schedule,1,train
+PR-0653,500 TR Chiller,500 kVA UPS Module,0,CH-500,UPS-500,hard_negative_same_family,purchase_order,purchase_order,1,train
+PR-0654,Diesel Generator 2MW,Pad-mount Transformer 2500kVA,0,GEN-2MW,TX-2500,easy_negative,purchase_order,bid,1,train
+PR-0655,Diesel Generator 2MW,1500 kW DG Set,0,GEN-2MW,GEN-1.5MW,hard_negative_same_family,purchase_order,bid,1,val
+PR-0656,2500 A Bus Duct,Busway 4000A,0,BUS-2500,BUS-4000,hard_negative_same_family,schedule,bid,1,val
+PR-0657,15 kV Metal-Clad Switchgear,Standby Genset 2 MW,0,SWG-15KV,GEN-2MW,easy_negative,schedule,schedule,1,train
+PR-0658,Pad-mount Transformer 2000kVA,2500 A Bus Duct,0,TX-2000,BUS-2500,easy_negative,bid,bid,1,train
+PR-0659,4000 A Bus Duct,GEN-02 Diesel 2MW,0,BUS-4000,GEN-2MW,easy_negative,bid,purchase_order,1,train
+PR-0660,Diesel Generator 2MW,Standby Genset 1.5 MW,0,GEN-2MW,GEN-1.5MW,hard_negative_same_family,purchase_order,purchase_order,1,train
+PR-0661,Busway 4000A,MV SWGR 15kV,0,BUS-4000,SWG-15KV,easy_negative,purchase_order,purchase_order,1,train
+PR-0662,Busduct 2500 Amp,500 kVA UPS Module,0,BUS-2500,UPS-500,easy_negative,schedule,bid,1,train
+PR-0663,2500 A Bus Duct,Busduct 4000 Amp,0,BUS-2500,BUS-4000,hard_negative_same_family,schedule,purchase_order,1,test
+PR-0664,1500 kW DG Set,Standby Genset 2 MW,0,GEN-1.5MW,GEN-2MW,hard_negative_same_family,purchase_order,schedule,1,train
+PR-0665,Diesel Generator 1.5MW,Static UPS 500kVA,0,GEN-1.5MW,UPS-500,easy_negative,schedule,schedule,1,test
+PR-0666,MV SWGR 38kV,15 kV Metal-Clad Switchgear,0,SWG-38KV,SWG-15KV,hard_negative_same_family,bid,bid,1,train
+PR-0667,Switchgear-Main 15kV,38 kV Switchgear Lineup,0,SWG-15KV,SWG-38KV,easy_negative,bid,schedule,1,val
+PR-0668,Sandwich Busway 4000A,Busway 2500A,0,BUS-4000,BUS-2500,hard_negative_same_family,purchase_order,purchase_order,1,val
+PR-0669,Diesel Generator 1.5MW,Standby Genset 2 MW,0,GEN-1.5MW,GEN-2MW,hard_negative_same_family,purchase_order,bid,1,val
+PR-0670,Pad-mount Transformer 2000kVA,Pad-mount Transformer 2500kVA,0,TX-2000,TX-2500,hard_negative_same_family,schedule,schedule,1,train
+PR-0671,2000 kW DG Set,1500 kW DG Set,0,GEN-2MW,GEN-1.5MW,hard_negative_same_family,purchase_order,schedule,1,train
+PR-0672,Busway 2500A,1500 kW DG Set,0,BUS-2500,GEN-1.5MW,easy_negative,purchase_order,bid,1,train
+PR-0673,Static UPS 500kVA,Sandwich Busway 4000A,0,UPS-500,BUS-4000,hard_negative_same_family,purchase_order,bid,1,train
+PR-0674,2500 A Bus Duct,Busduct 4000 Amp,0,BUS-2500,BUS-4000,hard_negative_same_family,bid,schedule,1,train
+PR-0675,MV Switchgear 38kV,2500 A Bus Duct,0,SWG-38KV,BUS-2500,easy_negative,purchase_order,purchase_order,1,test
+PR-0676,PMT 2000 kVA,Pad-mount Transformer 2500kVA,0,TX-2000,TX-2500,hard_negative_same_family,bid,schedule,1,test
+PR-0677,UPS System 0.5 MVA,Busway 4000A,0,UPS-500,BUS-4000,hard_negative_same_family,bid,purchase_order,1,train
+PR-0678,500 kVA UPS Module,Busway 4000A,0,UPS-500,BUS-4000,hard_negative_same_family,purchase_order,bid,1,test
+PR-0679,Transformer TX-01 2000kVA,MV Switchgear 38kV,0,TX-2000,SWG-38KV,easy_negative,bid,purchase_order,1,test
+PR-0680,PMT 2500 kVA,Standby Genset 1.5 MW,0,TX-2500,GEN-1.5MW,easy_negative,bid,schedule,1,train
+PR-0681,1500 kW DG Set,2000 kW DG Set,0,GEN-1.5MW,GEN-2MW,hard_negative_same_family,schedule,schedule,1,test
+PR-0682,Diesel Generator 2MW,2500 A Bus Duct,0,GEN-2MW,BUS-2500,easy_negative,schedule,purchase_order,1,train
+PR-0683,Water-cooled Chiller 500TR,500 kVA UPS Module,0,CH-500,UPS-500,hard_negative_same_family,purchase_order,schedule,1,train
+PR-0684,GEN-02 Diesel 2MW,Transformer TX-02 2500kVA,0,GEN-2MW,TX-2500,easy_negative,schedule,bid,1,val
+PR-0685,Diesel Generator 2MW,Diesel Generator 1.5MW,0,GEN-2MW,GEN-1.5MW,hard_negative_same_family,bid,bid,1,train
+PR-0686,UPS 500kVA,4000 A Bus Duct,0,UPS-500,BUS-4000,hard_negative_same_family,schedule,schedule,1,train
+PR-0687,2.0 MVA Padmount XFMR,Busduct 4000 Amp,0,TX-2000,BUS-4000,easy_negative,purchase_order,bid,1,train
+PR-0688,Busway 4000A,Busway 2500A,0,BUS-4000,BUS-2500,easy_negative,purchase_order,schedule,1,train
+PR-0689,UPS 500kVA,Busway 4000A,0,UPS-500,BUS-4000,hard_negative_same_family,schedule,schedule,1,val
+PR-0690,500 TR Chiller,500 kVA UPS Module,0,CH-500,UPS-500,hard_negative_same_family,purchase_order,bid,1,train
+PR-0691,CH-03 Chiller 500 ton,Busduct 4000 Amp,0,CH-500,BUS-4000,easy_negative,purchase_order,purchase_order,1,train
+PR-0692,Standby Genset 1.5 MW,MV Switchgear 15kV,0,GEN-1.5MW,SWG-15KV,easy_negative,bid,purchase_order,1,test
+PR-0693,4000 A Bus Duct,UPS System 0.5 MVA,0,BUS-4000,UPS-500,easy_negative,purchase_order,purchase_order,1,train
+PR-0694,Diesel Generator 1.5MW,Diesel Generator 2MW,0,GEN-1.5MW,GEN-2MW,hard_negative_same_family,bid,schedule,1,test
+PR-0695,2500 A Bus Duct,Sandwich Busway 4000A,0,BUS-2500,BUS-4000,easy_negative,bid,bid,1,train
+PR-0696,Busway 2500A,Busduct 4000 Amp,0,BUS-2500,BUS-4000,hard_negative_same_family,purchase_order,schedule,1,val
+PR-0697,MV SWGR 38kV,GEN-02 Diesel 2MW,0,SWG-38KV,GEN-2MW,easy_negative,schedule,bid,1,train
+PR-0698,UPS 500kVA,MV SWGR 15kV,0,UPS-500,SWG-15KV,easy_negative,bid,purchase_order,1,train
+PR-0699,2.0 MVA Padmount XFMR,Elec Gear Delivery - SWGR 15kV,0,TX-2000,SWG-15KV,easy_negative,purchase_order,purchase_order,1,train
+PR-0700,1500 kW DG Set,Standby Genset 2 MW,0,GEN-1.5MW,GEN-2MW,hard_negative_same_family,bid,purchase_order,1,train

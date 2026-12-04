@@ -1,0 +1,37 @@
+{
+  "task": "same item across documents",
+  "data_hash": "4fa03642a1d5ff43",
+  "algorithm": "logistic regression on string/numeric agreement features",
+  "features": [
+    "string_similarity",
+    "token_jaccard",
+    "shares_number",
+    "same_numbers",
+    "conflicting_numbers"
+  ],
+  "baseline": "ask the user",
+  "metrics": {
+    "f1": 0.967741935483871,
+    "ece_raw": 0.0926392105320707,
+    "ece_calibrated": 0.10808339027520064,
+    "calibrator": "sigmoid",
+    "calibrator_passed_gate": false
+  },
+  "gates": {
+    "F1 >= 0.85": true
+  },
+  "passed_gate": true,
+  "limitations": "No embedding feature or LLM tie-break yet. Its probability calibrator failed ECE <= 0.08, so probabilities are shown uncalibrated (flagged in reports/calibration.md).",
+  "name": "item_matcher",
+  "version": "1.0.0",
+  "trained_at": "2026-12-04T06:39:46+00:00",
+  "library_versions": {
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.3",
+    "lightgbm": "4.7.0"
+  },
+  "seed": 42,
+  "artifact_key": "item_matcher/1.0.0/model.pkl",
+  "gate_enforced": true,
+  "active": true
+}

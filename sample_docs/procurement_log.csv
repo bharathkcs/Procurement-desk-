@@ -1,0 +1,4 @@
+item_code,item_name,package,vendor,po_date,quoted_lead_time_weeks,submittal_status,origin_country,origin_city,ship_mode,route
+SWG-01,MV Switchgear 15kV,SWG-01,Vendor C Power Systems (synthetic),2026-08-10,62,rejected_rev0,India,Pune,road,Pune>Site Chennai
+CH-03,Water-cooled Chiller 500TR,CH-03,Vendor H Cooling (synthetic),2026-06-01,30,approved,Germany,Hamburg,sea,Hamburg>Suez Canal>Bab-el-Mandeb Strait>Chennai Port>Site
+TX-02,Pad-mount Transformer 2500kVA,TX-02,Vendor T Transformers (synthetic),2026-05-15,52,approved,UAE,Jebel Ali,sea,Jebel Ali>Strait of Hormuz>Chennai Port>Site

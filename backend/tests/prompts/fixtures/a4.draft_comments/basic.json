@@ -1,0 +1,19 @@
+{
+  "version": "1.0",
+  "variables": {
+    "item_code": "SWG-01",
+    "vendor": "Contoso Power",
+    "overall": "REVISE_AND_RESUBMIT",
+    "comments": [
+      "1. Clause 1.1 (Rated voltage): spec requires ≥ 15 kV; submitted 12 kV (submittal p.1). Deviates. Please revise and resubmit. [spec p.1]"
+    ]
+  },
+  "sources": [],
+  "response": {
+    "subject": "SWG-01 submittal review: revise and resubmit",
+    "body": "Dear Contoso Power team,\n\nOur review of the SWG-01 submittal found the following:\n\n1. Clause 1.1 (Rated voltage): spec requires ≥ 15 kV; submitted 12 kV (submittal p.1). Deviates. Please revise and resubmit. [spec p.1]\n\nPlease resubmit with the corrections.\n\nRegards"
+  },
+  "expect": {
+    "subject": "SWG-01 submittal review: revise and resubmit"
+  }
+}

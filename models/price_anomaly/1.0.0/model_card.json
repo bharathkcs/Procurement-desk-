@@ -1,0 +1,42 @@
+{
+  "task": "flag suspicious bid lines (BR-24)",
+  "data_hash": "1b6d9d78a4bdd7ca",
+  "algorithm": "robust z-score (MAD) on log unit price vs peers + quantity-vs-spec rule",
+  "baseline": "no flags",
+  "features": [
+    "log unit price vs package peers (robust z)",
+    "quoted vs spec quantity"
+  ],
+  "metrics": {
+    "test_precision": 1.0,
+    "test_recall": 1.0,
+    "val_precision": 1.0,
+    "val_recall": 1.0,
+    "isolation_forest_variant": {
+      "contamination": 0.02,
+      "val_f1": 1.0,
+      "rule_val_f1": 1.0,
+      "test_precision": 1.0,
+      "test_recall": 1.0,
+      "used": false
+    }
+  },
+  "gates": {
+    "recall >= 0.80": true,
+    "precision >= 0.70": true
+  },
+  "passed_gate": true,
+  "limitations": "Isolation Forest variant is reported but not used unless it beats the rule on val F1. Synthetic packages.",
+  "name": "price_anomaly",
+  "version": "1.0.0",
+  "trained_at": "2026-12-04T06:39:55+00:00",
+  "library_versions": {
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.3",
+    "lightgbm": "4.7.0"
+  },
+  "seed": 42,
+  "artifact_key": "price_anomaly/1.0.0/model.pkl",
+  "gate_enforced": true,
+  "active": true
+}

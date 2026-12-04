@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "variables": {
+    "page": 2,
+    "filename": "bid_scanned.pdf"
+  },
+  "sources": [],
+  "response": {
+    "lines": [
+      "Delivery: 22 weeks from approved drawings",
+      "Offer valid for 60 days"
+    ]
+  },
+  "expect": {
+    "lines[1]": "Offer valid for 60 days"
+  }
+}

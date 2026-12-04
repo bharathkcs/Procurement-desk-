@@ -1,0 +1,421 @@
+clause_id,text,clause_type,category,amount_inr,implies_cost_adder,is_synthetic,split
+CL-0001,Clause 7.2 - Transit insurance included.,INCLUSION,insurance,,0,1,train
+CL-0002,"Terms: Delivery: FOR site, freight included.",INCLUSION,freight,,0,1,val
+CL-0003,Note: We thank you for your enquiry and are pleased to quote.,NEUTRAL,boilerplate,,0,1,train
+CL-0004,"Terms: Warranty: 18 months from supply or 12 months from commissioning, whichever is earlier.",CONDITION,warranty,,0,1,test
+CL-0005,Clause 7.2 - Site testing & commissioning included.,INCLUSION,testing_commissioning,,0,1,test
+CL-0006,Commercial: O&M manuals will be provided in soft copy only.,CONDITION,documentation,,0,1,train
+CL-0007,Note: One-day operator training included.,INCLUSION,training,,0,1,train
+CL-0008,One-day operator training included.,INCLUSION,training,,0,1,train
+CL-0009,Note: Prices are inclusive of all taxes and duties.,INCLUSION,taxes,,0,1,val
+CL-0010,Clause 7.2 - Delivery 60-64 weeks from receipt of approved drawings.,CONDITION,delivery,,0,1,train
+CL-0011,Note: Transit insurance in buyer's scope.,EXCLUSION,insurance,,1,1,train
+CL-0012,Price valid for 30 days from date of quotation.,CONDITION,price_validity,,0,1,train
+CL-0013,Clause 7.2 - Delivery period subject to availability of breakers at the time of order.,CONDITION,delivery,,0,1,train
+CL-0014,* Installation by customer; we provide supervision only.,EXCLUSION,installation,,1,1,train
+CL-0015,The switchgear is of metal-clad construction.,NEUTRAL,technical_statement,,0,1,train
+CL-0016,Note: Civil works and cable trenching are excluded.,EXCLUSION,civil_works,,1,1,train
+CL-0017,Clause 7.2 - Prices are inclusive of all taxes and duties.,INCLUSION,taxes,,0,1,train
+CL-0018,Terms: Prices are inclusive of all taxes and duties.,INCLUSION,taxes,,0,1,train
+CL-0019,"Commercial: Commissioning supervision will be billed at Rs 45,000 per man-day.",EXCLUSION,testing_commissioning,45000,1,1,val
+CL-0020,"Delivery: FOR site, freight included.",INCLUSION,freight,,0,1,train
+CL-0021,Clause 7.2 - Our quotation is based on our standard design; deviations listed in Annexure B.,CONDITION,technical_deviation,,0,1,train
+CL-0022,"Clause 7.2 - Commissioning supervision will be billed at Rs 1,200,000 per man-day.",EXCLUSION,testing_commissioning,1200000,1,1,test
+CL-0023,GST @18% extra as applicable.,EXCLUSION,taxes,,1,1,train
+CL-0024,Clause 7.2 - Warranty: 60 months from commissioning.,INCLUSION,warranty,,0,1,train
+CL-0025,Note: Prices are firm till completion of supply.,INCLUSION,price_escalation,,0,1,val
+CL-0026,Note: Prices are inclusive of all taxes and duties.,INCLUSION,taxes,,0,1,train
+CL-0027,Note: We thank you for your enquiry and are pleased to quote.,NEUTRAL,boilerplate,,0,1,val
+CL-0028,* Prices are firm till completion of supply.,INCLUSION,price_escalation,,0,1,train
+CL-0029,* Price is inclusive of freight up to site.,INCLUSION,freight,,0,1,train
+CL-0030,* Commissioning spares included; 2-year operational spares not included.,EXCLUSION,spares,,1,1,test
+CL-0031,Terms: 2-year operational spares included as per attached list.,INCLUSION,spares,,0,1,test
+CL-0032,Commercial: Commissioning spares included; 2-year operational spares not included.,EXCLUSION,spares,,1,1,test
+CL-0033,Terms: Price valid for 30 days from date of quotation.,CONDITION,price_validity,,0,1,val
+CL-0034,Training for client staff is excluded.,EXCLUSION,training,,1,1,test
+CL-0035,Installation included in quoted price.,INCLUSION,installation,,0,1,val
+CL-0036,"Payment terms: 30% advance with PO, balance against delivery.",CONDITION,payment_terms,,0,1,test
+CL-0037,Terms: Factory acceptance test witnessed by client is included.,INCLUSION,testing_commissioning,,0,1,train
+CL-0038,Terms: Transit insurance included.,INCLUSION,insurance,,0,1,train
+CL-0039,Clause 7.2 - O&M manuals will be provided in soft copy only.,CONDITION,documentation,,0,1,train
+CL-0040,"Clause 7.2 - Delivery: FOR site, freight included.",INCLUSION,freight,,0,1,val
+CL-0041,Note: Freight charges extra at actuals.,EXCLUSION,freight,,1,1,val
+CL-0042,* Warranty: 60 months from commissioning.,INCLUSION,warranty,,0,1,train
+CL-0043,GST @18% extra as applicable.,EXCLUSION,taxes,,1,1,train
+CL-0044,Clause 7.2 - GST @18% extra as applicable.,EXCLUSION,taxes,,1,1,train
+CL-0045,Delivery period subject to availability of breakers at the time of order.,CONDITION,delivery,,0,1,train
+CL-0046,Note: Payment: 100% within 30 days of delivery.,CONDITION,payment_terms,,0,1,train
+CL-0047,"Clause 7.2 - Transportation to site will be charged separately at Rs 45,000.",EXCLUSION,freight,45000,1,1,test
+CL-0048,Note: Testing and commissioning are not in our scope.,EXCLUSION,testing_commissioning,,1,1,train
+CL-0049,Clause 7.2 - The switchgear is of metal-clad construction.,NEUTRAL,technical_statement,,0,1,train
+CL-0050,Clause 7.2 - Payment: 100% within 30 days of delivery.,CONDITION,payment_terms,,0,1,train
+CL-0051,Note: Freight charges extra at actuals.,EXCLUSION,freight,,1,1,train
+CL-0052,Clause 7.2 - Price valid for 30 days from date of quotation.,CONDITION,price_validity,,0,1,train
+CL-0053,"* Delivery: FOR site, freight included.",INCLUSION,freight,,0,1,test
+CL-0054,Commercial: Price is inclusive of freight up to site.,INCLUSION,freight,,0,1,train
+CL-0055,"* Commissioning supervision will be billed at Rs 500,000 per man-day.",EXCLUSION,testing_commissioning,500000,1,1,train
+CL-0056,Clause 7.2 - This offer is valid for 90 days.,CONDITION,price_validity,,0,1,train
+CL-0057,Terms: Transit insurance included.,INCLUSION,insurance,,0,1,val
+CL-0058,Note: 2-year operational spares included as per attached list.,INCLUSION,spares,,0,1,train
+CL-0059,"Clause 7.2 - Warranty: 18 months from supply or 12 months from commissioning, whichever is earlier.",CONDITION,warranty,,0,1,train
+CL-0060,"* Payment terms: 30% advance with PO, balance against delivery.",CONDITION,payment_terms,,0,1,train
+CL-0061,* Our quotation is based on our standard design; deviations listed in Annexure B.,CONDITION,technical_deviation,,0,1,train
+CL-0062,Note: Installation included in quoted price.,INCLUSION,installation,,0,1,test
+CL-0063,Clause 7.2 - Civil works and cable trenching are excluded.,EXCLUSION,civil_works,,1,1,val
+CL-0064,Clause 7.2 - GST @18% extra as applicable.,EXCLUSION,taxes,,1,1,train
+CL-0065,Clause 7.2 - Prices are ex-works our factory.,EXCLUSION,freight,,1,1,train
+CL-0066,"Commercial: Commissioning supervision will be billed at Rs 120,000 per man-day.",EXCLUSION,testing_commissioning,120000,1,1,train
+CL-0067,Clause 7.2 - Testing and commissioning are not in our scope.,EXCLUSION,testing_commissioning,,1,1,train
+CL-0068,Terms: This offer is valid for 90 days.,CONDITION,price_validity,,0,1,train
+CL-0069,"Commercial: Payment terms: 30% advance with PO, balance against delivery.",CONDITION,payment_terms,,0,1,train
+CL-0070,Note: Payment: 100% within 30 days of delivery.,CONDITION,payment_terms,,0,1,train
+CL-0071,Note: Freight charges extra at actuals.,EXCLUSION,freight,,1,1,train
+CL-0072,Testing and commissioning are not in our scope.,EXCLUSION,testing_commissioning,,1,1,train
+CL-0073,"Commercial: Cable termination kits are excluded and can be offered at Rs 350,000.",EXCLUSION,accessories,350000,1,1,test
+CL-0074,Note: Delivery 60-64 weeks from receipt of approved drawings.,CONDITION,delivery,,0,1,train
+CL-0075,Clause 7.2 - Testing and commissioning are not in our scope.,EXCLUSION,testing_commissioning,,1,1,train
+CL-0076,"Terms: Transportation to site will be charged separately at Rs 45,000.",EXCLUSION,freight,45000,1,1,test
+CL-0077,Note: GST @18% extra as applicable.,EXCLUSION,taxes,,1,1,val
+CL-0078,* Delivery 60-64 weeks from receipt of approved drawings.,CONDITION,delivery,,0,1,train
+CL-0079,* Prices are firm till completion of supply.,INCLUSION,price_escalation,,0,1,train
+CL-0080,2-year operational spares included as per attached list.,INCLUSION,spares,,0,1,train
+CL-0081,Price valid for 30 days from date of quotation.,CONDITION,price_validity,,0,1,train
+CL-0082,* Civil works and cable trenching are excluded.,EXCLUSION,civil_works,,1,1,val
+CL-0083,Clause 7.2 - O&M manuals will be provided in soft copy only.,CONDITION,documentation,,0,1,train
+CL-0084,Terms: Freight charges extra at actuals.,EXCLUSION,freight,,1,1,train
+CL-0085,* The switchgear is of metal-clad construction.,NEUTRAL,technical_statement,,0,1,train
+CL-0086,Commercial: Transit insurance included.,INCLUSION,insurance,,0,1,test
+CL-0087,"Clause 7.2 - Warranty: 18 months from supply or 12 months from commissioning, whichever is earlier.",CONDITION,warranty,,0,1,train
+CL-0088,Terms: O&M manuals will be provided in soft copy only.,CONDITION,documentation,,0,1,train
+CL-0089,"Cable termination kits are excluded and can be offered at Rs 1,200,000.",EXCLUSION,accessories,1200000,1,1,train
+CL-0090,Note: Delivery period subject to availability of breakers at the time of order.,CONDITION,delivery,,0,1,val
+CL-0091,Clause 7.2 - Delivery 60-64 weeks from receipt of approved drawings.,CONDITION,delivery,,0,1,train
+CL-0092,Clause 7.2 - Training for client staff is excluded.,EXCLUSION,training,,1,1,test
+CL-0093,Prices subject to variation as per IEEMA price variation clause for copper and steel.,CONDITION,price_escalation,,0,1,test
+CL-0094,The switchgear is of metal-clad construction.,NEUTRAL,technical_statement,,0,1,train
+CL-0095,Clause 7.2 - Site testing & commissioning included.,INCLUSION,testing_commissioning,,0,1,train
+CL-0096,Terms: Prices subject to variation as per IEEMA price variation clause for copper and steel.,CONDITION,price_escalation,,0,1,train
+CL-0097,Note: Price is inclusive of freight up to site.,INCLUSION,freight,,0,1,test
+CL-0098,* One-day operator training included.,INCLUSION,training,,0,1,train
+CL-0099,Terms: Installation included in quoted price.,INCLUSION,installation,,0,1,train
+CL-0100,Commercial: Prices subject to variation as per IEEMA price variation clause for copper and steel.,CONDITION,price_escalation,,0,1,train
+CL-0101,Terms: The switchgear is of metal-clad construction.,NEUTRAL,technical_statement,,0,1,test
+CL-0102,* Site testing & commissioning included.,INCLUSION,testing_commissioning,,0,1,train
+CL-0103,* Freight charges extra at actuals.,EXCLUSION,freight,,1,1,train
+CL-0104,Commercial: Transit insurance in buyer's scope.,EXCLUSION,insurance,,1,1,train
+CL-0105,* Prices are firm till completion of supply.,INCLUSION,price_escalation,,0,1,train
+CL-0106,Clause 7.2 - Price is inclusive of freight up to site.,INCLUSION,freight,,0,1,test
+CL-0107,Clause 7.2 - Installation included in quoted price.,INCLUSION,installation,,0,1,train
+CL-0108,Terms: Factory acceptance test witnessed by client is included.,INCLUSION,testing_commissioning,,0,1,train
+CL-0109,Commercial: Installation by customer; we provide supervision only.,EXCLUSION,installation,,1,1,train
+CL-0110,Clause 7.2 - O&M manuals will be provided in soft copy only.,CONDITION,documentation,,0,1,train
+CL-0111,Clause 7.2 - GST @18% extra as applicable.,EXCLUSION,taxes,,1,1,train
+CL-0112,Clause 7.2 - Payment: 100% within 30 days of delivery.,CONDITION,payment_terms,,0,1,train
+CL-0113,* Installation by customer; we provide supervision only.,EXCLUSION,installation,,1,1,train
+CL-0114,Civil works and cable trenching are excluded.,EXCLUSION,civil_works,,1,1,train
+CL-0115,Clause 7.2 - Warranty: 60 months from commissioning.,INCLUSION,warranty,,0,1,test
+CL-0116,Commercial: Prices subject to variation as per IEEMA price variation clause for copper and steel.,CONDITION,price_escalation,,0,1,test
+CL-0117,* One-day operator training included.,INCLUSION,training,,0,1,train
+CL-0118,Clause 7.2 - GST @18% extra as applicable.,EXCLUSION,taxes,,1,1,train
+CL-0119,"Note: Delivery: FOR site, freight included.",INCLUSION,freight,,0,1,test
+CL-0120,Note: Prices subject to variation as per IEEMA price variation clause for copper and steel.,CONDITION,price_escalation,,0,1,train
+CL-0121,Commercial: Delivery period subject to availability of breakers at the time of order.,CONDITION,delivery,,0,1,train
+CL-0122,Terms: Prices are inclusive of all taxes and duties.,INCLUSION,taxes,,0,1,train
+CL-0123,Clause 7.2 - This offer is valid for 90 days.,CONDITION,price_validity,,0,1,train
+CL-0124,Note: One-day operator training included.,INCLUSION,training,,0,1,train
+CL-0125,* We thank you for your enquiry and are pleased to quote.,NEUTRAL,boilerplate,,0,1,train
+CL-0126,Commercial: We thank you for your enquiry and are pleased to quote.,NEUTRAL,boilerplate,,0,1,val
+CL-0127,Clause 7.2 - Transit insurance in buyer's scope.,EXCLUSION,insurance,,1,1,val
+CL-0128,* Commissioning spares included; 2-year operational spares not included.,EXCLUSION,spares,,1,1,train
+CL-0129,Note: Delivery 60-64 weeks from receipt of approved drawings.,CONDITION,delivery,,0,1,test
+CL-0130,Clause 7.2 - Price valid for 30 days from date of quotation.,CONDITION,price_validity,,0,1,test
+CL-0131,"Terms: Warranty: 18 months from supply or 12 months from commissioning, whichever is earlier.",CONDITION,warranty,,0,1,train
+CL-0132,"Commercial: Transportation to site will be charged separately at Rs 45,000.",EXCLUSION,freight,45000,1,1,train
+CL-0133,"Transportation to site will be charged separately at Rs 75,000.",EXCLUSION,freight,75000,1,1,train
+CL-0134,Commercial: Factory acceptance test witnessed by client is included.,INCLUSION,testing_commissioning,,0,1,test
+CL-0135,Commercial: Installation included in quoted price.,INCLUSION,installation,,0,1,train
+CL-0136,Clause 7.2 - Our quotation is based on our standard design; deviations listed in Annexure B.,CONDITION,technical_deviation,,0,1,train
+CL-0137,Commercial: Installation by customer; we provide supervision only.,EXCLUSION,installation,,1,1,train
+CL-0138,Clause 7.2 - Transit insurance included.,INCLUSION,insurance,,0,1,train
+CL-0139,* Prices are inclusive of all taxes and duties.,INCLUSION,taxes,,0,1,train
+CL-0140,* 2-year operational spares included as per attached list.,INCLUSION,spares,,0,1,val
+CL-0141,Clause 7.2 - Transit insurance in buyer's scope.,EXCLUSION,insurance,,1,1,train
+CL-0142,"Note: Cable termination kits are excluded and can be offered at Rs 1,800,000.",EXCLUSION,accessories,1800000,1,1,train
+CL-0143,Terms: The switchgear is of metal-clad construction.,NEUTRAL,technical_statement,,0,1,train
+CL-0144,Note: Installation by customer; we provide supervision only.,EXCLUSION,installation,,1,1,train
+CL-0145,Terms: One-day operator training included.,INCLUSION,training,,0,1,test
+CL-0146,Commercial: Our quotation is based on our standard design; deviations listed in Annexure B.,CONDITION,technical_deviation,,0,1,train
+CL-0147,Note: Delivery 60-64 weeks from receipt of approved drawings.,CONDITION,delivery,,0,1,train
+CL-0148,"Note: Transportation to site will be charged separately at Rs 1,800,000.",EXCLUSION,freight,1800000,1,1,train
+CL-0149,Terms: Freight charges extra at actuals.,EXCLUSION,freight,,1,1,train
+CL-0150,O&M manuals will be provided in soft copy only.,CONDITION,documentation,,0,1,train
+CL-0151,Terms: Training for client staff is excluded.,EXCLUSION,training,,1,1,train
+CL-0152,Terms: We thank you for your enquiry and are pleased to quote.,NEUTRAL,boilerplate,,0,1,train
+CL-0153,Terms: Delivery 60-64 weeks from receipt of approved drawings.,CONDITION,delivery,,0,1,val
+CL-0154,Training for client staff is excluded.,EXCLUSION,training,,1,1,train
+CL-0155,* Prices are ex-works our factory.,EXCLUSION,freight,,1,1,train
+CL-0156,Note: This offer is valid for 90 days.,CONDITION,price_validity,,0,1,train
+CL-0157,Clause 7.2 - Warranty: 60 months from commissioning.,INCLUSION,warranty,,0,1,test
+CL-0158,"Clause 7.2 - Transportation to site will be charged separately at Rs 75,000.",EXCLUSION,freight,75000,1,1,train
+CL-0159,"Note: Payment terms: 30% advance with PO, balance against delivery.",CONDITION,payment_terms,,0,1,train
+CL-0160,Terms: Delivery 60-64 weeks from receipt of approved drawings.,CONDITION,delivery,,0,1,train
+CL-0161,"* Delivery: FOR site, freight included.",INCLUSION,freight,,0,1,test
+CL-0162,Training for client staff is excluded.,EXCLUSION,training,,1,1,val
+CL-0163,* Installation by customer; we provide supervision only.,EXCLUSION,installation,,1,1,train
+CL-0164,Commercial: Warranty: 60 months from commissioning.,INCLUSION,warranty,,0,1,train
+CL-0165,Transit insurance included.,INCLUSION,insurance,,0,1,val
+CL-0166,Note: Price valid for 30 days from date of quotation.,CONDITION,price_validity,,0,1,test
+CL-0167,"Terms: Cable termination kits are excluded and can be offered at Rs 45,000.",EXCLUSION,accessories,45000,1,1,test
+CL-0168,Note: Delivery 60-64 weeks from receipt of approved drawings.,CONDITION,delivery,,0,1,train
+CL-0169,"Warranty: 18 months from supply or 12 months from commissioning, whichever is earlier.",CONDITION,warranty,,0,1,train
+CL-0170,Terms: Unloading at site by customer.,EXCLUSION,installation,,1,1,train
+CL-0171,Commercial: Price valid for 30 days from date of quotation.,CONDITION,price_validity,,0,1,train
+CL-0172,Terms: Testing and commissioning are not in our scope.,EXCLUSION,testing_commissioning,,1,1,train
+CL-0173,* Prices are ex-works our factory.,EXCLUSION,freight,,1,1,val
+CL-0174,Clause 7.2 - Prices are inclusive of all taxes and duties.,INCLUSION,taxes,,0,1,train
+CL-0175,* Payment: 100% within 30 days of delivery.,CONDITION,payment_terms,,0,1,val
+CL-0176,Commercial: We thank you for your enquiry and are pleased to quote.,NEUTRAL,boilerplate,,0,1,train
+CL-0177,* Factory acceptance test witnessed by client is included.,INCLUSION,testing_commissioning,,0,1,train
+CL-0178,Warranty: 60 months from commissioning.,INCLUSION,warranty,,0,1,train
+CL-0179,"* Payment terms: 30% advance with PO, balance against delivery.",CONDITION,payment_terms,,0,1,val
+CL-0180,The switchgear is of metal-clad construction.,NEUTRAL,technical_statement,,0,1,train
+CL-0181,Note: We have assumed 25 kA short-circuit rating as per enquiry.,NEUTRAL,technical_statement,,0,1,train
+CL-0182,* We have assumed 25 kA short-circuit rating as per enquiry.,NEUTRAL,technical_statement,,0,1,train
+CL-0183,This offer is valid for 90 days.,CONDITION,price_validity,,0,1,train
+CL-0184,Clause 7.2 - Prices are inclusive of all taxes and duties.,INCLUSION,taxes,,0,1,train
+CL-0185,"Note: Commissioning supervision will be billed at Rs 500,000 per man-day.",EXCLUSION,testing_commissioning,500000,1,1,train
+CL-0186,"* Delivery: FOR site, freight included.",INCLUSION,freight,,0,1,val
+CL-0187,Commercial: Our quotation is based on our standard design; deviations listed in Annexure B.,CONDITION,technical_deviation,,0,1,train
+CL-0188,* Payment: 100% within 30 days of delivery.,CONDITION,payment_terms,,0,1,train
+CL-0189,Terms: Training for client staff is excluded.,EXCLUSION,training,,1,1,val
+CL-0190,Note: Prices are ex-works our factory.,EXCLUSION,freight,,1,1,val
+CL-0191,* This offer is valid for 90 days.,CONDITION,price_validity,,0,1,train
+CL-0192,Note: GST @18% extra as applicable.,EXCLUSION,taxes,,1,1,train
+CL-0193,We thank you for your enquiry and are pleased to quote.,NEUTRAL,boilerplate,,0,1,train
+CL-0194,O&M manuals will be provided in soft copy only.,CONDITION,documentation,,0,1,train
+CL-0195,Commercial: GST @18% extra as applicable.,EXCLUSION,taxes,,1,1,val
+CL-0196,Terms: We have assumed 25 kA short-circuit rating as per enquiry.,NEUTRAL,technical_statement,,0,1,test
+CL-0197,Commercial: Freight charges extra at actuals.,EXCLUSION,freight,,1,1,train
+CL-0198,Terms: The switchgear is of metal-clad construction.,NEUTRAL,technical_statement,,0,1,train
+CL-0199,Clause 7.2 - Prices are ex-works our factory.,EXCLUSION,freight,,1,1,train
+CL-0200,Clause 7.2 - Warranty: 60 months from commissioning.,INCLUSION,warranty,,0,1,test
+CL-0201,"Commercial: Warranty: 18 months from supply or 12 months from commissioning, whichever is earlier.",CONDITION,warranty,,0,1,train
+CL-0202,Payment: 100% within 30 days of delivery.,CONDITION,payment_terms,,0,1,train
+CL-0203,Note: Training for client staff is excluded.,EXCLUSION,training,,1,1,train
+CL-0204,Commissioning spares included; 2-year operational spares not included.,EXCLUSION,spares,,1,1,val
+CL-0205,Terms: Prices are ex-works our factory.,EXCLUSION,freight,,1,1,test
+CL-0206,Transit insurance in buyer's scope.,EXCLUSION,insurance,,1,1,train
+CL-0207,* O&M manuals will be provided in soft copy only.,CONDITION,documentation,,0,1,val
+CL-0208,Terms: O&M manuals will be provided in soft copy only.,CONDITION,documentation,,0,1,train
+CL-0209,Commercial: 2-year operational spares included as per attached list.,INCLUSION,spares,,0,1,val
+CL-0210,Clause 7.2 - Site testing & commissioning included.,INCLUSION,testing_commissioning,,0,1,train
+CL-0211,Clause 7.2 - Commissioning spares included; 2-year operational spares not included.,EXCLUSION,spares,,1,1,val
+CL-0212,Clause 7.2 - Commissioning spares included; 2-year operational spares not included.,EXCLUSION,spares,,1,1,train
+CL-0213,Warranty: 60 months from commissioning.,INCLUSION,warranty,,0,1,train
+CL-0214,Prices are ex-works our factory.,EXCLUSION,freight,,1,1,train
+CL-0215,Terms: Unloading at site by customer.,EXCLUSION,installation,,1,1,train
+CL-0216,"Terms: Cable termination kits are excluded and can be offered at Rs 1,800,000.",EXCLUSION,accessories,1800000,1,1,train
+CL-0217,"Commercial: Delivery: FOR site, freight included.",INCLUSION,freight,,0,1,train
+CL-0218,Note: Prices subject to variation as per IEEMA price variation clause for copper and steel.,CONDITION,price_escalation,,0,1,train
+CL-0219,Terms: O&M manuals will be provided in soft copy only.,CONDITION,documentation,,0,1,val
+CL-0220,Terms: GST @18% extra as applicable.,EXCLUSION,taxes,,1,1,test
+CL-0221,Note: Unloading at site by customer.,EXCLUSION,installation,,1,1,train
+CL-0222,* Unloading at site by customer.,EXCLUSION,installation,,1,1,train
+CL-0223,Price is inclusive of freight up to site.,INCLUSION,freight,,0,1,test
+CL-0224,Transit insurance included.,INCLUSION,insurance,,0,1,test
+CL-0225,Terms: Testing and commissioning are not in our scope.,EXCLUSION,testing_commissioning,,1,1,train
+CL-0226,Commercial: Prices are firm till completion of supply.,INCLUSION,price_escalation,,0,1,train
+CL-0227,Commercial: We thank you for your enquiry and are pleased to quote.,NEUTRAL,boilerplate,,0,1,test
+CL-0228,Clause 7.2 - Price is inclusive of freight up to site.,INCLUSION,freight,,0,1,train
+CL-0229,* Unloading at site by customer.,EXCLUSION,installation,,1,1,train
+CL-0230,"Clause 7.2 - Cable termination kits are excluded and can be offered at Rs 1,200,000.",EXCLUSION,accessories,1200000,1,1,val
+CL-0231,Terms: Prices subject to variation as per IEEMA price variation clause for copper and steel.,CONDITION,price_escalation,,0,1,train
+CL-0232,Note: This offer is valid for 90 days.,CONDITION,price_validity,,0,1,train
+CL-0233,Terms: Transit insurance in buyer's scope.,EXCLUSION,insurance,,1,1,test
+CL-0234,Note: GST @18% extra as applicable.,EXCLUSION,taxes,,1,1,train
+CL-0235,Delivery 60-64 weeks from receipt of approved drawings.,CONDITION,delivery,,0,1,train
+CL-0236,Price valid for 30 days from date of quotation.,CONDITION,price_validity,,0,1,val
+CL-0237,* Prices are inclusive of all taxes and duties.,INCLUSION,taxes,,0,1,train
+CL-0238,Commissioning spares included; 2-year operational spares not included.,EXCLUSION,spares,,1,1,train
+CL-0239,Note: One-day operator training included.,INCLUSION,training,,0,1,train
+CL-0240,"Clause 7.2 - Payment terms: 30% advance with PO, balance against delivery.",CONDITION,payment_terms,,0,1,train
+CL-0241,Note: Prices are ex-works our factory.,EXCLUSION,freight,,1,1,test
+CL-0242,Note: Site testing & commissioning included.,INCLUSION,testing_commissioning,,0,1,val
+CL-0243,Freight charges extra at actuals.,EXCLUSION,freight,,1,1,train
+CL-0244,Payment: 100% within 30 days of delivery.,CONDITION,payment_terms,,0,1,train
+CL-0245,Note: Prices are firm till completion of supply.,INCLUSION,price_escalation,,0,1,test
+CL-0246,"Terms: Cable termination kits are excluded and can be offered at Rs 45,000.",EXCLUSION,accessories,45000,1,1,train
+CL-0247,"Clause 7.2 - Payment terms: 30% advance with PO, balance against delivery.",CONDITION,payment_terms,,0,1,train
+CL-0248,"Note: Transportation to site will be charged separately at Rs 1,800,000.",EXCLUSION,freight,1800000,1,1,train
+CL-0249,Clause 7.2 - Prices are ex-works our factory.,EXCLUSION,freight,,1,1,train
+CL-0250,* Delivery period subject to availability of breakers at the time of order.,CONDITION,delivery,,0,1,train
+CL-0251,Terms: We thank you for your enquiry and are pleased to quote.,NEUTRAL,boilerplate,,0,1,val
+CL-0252,Commercial: We thank you for your enquiry and are pleased to quote.,NEUTRAL,boilerplate,,0,1,val
+CL-0253,Clause 7.2 - Delivery period subject to availability of breakers at the time of order.,CONDITION,delivery,,0,1,train
+CL-0254,* Prices are ex-works our factory.,EXCLUSION,freight,,1,1,train
+CL-0255,Terms: Price is inclusive of freight up to site.,INCLUSION,freight,,0,1,train
+CL-0256,"Warranty: 18 months from supply or 12 months from commissioning, whichever is earlier.",CONDITION,warranty,,0,1,test
+CL-0257,Terms: Prices subject to variation as per IEEMA price variation clause for copper and steel.,CONDITION,price_escalation,,0,1,val
+CL-0258,* Factory acceptance test witnessed by client is included.,INCLUSION,testing_commissioning,,0,1,train
+CL-0259,Commercial: O&M manuals will be provided in soft copy only.,CONDITION,documentation,,0,1,train
+CL-0260,Commercial: We thank you for your enquiry and are pleased to quote.,NEUTRAL,boilerplate,,0,1,train
+CL-0261,"Note: Commissioning supervision will be billed at Rs 45,000 per man-day.",EXCLUSION,testing_commissioning,45000,1,1,test
+CL-0262,"Clause 7.2 - Cable termination kits are excluded and can be offered at Rs 75,000.",EXCLUSION,accessories,75000,1,1,test
+CL-0263,Clause 7.2 - Prices subject to variation as per IEEMA price variation clause for copper and steel.,CONDITION,price_escalation,,0,1,train
+CL-0264,"Commercial: Warranty: 18 months from supply or 12 months from commissioning, whichever is earlier.",CONDITION,warranty,,0,1,train
+CL-0265,"Note: Delivery: FOR site, freight included.",INCLUSION,freight,,0,1,train
+CL-0266,"Terms: Transportation to site will be charged separately at Rs 120,000.",EXCLUSION,freight,120000,1,1,val
+CL-0267,Clause 7.2 - The switchgear is of metal-clad construction.,NEUTRAL,technical_statement,,0,1,train
+CL-0268,"Terms: Delivery: FOR site, freight included.",INCLUSION,freight,,0,1,train
+CL-0269,Clause 7.2 - One-day operator training included.,INCLUSION,training,,0,1,test
+CL-0270,Note: O&M manuals will be provided in soft copy only.,CONDITION,documentation,,0,1,train
+CL-0271,Commercial: The switchgear is of metal-clad construction.,NEUTRAL,technical_statement,,0,1,train
+CL-0272,* Factory acceptance test witnessed by client is included.,INCLUSION,testing_commissioning,,0,1,val
+CL-0273,Commercial: Training for client staff is excluded.,EXCLUSION,training,,1,1,test
+CL-0274,"Note: Delivery: FOR site, freight included.",INCLUSION,freight,,0,1,train
+CL-0275,We have assumed 25 kA short-circuit rating as per enquiry.,NEUTRAL,technical_statement,,0,1,test
+CL-0276,"Note: Payment terms: 30% advance with PO, balance against delivery.",CONDITION,payment_terms,,0,1,test
+CL-0277,Terms: Commissioning spares included; 2-year operational spares not included.,EXCLUSION,spares,,1,1,test
+CL-0278,We have assumed 25 kA short-circuit rating as per enquiry.,NEUTRAL,technical_statement,,0,1,train
+CL-0279,* Payment: 100% within 30 days of delivery.,CONDITION,payment_terms,,0,1,train
+CL-0280,Payment: 100% within 30 days of delivery.,CONDITION,payment_terms,,0,1,val
+CL-0281,"Commercial: Payment terms: 30% advance with PO, balance against delivery.",CONDITION,payment_terms,,0,1,train
+CL-0282,Transit insurance included.,INCLUSION,insurance,,0,1,train
+CL-0283,Commercial: One-day operator training included.,INCLUSION,training,,0,1,train
+CL-0284,O&M manuals will be provided in soft copy only.,CONDITION,documentation,,0,1,train
+CL-0285,Note: Prices are ex-works our factory.,EXCLUSION,freight,,1,1,train
+CL-0286,Commercial: Prices are inclusive of all taxes and duties.,INCLUSION,taxes,,0,1,train
+CL-0287,Commercial: Prices are firm till completion of supply.,INCLUSION,price_escalation,,0,1,train
+CL-0288,"Clause 7.2 - Delivery: FOR site, freight included.",INCLUSION,freight,,0,1,train
+CL-0289,"Commercial: Warranty: 18 months from supply or 12 months from commissioning, whichever is earlier.",CONDITION,warranty,,0,1,train
+CL-0290,* Delivery 60-64 weeks from receipt of approved drawings.,CONDITION,delivery,,0,1,train
+CL-0291,Commercial: Freight charges extra at actuals.,EXCLUSION,freight,,1,1,test
+CL-0292,Clause 7.2 - Commissioning spares included; 2-year operational spares not included.,EXCLUSION,spares,,1,1,val
+CL-0293,Prices are inclusive of all taxes and duties.,INCLUSION,taxes,,0,1,train
+CL-0294,Clause 7.2 - One-day operator training included.,INCLUSION,training,,0,1,val
+CL-0295,Clause 7.2 - Site testing & commissioning included.,INCLUSION,testing_commissioning,,0,1,val
+CL-0296,* Freight charges extra at actuals.,EXCLUSION,freight,,1,1,train
+CL-0297,"Clause 7.2 - Delivery: FOR site, freight included.",INCLUSION,freight,,0,1,train
+CL-0298,Note: Prices are firm till completion of supply.,INCLUSION,price_escalation,,0,1,train
+CL-0299,"Clause 7.2 - Warranty: 18 months from supply or 12 months from commissioning, whichever is earlier.",CONDITION,warranty,,0,1,train
+CL-0300,Clause 7.2 - Transit insurance included.,INCLUSION,insurance,,0,1,val
+CL-0301,Clause 7.2 - Freight charges extra at actuals.,EXCLUSION,freight,,1,1,train
+CL-0302,Transit insurance in buyer's scope.,EXCLUSION,insurance,,1,1,train
+CL-0303,"* Payment terms: 30% advance with PO, balance against delivery.",CONDITION,payment_terms,,0,1,train
+CL-0304,* O&M manuals will be provided in soft copy only.,CONDITION,documentation,,0,1,val
+CL-0305,Note: Installation by customer; we provide supervision only.,EXCLUSION,installation,,1,1,train
+CL-0306,Commercial: One-day operator training included.,INCLUSION,training,,0,1,val
+CL-0307,Clause 7.2 - Commissioning spares included; 2-year operational spares not included.,EXCLUSION,spares,,1,1,train
+CL-0308,Terms: Commissioning spares included; 2-year operational spares not included.,EXCLUSION,spares,,1,1,train
+CL-0309,Terms: Prices subject to variation as per IEEMA price variation clause for copper and steel.,CONDITION,price_escalation,,0,1,train
+CL-0310,* Freight charges extra at actuals.,EXCLUSION,freight,,1,1,test
+CL-0311,Commercial: Site testing & commissioning included.,INCLUSION,testing_commissioning,,0,1,train
+CL-0312,Terms: We have assumed 25 kA short-circuit rating as per enquiry.,NEUTRAL,technical_statement,,0,1,test
+CL-0313,Transit insurance included.,INCLUSION,insurance,,0,1,train
+CL-0314,Commercial: Transit insurance in buyer's scope.,EXCLUSION,insurance,,1,1,train
+CL-0315,Commercial: Delivery 60-64 weeks from receipt of approved drawings.,CONDITION,delivery,,0,1,train
+CL-0316,Commercial: Price is inclusive of freight up to site.,INCLUSION,freight,,0,1,val
+CL-0317,Prices are inclusive of all taxes and duties.,INCLUSION,taxes,,0,1,val
+CL-0318,* Transit insurance included.,INCLUSION,insurance,,0,1,train
+CL-0319,"Commercial: Transportation to site will be charged separately at Rs 120,000.",EXCLUSION,freight,120000,1,1,train
+CL-0320,Site testing & commissioning included.,INCLUSION,testing_commissioning,,0,1,train
+CL-0321,Clause 7.2 - Our quotation is based on our standard design; deviations listed in Annexure B.,CONDITION,technical_deviation,,0,1,train
+CL-0322,Note: Payment: 100% within 30 days of delivery.,CONDITION,payment_terms,,0,1,train
+CL-0323,Commercial: The switchgear is of metal-clad construction.,NEUTRAL,technical_statement,,0,1,test
+CL-0324,Clause 7.2 - Freight charges extra at actuals.,EXCLUSION,freight,,1,1,train
+CL-0325,"Note: Payment terms: 30% advance with PO, balance against delivery.",CONDITION,payment_terms,,0,1,train
+CL-0326,Terms: Prices are inclusive of all taxes and duties.,INCLUSION,taxes,,0,1,test
+CL-0327,Commercial: Transit insurance in buyer's scope.,EXCLUSION,insurance,,1,1,train
+CL-0328,* Freight charges extra at actuals.,EXCLUSION,freight,,1,1,train
+CL-0329,Price is inclusive of freight up to site.,INCLUSION,freight,,0,1,train
+CL-0330,Clause 7.2 - GST @18% extra as applicable.,EXCLUSION,taxes,,1,1,train
+CL-0331,Terms: Prices are inclusive of all taxes and duties.,INCLUSION,taxes,,0,1,val
+CL-0332,Note: We thank you for your enquiry and are pleased to quote.,NEUTRAL,boilerplate,,0,1,train
+CL-0333,Clause 7.2 - Warranty: 60 months from commissioning.,INCLUSION,warranty,,0,1,train
+CL-0334,Commercial: Commissioning spares included; 2-year operational spares not included.,EXCLUSION,spares,,1,1,test
+CL-0335,"Note: Cable termination kits are excluded and can be offered at Rs 45,000.",EXCLUSION,accessories,45000,1,1,train
+CL-0336,* This offer is valid for 90 days.,CONDITION,price_validity,,0,1,train
+CL-0337,* Installation included in quoted price.,INCLUSION,installation,,0,1,train
+CL-0338,We thank you for your enquiry and are pleased to quote.,NEUTRAL,boilerplate,,0,1,val
+CL-0339,Terms: The switchgear is of metal-clad construction.,NEUTRAL,technical_statement,,0,1,val
+CL-0340,Clause 7.2 - We thank you for your enquiry and are pleased to quote.,NEUTRAL,boilerplate,,0,1,train
+CL-0341,Commercial: Prices are ex-works our factory.,EXCLUSION,freight,,1,1,train
+CL-0342,Note: Prices are ex-works our factory.,EXCLUSION,freight,,1,1,train
+CL-0343,Commercial: Delivery period subject to availability of breakers at the time of order.,CONDITION,delivery,,0,1,val
+CL-0344,* Site testing & commissioning included.,INCLUSION,testing_commissioning,,0,1,test
+CL-0345,"Note: Transportation to site will be charged separately at Rs 120,000.",EXCLUSION,freight,120000,1,1,test
+CL-0346,Clause 7.2 - Prices subject to variation as per IEEMA price variation clause for copper and steel.,CONDITION,price_escalation,,0,1,train
+CL-0347,Clause 7.2 - One-day operator training included.,INCLUSION,training,,0,1,val
+CL-0348,Clause 7.2 - Prices are ex-works our factory.,EXCLUSION,freight,,1,1,train
+CL-0349,Commissioning spares included; 2-year operational spares not included.,EXCLUSION,spares,,1,1,val
+CL-0350,Clause 7.2 - Civil works and cable trenching are excluded.,EXCLUSION,civil_works,,1,1,train
+CL-0351,Terms: Training for client staff is excluded.,EXCLUSION,training,,1,1,train
+CL-0352,Note: O&M manuals will be provided in soft copy only.,CONDITION,documentation,,0,1,train
+CL-0353,* One-day operator training included.,INCLUSION,training,,0,1,val
+CL-0354,Clause 7.2 - Transit insurance included.,INCLUSION,insurance,,0,1,train
+CL-0355,Site testing & commissioning included.,INCLUSION,testing_commissioning,,0,1,train
+CL-0356,Clause 7.2 - Delivery period subject to availability of breakers at the time of order.,CONDITION,delivery,,0,1,train
+CL-0357,* Installation by customer; we provide supervision only.,EXCLUSION,installation,,1,1,train
+CL-0358,* Civil works and cable trenching are excluded.,EXCLUSION,civil_works,,1,1,test
+CL-0359,Commercial: Price is inclusive of freight up to site.,INCLUSION,freight,,0,1,train
+CL-0360,"* Cable termination kits are excluded and can be offered at Rs 500,000.",EXCLUSION,accessories,500000,1,1,test
+CL-0361,* Transit insurance in buyer's scope.,EXCLUSION,insurance,,1,1,test
+CL-0362,* Prices are inclusive of all taxes and duties.,INCLUSION,taxes,,0,1,train
+CL-0363,Clause 7.2 - Payment: 100% within 30 days of delivery.,CONDITION,payment_terms,,0,1,val
+CL-0364,Clause 7.2 - Our quotation is based on our standard design; deviations listed in Annexure B.,CONDITION,technical_deviation,,0,1,train
+CL-0365,"Clause 7.2 - Cable termination kits are excluded and can be offered at Rs 350,000.",EXCLUSION,accessories,350000,1,1,train
+CL-0366,Clause 7.2 - Prices are inclusive of all taxes and duties.,INCLUSION,taxes,,0,1,train
+CL-0367,Clause 7.2 - Installation by customer; we provide supervision only.,EXCLUSION,installation,,1,1,val
+CL-0368,Clause 7.2 - Freight charges extra at actuals.,EXCLUSION,freight,,1,1,train
+CL-0369,Note: Installation included in quoted price.,INCLUSION,installation,,0,1,train
+CL-0370,Terms: Prices are inclusive of all taxes and duties.,INCLUSION,taxes,,0,1,train
+CL-0371,"Transportation to site will be charged separately at Rs 350,000.",EXCLUSION,freight,350000,1,1,train
+CL-0372,Terms: Delivery period subject to availability of breakers at the time of order.,CONDITION,delivery,,0,1,train
+CL-0373,Transit insurance included.,INCLUSION,insurance,,0,1,test
+CL-0374,"Commercial: Cable termination kits are excluded and can be offered at Rs 45,000.",EXCLUSION,accessories,45000,1,1,train
+CL-0375,Clause 7.2 - Price valid for 30 days from date of quotation.,CONDITION,price_validity,,0,1,train
+CL-0376,Clause 7.2 - Transit insurance included.,INCLUSION,insurance,,0,1,train
+CL-0377,Clause 7.2 - Delivery period subject to availability of breakers at the time of order.,CONDITION,delivery,,0,1,train
+CL-0378,Clause 7.2 - 2-year operational spares included as per attached list.,INCLUSION,spares,,0,1,train
+CL-0379,Note: Transit insurance in buyer's scope.,EXCLUSION,insurance,,1,1,val
+CL-0380,Commercial: We have assumed 25 kA short-circuit rating as per enquiry.,NEUTRAL,technical_statement,,0,1,train
+CL-0381,Note: One-day operator training included.,INCLUSION,training,,0,1,train
+CL-0382,Clause 7.2 - Prices subject to variation as per IEEMA price variation clause for copper and steel.,CONDITION,price_escalation,,0,1,val
+CL-0383,Site testing & commissioning included.,INCLUSION,testing_commissioning,,0,1,train
+CL-0384,* This offer is valid for 90 days.,CONDITION,price_validity,,0,1,train
+CL-0385,Note: We thank you for your enquiry and are pleased to quote.,NEUTRAL,boilerplate,,0,1,train
+CL-0386,Clause 7.2 - Factory acceptance test witnessed by client is included.,INCLUSION,testing_commissioning,,0,1,train
+CL-0387,Commercial: The switchgear is of metal-clad construction.,NEUTRAL,technical_statement,,0,1,train
+CL-0388,Commissioning spares included; 2-year operational spares not included.,EXCLUSION,spares,,1,1,train
+CL-0389,2-year operational spares included as per attached list.,INCLUSION,spares,,0,1,train
+CL-0390,Commercial: O&M manuals will be provided in soft copy only.,CONDITION,documentation,,0,1,train
+CL-0391,Note: Transit insurance included.,INCLUSION,insurance,,0,1,train
+CL-0392,Clause 7.2 - GST @18% extra as applicable.,EXCLUSION,taxes,,1,1,train
+CL-0393,Clause 7.2 - Warranty: 60 months from commissioning.,INCLUSION,warranty,,0,1,train
+CL-0394,"Clause 7.2 - Delivery: FOR site, freight included.",INCLUSION,freight,,0,1,test
+CL-0395,Civil works and cable trenching are excluded.,EXCLUSION,civil_works,,1,1,train
+CL-0396,Clause 7.2 - Prices subject to variation as per IEEMA price variation clause for copper and steel.,CONDITION,price_escalation,,0,1,train
+CL-0397,Commercial: Delivery 60-64 weeks from receipt of approved drawings.,CONDITION,delivery,,0,1,train
+CL-0398,Terms: Training for client staff is excluded.,EXCLUSION,training,,1,1,train
+CL-0399,Clause 7.2 - Commissioning spares included; 2-year operational spares not included.,EXCLUSION,spares,,1,1,val
+CL-0400,Note: Warranty: 60 months from commissioning.,INCLUSION,warranty,,0,1,test
+CL-0401,Commercial: We thank you for your enquiry and are pleased to quote.,NEUTRAL,boilerplate,,0,1,train
+CL-0402,"Terms: Commissioning supervision will be billed at Rs 75,000 per man-day.",EXCLUSION,testing_commissioning,75000,1,1,train
+CL-0403,Note: GST @18% extra as applicable.,EXCLUSION,taxes,,1,1,train
+CL-0404,Clause 7.2 - Site testing & commissioning included.,INCLUSION,testing_commissioning,,0,1,train
+CL-0405,Civil works and cable trenching are excluded.,EXCLUSION,civil_works,,1,1,train
+CL-0406,Note: Transit insurance in buyer's scope.,EXCLUSION,insurance,,1,1,train
+CL-0407,* Installation by customer; we provide supervision only.,EXCLUSION,installation,,1,1,train
+CL-0408,"Commercial: Transportation to site will be charged separately at Rs 45,000.",EXCLUSION,freight,45000,1,1,val
+CL-0409,Prices are firm till completion of supply.,INCLUSION,price_escalation,,0,1,train
+CL-0410,* The switchgear is of metal-clad construction.,NEUTRAL,technical_statement,,0,1,train
+CL-0411,"* Warranty: 18 months from supply or 12 months from commissioning, whichever is earlier.",CONDITION,warranty,,0,1,train
+CL-0412,"Clause 7.2 - Payment terms: 30% advance with PO, balance against delivery.",CONDITION,payment_terms,,0,1,train
+CL-0413,Clause 7.2 - Prices are inclusive of all taxes and duties.,INCLUSION,taxes,,0,1,val
+CL-0414,Commercial: The switchgear is of metal-clad construction.,NEUTRAL,technical_statement,,0,1,train
+CL-0415,Delivery period subject to availability of breakers at the time of order.,CONDITION,delivery,,0,1,train
+CL-0416,Terms: Freight charges extra at actuals.,EXCLUSION,freight,,1,1,train
+CL-0417,2-year operational spares included as per attached list.,INCLUSION,spares,,0,1,train
+CL-0418,Terms: Prices subject to variation as per IEEMA price variation clause for copper and steel.,CONDITION,price_escalation,,0,1,train
+CL-0419,* Prices are firm till completion of supply.,INCLUSION,price_escalation,,0,1,train
+CL-0420,* Installation included in quoted price.,INCLUSION,installation,,0,1,test

@@ -1,0 +1,14 @@
+{
+  "version": "1.0",
+  "variables": {
+    "facts": [
+      "SWG-01 has a 62% chance of arriving after 2027-03-01. The most likely arrival is 2027-03-10, with an expected delay of 9 days.",
+      "Air freight instead of sea: chance of late arrival after it 18%, saves 21 days"
+    ]
+  },
+  "sources": [],
+  "response": {
+    "text": "SWG-01 will probably arrive late: there is a 62% chance it misses 2027-03-01, most likely arriving on 2027-03-10. Switching to air freight cuts that chance to 18%."
+  },
+  "expect": {}
+}

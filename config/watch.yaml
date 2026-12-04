@@ -1,0 +1,48 @@
+# Global Watch (A6) configuration - spec section 18 "watch.yaml".
+# Risk keywords (news queries), weather thresholds (Open-Meteo) and the severity rubric.
+# The rubric below is the single source for both the deterministic classifier and the
+# LLM_FAST classifier prompt (app/llm/prompts/a6/classify_event.v1.0.md); it matches DATASET_CARD.md.
+
+risk_keywords: [closed, closure, attack, strike, cyclone, storm, fire, blockade, suspended, halted, congestion]
+
+weather:
+  # Gusts within the next 48 h at a port on an active route
+  gust_kmh_severity_6: 90        # weather event, severity 6 (dashboard)
+  gust_kmh_severity_8: 120       # severity 8, still requires corroboration from news or an official warning
+  forecast_days: 2
+
+corroboration:
+  window_hours: 24               # same location_code + category within this window form one event group
+  min_independent_sources: 2     # distinct registrable domains (ALERT_MIN_INDEPENDENT_SOURCES)
+  single_source_cap: 7
+  near_duplicate_title_cosine: 0.92
+
+# category -> severity and expected delay range (days). status probabilities are used by A7.
+rubric:
+  chokepoint_closure:    {severity: 10, delay_low: 21, delay_high: 60, text: "Chokepoint closed indefinitely"}
+  armed_attack_shipping: {severity: 9,  delay_low: 14, delay_high: 45, text: "Armed attacks pausing major carriers' transits"}
+  port_closure:          {severity: 8,  delay_low: 5,  delay_high: 14, text: "Port closed for 72 hours or more"}
+  cyclone_landfall:      {severity: 8,  delay_low: 4,  delay_high: 12, text: "Very severe cyclone landfall at a port"}
+  factory_fire:          {severity: 8,  delay_low: 10, delay_high: 40, text: "Major fire at a supplier plant"}
+  partial_disruption:    {severity: 7,  delay_low: 2,  delay_high: 7,  text: "Partial chokepoint restriction"}
+  strike_announced:      {severity: 6,  delay_low: 1,  delay_high: 5,  text: "Strike announced"}
+  weather_warning:       {severity: 6,  delay_low: 1,  delay_high: 3,  text: "Weather warning"}
+  congestion:            {severity: 5,  delay_low: 2,  delay_high: 4,  text: "Congestion of 2-4 days"}
+  customs_change:        {severity: 4,  delay_low: 0,  delay_high: 3,  text: "Customs or documentation change"}
+  minor_delay:           {severity: 3,  delay_low: 0,  delay_high: 1,  text: "Minor resolved outage"}
+  irrelevant:            {severity: 1,  delay_low: 0,  delay_high: 0,  text: "Irrelevant corporate news"}
+
+status_probability:              # A7 disruption model p_e
+  confirmed: 0.9
+  reported: 0.5
+  speculative: 0.2
+  resolved: 0.0
+
+rubric_prompt: |
+  Score the article for disruption to shipments through the named place, using only this rubric:
+  10 chokepoint closed indefinitely; 9 armed attacks pausing major carriers' transits;
+  8 port closed >= 72 h, very severe cyclone landfall at a port, or major fire at a supplier plant;
+  7 partial chokepoint restriction; 6 strike announced or weather warning; 5 congestion 2-4 days;
+  4 customs or documentation change; 3 minor resolved outage; 1 irrelevant corporate news.
+  status: confirmed (officially stated), reported (news says it happened), speculative (planned, threatened,
+  forecast), resolved (reopened, resumed, lifted).

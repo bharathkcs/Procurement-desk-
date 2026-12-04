@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "variables": {},
+  "sources": [
+    {
+      "id": "P1",
+      "text": "Product datasheet - KX-12 Metal-clad switchgear\nManufacturer: Contoso Power (synthetic)\nCategory: switchgear\nRated voltage: 12 kV\nShort-circuit rating: 31.5 kA 3 s\nEnclosure: IP4X",
+      "file": "KX-12.pdf",
+      "page": 1
+    }
+  ],
+  "response": {
+    "product_name": {
+      "value": "KX-12 Metal-clad switchgear",
+      "quote": "Product datasheet - KX-12 Metal-clad switchgear",
+      "source_id": "P1"
+    },
+    "manufacturer": {
+      "value": "Contoso Power (synthetic)",
+      "quote": "Manufacturer: Contoso Power (synthetic)",
+      "source_id": "P1"
+    },
+    "parameters": [
+      {
+        "parameter": "Rated voltage",
+        "value": "12",
+        "unit": "kV",
+        "quote": "Rated voltage: 12 kV",
+        "source_id": "P1"
+      },
+      {
+        "parameter": "Enclosure",
+        "value": "IP4X",
+        "unit": null,
+        "quote": "Enclosure: IP4X",
+        "source_id": "P1"
+      }
+    ]
+  },
+  "expect": {
+    "parameters[0].value": "12",
+    "manufacturer.value": "Contoso Power (synthetic)"
+  }
+}

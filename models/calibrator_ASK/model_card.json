@@ -1,0 +1,33 @@
+{
+  "task": "calibrate ASK confidence to P(correct)",
+  "algorithm": "isotonic",
+  "metrics": {
+    "n": 30,
+    "accuracy": 0.9333333333333333,
+    "mean_raw_confidence": 0.9111333333333334,
+    "ece_raw": 0.10914000000000004,
+    "ece_calibrated": 0.0006410256410256387
+  },
+  "gates": {
+    "ECE <= 0.08": true
+  },
+  "passed_gate": true,
+  "data_hash": null,
+  "features": [
+    "raw_confidence"
+  ],
+  "baseline": "uncalibrated raw confidence",
+  "limitations": "The fitted calibrator returns 0.93 for every input: on this set the raw confidence does not rank correct above wrong answers, so the low ECE only means the average is right.",
+  "name": "calibrator_ASK",
+  "version": "1.0.0",
+  "trained_at": "2026-12-04T06:42:46+00:00",
+  "library_versions": {
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.3",
+    "lightgbm": "4.7.0"
+  },
+  "seed": 42,
+  "artifact_key": "calibrator_ASK/1.0.0/model.pkl",
+  "gate_enforced": true,
+  "active": true
+}

@@ -1,0 +1,4 @@
+activity_id,activity_name,item_code,required_on_site,total_float_days
+A-1010,Energise MV switchgear,SWG-01,2027-09-15,10
+A-1020,Set chiller CH-03,CH-03,2027-07-01,25
+A-1030,Set generator GEN-02,GEN-02,2027-06-10,5

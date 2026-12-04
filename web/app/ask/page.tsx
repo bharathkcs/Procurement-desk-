@@ -1,0 +1,4 @@
+"use client";
+import { Shell } from "@/components/Shell";
+import { AskView } from "@/components/views/misc";
+export default function Page() { return <Shell requireProject={true}><AskView /></Shell>; }

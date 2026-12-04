@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "variables": {
+    "vendor": "Beta Switchgear Pvt Ltd",
+    "step": "verify_bank_details",
+    "ask_for": "a cancelled cheque and a bank letter confirming the account holder"
+  },
+  "sources": [],
+  "response": {
+    "subject": "Bank details verification - Beta Switchgear Pvt Ltd",
+    "body": "Dear Beta Switchgear team,\n\nAs part of our vendor registration, please send a cancelled cheque and a bank letter confirming the account holder.\n\nRegards"
+  },
+  "expect": {
+    "subject": "Bank details verification - Beta Switchgear Pvt Ltd"
+  }
+}

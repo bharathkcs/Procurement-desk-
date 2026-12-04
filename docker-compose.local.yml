@@ -1,0 +1,12 @@
+# Offline override for build machines without registry access: every service runs on a locally imported base image.
+#   docker import <rootfs.tar> pdesk-base:local
+#   BASE_IMAGE=pdesk-base:local SKIP_INSTALL=1 docker compose -f docker-compose.yml -f docker-compose.local.yml up -d --build
+services:
+  postgres:
+    image: pdesk-base:local
+    volumes: ["pgdata:/var/lib/postgresql/data", "./deploy/pg-local.sh:/pg-local.sh:ro"]
+    command: ["/pg-local.sh"]
+    healthcheck: {test: ["CMD-SHELL", "/usr/lib/postgresql/16/bin/pg_isready -h 127.0.0.1 -U pdesk"], interval: 3s, retries: 40}
+  redis:
+    image: pdesk-base:local
+    command: ["redis-server", "--bind", "0.0.0.0", "--protected-mode", "no", "--save", ""]

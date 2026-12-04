@@ -1,0 +1,20 @@
+{
+  "a1.classify_email@1.0": "passed",
+  "a2.draft_email@1.0": "passed",
+  "a2.extract_identity@1.0": "passed",
+  "a3.draft_clarifications@1.0": "passed",
+  "a3.extract_bid@1.0": "passed",
+  "a3.extract_scope@1.0": "passed",
+  "a3.narrative@1.0": "passed",
+  "a4.draft_comments@1.0": "passed",
+  "a4.extract_requirements@1.0": "passed",
+  "a4.find_value@1.0": "passed",
+  "a6.classify_event@1.0": "passed",
+  "a7.narrative@1.0": "passed",
+  "a8.extract_datasheet@1.0": "passed",
+  "ask.answer@1.0": "passed",
+  "ask.judge_claim@1.0": "passed",
+  "ask.rewrite_query@1.0": "passed",
+  "common.summarise_turns@1.0": "passed",
+  "parsing.vision_page@1.0": "passed"
+}

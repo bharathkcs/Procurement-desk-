@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "variables": {
+    "rubric": "10 chokepoint closed indefinitely; 1 irrelevant corporate news.",
+    "categories": [
+      "chokepoint_closure",
+      "irrelevant"
+    ],
+    "places": [
+      {
+        "code": "SUEZ",
+        "name": "Suez Canal"
+      },
+      {
+        "code": "INNSA",
+        "name": "Nhava Sheva"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "N1",
+      "text": "Suez Canal closed to all traffic until further notice. Authorities halted all transits after a grounding.",
+      "file": "news"
+    }
+  ],
+  "response": {
+    "is_relevant": true,
+    "location_code": "SUEZ",
+    "category": "chokepoint_closure",
+    "severity": 10,
+    "status": "confirmed",
+    "expected_delay_days_low": null,
+    "expected_delay_days_high": null,
+    "evidence_quote": "Suez Canal closed to all traffic until further notice"
+  },
+  "expect": {
+    "category": "chokepoint_closure",
+    "location_code": "SUEZ"
+  }
+}

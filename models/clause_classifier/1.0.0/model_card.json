@@ -1,0 +1,41 @@
+{
+  "task": "bid clause type (baseline the LLM extraction must beat)",
+  "data_hash": "37f7ce9a2870dd26",
+  "algorithm": "TF-IDF + logistic regression",
+  "hyperparameters": {
+    "C": 0.5
+  },
+  "features": [
+    "tfidf(text) word 1-2 grams"
+  ],
+  "baseline": "deterministic clause rules (app/rules/leveling_rules.py)",
+  "metrics": {
+    "test_macro_f1": 1.0,
+    "macro_f1_reworded_A": 0.5714285714285714,
+    "exclusion_recall_reworded_A": 1.0,
+    "rules_macro_f1_reworded_A": 1.0,
+    "rules_exclusion_recall_reworded_A": 1.0,
+    "macro_f1_reworded_B": 0.5439784806844699,
+    "exclusion_recall_reworded_B": 0.7333333333333333,
+    "rules_macro_f1_reworded_B": 1.0,
+    "rules_exclusion_recall_reworded_B": 1.0
+  },
+  "gates": {
+    "macro-F1 >= 0.85 on unseen phrasings": false,
+    "EXCLUSION recall >= 0.90 on unseen phrasings": false
+  },
+  "passed_gate": false,
+  "limitations": "Trained on templated clauses; the unseen-phrasing hold-outs are developer-written. A3 decides with its rules; this model is a measured baseline, not used for decisions.",
+  "name": "clause_classifier",
+  "version": "1.0.0",
+  "trained_at": "2026-12-04T06:39:55+00:00",
+  "library_versions": {
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.3",
+    "lightgbm": "4.7.0"
+  },
+  "seed": 42,
+  "artifact_key": "clause_classifier/1.0.0/model.pkl",
+  "gate_enforced": true,
+  "active": false
+}

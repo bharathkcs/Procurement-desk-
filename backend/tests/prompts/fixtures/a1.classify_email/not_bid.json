@@ -1,0 +1,28 @@
+{
+  "version": "1.0",
+  "variables": {
+    "packages": [
+      {
+        "code": "SWG-01",
+        "title": "MV switchgear"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "E1",
+      "text": "Meeting next week\nCan we move the site visit to Thursday?",
+      "file": "email"
+    }
+  ],
+  "response": {
+    "is_bid": false,
+    "package_ref": null,
+    "vendor_name": null,
+    "confidence": 0.95,
+    "evidence_quote": "Can we move the site visit to Thursday?"
+  },
+  "expect": {
+    "is_bid": false
+  }
+}

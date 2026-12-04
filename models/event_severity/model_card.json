@@ -1,0 +1,39 @@
+{
+  "task": "news severity 1-10 (cheap pre-filter; the deployed classifier is the rubric/LLM in A6)",
+  "data_hash": "64fc1b86c3a40ac7",
+  "algorithm": "TF-IDF + logistic regression",
+  "baseline": "rubric classifier (A6)",
+  "features": [
+    "tfidf(headline + summary)"
+  ],
+  "metrics": {
+    "within_1": 1.0,
+    "exact": 1.0,
+    "alert_recall": 1.0,
+    "within_1_reworded_A": 0.75,
+    "alert_recall_reworded_A": 1.0,
+    "within_1_reworded_B": 0.875,
+    "alert_recall_reworded_B": 1.0,
+    "ece_raw": 0.0754038624852717,
+    "ece_calibrated": null,
+    "calibrator": "none (single-class val)"
+  },
+  "gates": {
+    "within +/-1 >= 0.80 (re-worded hold-out)": false,
+    "alert recall >= 0.90 (re-worded hold-out)": true
+  },
+  "passed_gate": false,
+  "limitations": "Templated synthetic headlines; the re-worded hold-outs were written by the developer, not an independent annotator.",
+  "name": "event_severity",
+  "version": "1.0.0",
+  "trained_at": "2026-12-04T06:39:45+00:00",
+  "library_versions": {
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.3",
+    "lightgbm": "4.7.0"
+  },
+  "seed": 42,
+  "artifact_key": "event_severity/1.0.0/model.pkl",
+  "gate_enforced": true,
+  "active": false
+}

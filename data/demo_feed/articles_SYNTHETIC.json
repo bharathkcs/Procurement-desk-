@@ -1,0 +1,13 @@
+{"_note": "SYNTHETIC - NOT REAL NEWS. Demo feed for Global Watch; URLs use example domains.",
+ "articles": [
+  {"url": "https://news-one.example.com/a/hormuz-closed", "source": "News One (synthetic)", "published_at": "2026-12-04T20:44:00Z",
+   "title": "Strait of Hormuz closed to commercial shipping indefinitely", "description": "Authorities halt all vessel movements; no reopening date given."},
+  {"url": "https://wire-two.example.org/story/hormuz", "source": "Wire Two (synthetic)", "published_at": "2026-12-04T20:52:00Z",
+   "title": "All commercial transits through Hormuz suspended until further notice", "description": "Carriers say tankers and container ships are holding position."},
+  {"url": "https://news-one.example.com/a/hormuz-closed?utm=dup", "source": "News One (synthetic)", "published_at": "2026-12-04T21:05:00Z",
+   "title": "Hormuz closure: shipping halted", "description": "Update to earlier story; Strait of Hormuz remains shut."},
+  {"url": "https://blog-three.example.net/bab-attack", "source": "Blog Three (synthetic)", "published_at": "2026-12-04T18:00:00Z",
+   "title": "Drone attack on cargo ship near Bab-el-Mandeb; lines pause transits", "description": "One report says carriers are diverting."},
+  {"url": "https://local-four.example.in/chennai-fest", "source": "Local Four (synthetic)", "published_at": "2026-12-04T10:00:00Z",
+   "title": "Chennai food festival draws crowds near the harbour", "description": "Weekend event."}
+ ]}
